@@ -96,3 +96,23 @@ def load_lxx(path, key_fn):
         out[book].append((int(ch), int(v), key_fn(lemma)))
     out[BOOKS_KEY] = order
     return out
+
+
+def load_lxx_words(path):
+    """-> {book: {(chapter, verse): [(surface, lemma)]}}: the LXX's inflected
+    words (word.tf) with their Greek lemmas, in text order, for `lxx
+    --words`. Both are Greek text with accents; the caller transliterates.
+    word.tf is a separate pin (fetch.py 'lxx_words')."""
+    for name in ("word.tf", "lex_utf8.tf", "book.tf", "chapter.tf", "verse.tf"):
+        if not os.path.exists(os.path.join(path, name)):
+            sys.exit(f"LXX Text-Fabric data not found ({name}) at {path} -- "
+                     f"run `python -m biblecore fetch`")
+    lex = _tf_lines(os.path.join(path, "lex_utf8.tf"))
+    n_words = max((end for _s, end, _v in _tf_nodes(lex)), default=0)
+    cols = [list(_tf_values(_tf_lines(os.path.join(path, f)), n_words))
+            for f in ("word.tf", "lex_utf8.tf", "book.tf", "chapter.tf", "verse.tf")]
+    out = {}
+    for word, lemma, book, ch, v in zip(*cols):
+        if lemma:
+            out.setdefault(book, {}).setdefault((int(ch), int(v)), []).append((word, lemma))
+    return out

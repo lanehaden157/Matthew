@@ -23,6 +23,9 @@ What's fetched, and why all of it:
     with fewer files could spell an id differently from another book.
   * CenterBLC's Text-Fabric LXX (Rahlfs 1935), the four feature files
     corpus/lxx.py reads (~15.5 MB): canon leads in the Greek Old Testament.
+A studio book (book.json "studio") fetches these too, whatever its language,
+plus word.tf (the LXX's inflected words) and the Greek lexicon, for
+`python -m biblecore hebrew|greek|lxx --words` (lookup.py).
 The morphological lexicon (lexemes.yaml, the interlinear's glosses) is not
 fetched: tools/new_book.py copies core's sha1-checked copy into the book.
 A tiered book (book.json "tiers") also gets its World English Bible USFM
@@ -91,9 +94,35 @@ SOURCES = {
             "lex_utf8.tf": "06170879b06f23e2b666550d075637d250da03bc",
         },
     },
+    # the LXX's inflected words, for `lxx --words` (lookup.py); a Greek book's
+    # own pin check doesn't ask for it, a studio book's does
+    "lxx_words": {
+        "repo": "CenterBLC/LXX",
+        "commit": "4829f3746c84d75576702498e75a68856358f289",
+        "dir": "tf/1935",
+        "path": "lxx",
+        "files": {
+            "word.tf": "09285e83a8c6b88346c3419a7c6d6651af03c201",
+        },
+    },
+    # the glosses `greek` prints (lang/greek_lexicon.py); a Greek book gets it
+    # from new_book.py, a studio book (Hebrew) here
+    "greek_lexicon": {
+        "repo": "morphgnt/morphological-lexicon",
+        "commit": "0dca2af89f413cbb24f617ddbdc347e9d798ddf3",
+        "dir": "",
+        "path": "greek_lexicon",
+        "file": True,          # `path` names the file itself, not a folder
+        "files": {
+            "lexemes.yaml": "9db21bd70bc88510d6b4caefe436ea744b684a65",
+        },
+    },
 }
 # which sources each language's books fetch
 BY_LANGUAGE = {"greek": ("morphgnt", "lxx")}
+# a studio book reads other books' Hebrew from morphhb (npm) and the Greek
+# (NT, LXX words, glosses) from these: `hebrew`, `greek`, `lxx --words`
+STUDIO = ("lxx", "lxx_words", "morphgnt", "greek_lexicon")
 
 # World English Bible (public domain), for a tiered book (webtext.py).
 # osis -> (file in ebible.org's zip, sha1 of that file). Pins, the tracked
@@ -143,6 +172,8 @@ def fetch(b, force=False, check_only=False, base=None, log=print):
     ([] == every file is in place and matches its pin)."""
     problems = []
     names = BY_LANGUAGE.get(b.language, ())
+    if b.cfg.get("studio") is not None:
+        names = STUDIO            # a studio book reads the original languages
     if not names:
         log(f"nothing to fetch for a {b.language} book"
             + (" (morphhb comes from npm: package.json pins it)" if b.language == "hebrew" else ""))
@@ -153,8 +184,12 @@ def fetch(b, force=False, check_only=False, base=None, log=print):
     for name in names:
         src = SOURCES[name]
         folder = b.path(src["path"])
+        if src.get("file"):
+            folder = os.path.dirname(folder)
         for fname, want in src["files"].items():
             dest = os.path.join(folder, fname)
+            if src.get("file"):
+                dest = b.path(src["path"])
             rel = os.path.relpath(dest, b.root).replace(os.sep, "/")
             if os.path.exists(dest) and not force:
                 have = sha1_of(dest)

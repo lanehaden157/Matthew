@@ -19,6 +19,10 @@ Commands:
   colour ROOT [...]     colours for threads about to be promoted
   lxx BOOK C:V [--expect LEMMA ...] | --checks UNIT
                         an LXX verse's lemmas; a unit's checks[] run against it
+  hebrew BOOK C:V[-C:V] [--find LEMMA]
+  greek BOOK C:V[-C:V] [--find LEMMA]
+                        any verse word by word: transliteration, lemma id, gloss,
+                        parsing, WEB English (Hebrew OT / Greek NT); --find lists verses
   leads [N|--all] [--rare N]
                         canon leads (Hebrew Bible; LXX + NT for a Greek book)
   canon                 echo edges + meta rows -> data/canon.json
@@ -45,6 +49,8 @@ Commands:
   sync-check [--mark-synced [FILE ...]]
                         which chat-side files need syncing
   sync                  mirror chat-side files, commit, push
+  studio [--check|--force]
+                        a studio book's /unit flow files (.claude/, tools/kit.py ...)
   book                  the book's state (core pin, units, threads, sync)
                         and its resolved paths
 """
@@ -70,6 +76,8 @@ COMMANDS = {
     "colour": ("biblecore.colour", "main"),
     "leads": ("biblecore.leads", "main"),
     "lxx": ("biblecore.lxx_lookup", "main"),
+    "hebrew": ("biblecore.lookup", "hebrew_main"),
+    "greek": ("biblecore.lookup", "greek_main"),
     "canon": ("biblecore.canon", "main"),
     "units-from-map": ("biblecore.units_map", "main"),
     "emit": ("biblecore.emit", "main"),
@@ -77,6 +85,7 @@ COMMANDS = {
     "migrate": ("biblecore.migrate", "main"),
     "test": ("biblecore.selftest", "main"),
     "fetch": ("biblecore.fetch", "main"),
+    "studio": ("biblecore.studio", "main"),
     "checks": ("biblecore.checks", "main"),
     "unit-pack": ("biblecore.unit_pack", "main"),
     "mirror": ("biblecore.mirror", "main"),
@@ -87,7 +96,7 @@ COMMANDS = {
 }
 # commands whose main() parses its arguments with argparse (its own --help);
 # every other one gets its module docstring for -h/--help and doesn't run
-ARGPARSED = {"checks", "unit-pack", "mirror", "port", "apply-delta", "data-w", "leads", "lxx", "migrate", "units-from-map", "fetch"}
+ARGPARSED = {"checks", "unit-pack", "mirror", "port", "apply-delta", "data-w", "leads", "lxx", "hebrew", "greek", "migrate", "units-from-map", "fetch"}
 HELP = ("-h", "--help")
 
 

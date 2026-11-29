@@ -4,6 +4,7 @@
     python -m biblecore lxx Isa 22:22
     python -m biblecore lxx Isa 51:1-2 --expect petra abraam
     python -m biblecore lxx Deut 5:26 --expect '!kleis'   # '!' = must be absent
+    python -m biblecore lxx Num 5:26 --words    # the Greek words: transliteration, lemma id, gloss
     python -m biblecore lxx --checks 16        # source-artifacts/<slug>_16_*.html
     python -m biblecore lxx --checks unit-16
     python -m biblecore lxx --checks path/to/artifact.html   # or a .json list of checks
@@ -161,6 +162,27 @@ def run_check(lxx, codes, check):
     return {"status": status, "held": held, "keys": keys, "missing": missing}
 
 
+def run_nt_check(keys_for, check):
+    """run_check's counterpart for an NT ref: `keys_for(osis, lo, hi)` gives
+    the passage's Greek lemma ids (MorphGNT, lookup.py); the expect entries
+    are the same lemma ids an LXX check uses."""
+    from biblecore import lookup
+    keys, missing = [], []
+    for m in REF_RE.finditer(check["ref"]):
+        osis = lookup.resolve_book(m.group(1), "nt")
+        if osis is None:
+            raise ValueError(f"unknown NT book {m.group(1)!r} in {check['ref']!r}")
+        c1, v1 = int(m.group(2)), int(m.group(3))
+        lo, hi = (c1, v1), (int(m.group(4)) if m.group(4) else c1,
+                            int(m.group(5)) if m.group(5) else v1)
+        got = keys_for(osis, lo, hi)
+        if not got:
+            missing.append(f"{osis} {lo[0]}:{lo[1]}")
+        keys.extend(got)
+    status, held = evaluate(keys, check["expect"])
+    return {"status": status, "held": held, "keys": keys, "missing": missing}
+
+
 def checks_from(arg):
     """The checks[] a --checks argument names: a unit number or slug (its
     source artifact), an artifact .html, or a .json list (or meta object)."""
@@ -196,11 +218,43 @@ def _print_verses(lxx, codes, ref):
             print(f"{code} {c}:{v}: {' '.join(ks)}")
 
 
+def _print_words(ref, codes):
+    """Each verse's words as `transliteration [lemma id gloss]`, the shape of
+    `hebrew` and `greek`; the LXX's own numbering (Rahlfs). No parsing: the
+    corpus pin has none we read."""
+    import unicodedata
+
+    from biblecore import lookup
+    from biblecore.corpus import lxx as lxx_mod
+    from biblecore.corpus import morphgnt
+    from biblecore.lang import greek
+    b = book()
+    nt_ids = {unicodedata.normalize("NFC", lemma): key
+              for lemma, key in morphgnt.lemma_ids(b).items()}
+    glosses = lookup.greek_glosses(b.path("greek_lexicon"))
+    words = lxx_mod.load_lxx_words(b.path("lxx"))
+    print("# LXX (Rahlfs 1935), the LXX's own verse numbering. "
+          "Transliteration only; [lemma id gloss].")
+    for code, lo, hi in parse_refs(ref, codes):
+        got = {k: w for k, w in words.get(code, {}).items() if lo <= k <= hi}
+        if not got:
+            print(f"\n{code} {lo[0]}:{lo[1]}: no such verse in this LXX")
+        for (c, v), ws in sorted(got.items()):
+            row = []
+            for surface, lemma in ws:
+                key = nt_ids.get(unicodedata.normalize("NFC", lemma)) or greek.lemma_key(lemma)
+                g = (glosses.get(unicodedata.normalize("NFC", lemma), "") or "").split(";")[0].strip()
+                row.append(f"{greek.transliterate(surface)} [{key}{' ' + g if g else ''}]")
+            print(f"\n{code} {c}:{v}\n   " + " | ".join(row))
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="biblecore lxx", description=__doc__.split("\n\n")[0])
     ap.add_argument("ref", nargs="*", help="Book C:V[-V], e.g. Isa 22:22")
     ap.add_argument("--expect", nargs="+", metavar="LEMMA",
                     help="lemma keys that should be present ('!lemma': absent)")
+    ap.add_argument("--words", action="store_true",
+                    help="print the verse's Greek words (transliteration, lemma id, gloss)")
     ap.add_argument("--checks", metavar="UNIT|FILE",
                     help="run a unit's checks[] (unit number, artifact .html or .json)")
     a = ap.parse_args(argv)
@@ -209,6 +263,10 @@ def main(argv=None):
     if not a.checks and not a.ref:
         ap.error("give a passage (Isa 22:22) or --checks UNIT")
 
+    if a.checks and book().language != "greek":
+        print("A Hebrew book's checks[] are Hebrew-corpus checks: run "
+              f"`python -m biblecore checks {a.checks}`. Use `lxx BOOK C:V --expect LEMMA` for one LXX claim.")
+        return 0
     from biblecore.leads import load_greek_corpus
     _nt, lxx, codes = load_greek_corpus()
 
@@ -219,12 +277,12 @@ def main(argv=None):
             return 0
         counts = {}
         for c in checks:
-            if is_nt_ref(c.get("ref", "")):
-                print(f"{'SKIPPED':10} {c['ref']} — not LXX (New Testament)")
-                counts["skipped (not LXX)"] = counts.get("skipped (not LXX)", 0) + 1
-                continue
             try:
-                r = run_check(lxx, codes, c)
+                if is_nt_ref(c.get("ref", "")):
+                    r = run_nt_check(lambda o, lo, hi: [
+                        k for ch, v, k, _w in _nt.get(o, ()) if lo <= (ch, v) <= hi], c)
+                else:
+                    r = run_check(lxx, codes, c)
             except ValueError as exc:
                 print(f"? {c.get('ref', '?')}: {exc}")
                 counts["error"] = counts.get("error", 0) + 1
@@ -234,13 +292,19 @@ def main(argv=None):
             for e, ok in r["held"]:
                 print(f"{'':12}{'ok ' if ok else 'NO '} {e}")
             for m in r["missing"]:
-                print(f"{'':12}no such verse in this LXX: {m}")
+                print(f"{'':12}no such verse in this corpus: {m}")
             if r["status"] != "confirmed":
                 print(f"{'':12}lemmas: {' '.join(r['keys'])}")
         print("\n" + ", ".join(f"{n} {s}" for s, n in sorted(counts.items())))
         return 0
 
     ref = " ".join(a.ref)
+    if a.words:
+        try:
+            _print_words(ref, codes)
+        except ValueError as exc:
+            sys.exit(str(exc))
+        return 0
     try:
         _print_verses(lxx, codes, ref)
         if a.expect:

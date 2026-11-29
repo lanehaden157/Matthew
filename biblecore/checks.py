@@ -10,10 +10,12 @@ dropped silently: every check comes back confirmed, partial, not found or
 unresolved (the ref names no verse), and each transliteration shows the lemma
 ids it resolved to, so Lane can see what was actually matched.
 
-Hebrew books read the Hebrew Bible (morphhb, as `leads` does). A Greek book's
+Hebrew books read the Hebrew Bible (morphhb, as `leads` does); an NT passage
+there is checked against MorphGNT (`fetch`), its `expect` a Greek lemma id as in an LXX
+check. A Greek book's
 checks run against the LXX by `python -m biblecore lxx --checks`, which this
-command hands over to; an NT passage cited from a Greek book is reported as
-skipped there. A ref may name several passages ("Isa 38:10 / Wis 16:13"); their
+command hands over to; an NT passage cited from a Greek book is checked
+the same way. A ref may name several passages ("Isa 38:10 / Wis 16:13"); their
 words are pooled.
 """
 import argparse
@@ -23,7 +25,7 @@ import os
 import re
 import sys
 
-from biblecore import leads, lxx_lookup, meta as um
+from biblecore import leads, lookup, lxx_lookup, meta as um
 from biblecore.book import book
 from biblecore.unit_pack import _skeleton
 
@@ -32,6 +34,11 @@ def checks_from(arg):
     """Reuses lxx --checks' reader: a unit number/slug (its source artifact), an
     artifact .html or a .json list."""
     return lxx_lookup.checks_from(arg)
+
+
+def nt_present(b):
+    """True when the book has MorphGNT's NT files (`fetch`)."""
+    return os.path.exists(os.path.join(b.path("morphgnt"), "61-Mt-morphgnt.txt"))
 
 
 def _parts(trl):
@@ -109,6 +116,28 @@ def main(argv=None):
     bible = leads.load_bible()
     counts, lane = {}, []
     for c in checks:
+        if lxx_lookup.is_nt_ref(c.get("ref", "")):
+            if not nt_present(b):
+                print(f"{'SKIPPED':10} {c['ref']} — New Testament: MorphGNT not fetched "
+                      f"(`python -m biblecore fetch`)")
+                counts["skipped (NT)"] = counts.get("skipped (NT)", 0) + 1
+                continue
+            try:     # Greek lemma ids, as an LXX check's expect
+                r = lxx_lookup.run_nt_check(lambda o, lo, hi: lookup.nt_keys(b, o, lo, hi), c)
+            except ValueError as exc:
+                print(f"? {c.get('ref', '?')}: {exc}")
+                counts["error"] = counts.get("error", 0) + 1
+                continue
+            counts[r["status"]] = counts.get(r["status"], 0) + 1
+            print(f"{r['status'].upper():10} {c['ref']} — {c.get('claim', '').strip()} (Greek NT)")
+            for e, ok in r["held"]:
+                print(f"{'':12}{'ok ' if ok else 'NO '} {e}")
+            for m in r["missing"]:
+                print(f"{'':12}no such verse in this corpus: {m}")
+            if r["status"] != "confirmed":
+                lane.append(f"{c.get('ref', '?')} — {c.get('claim', '').strip()} ({r['status']})")
+                print(f"{'':12}lemmas: {' '.join(r['keys'])}")
+            continue
         r = run_check(bible, c)
         counts[r["status"]] = counts.get(r["status"], 0) + 1
         print(f"{r['status'].upper():10} {c.get('ref', '?')} — {c.get('claim', '').strip()}")
