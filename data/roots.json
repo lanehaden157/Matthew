@@ -737,6 +737,22 @@
         "typhlos"
       ],
       "note": "The blind healed (9, 11, 12, 15, 21) and the blind guides (15:14; 23)."
+    },
+    "prophet": {
+      "ids": [
+        "prophētēs",
+        "prophēteuō",
+        "prophēteia",
+        "pseudoprophētēs"
+      ],
+      "note": "Runs from the formula quotations through John, the sham-prophets and the prophet without honour to the crowds’ verdict in Jerusalem."
+    },
+    "temple": {
+      "ids": [
+        "hieros",
+        "naos"
+      ],
+      "note": "The temple courts (hieron) and the sanctuary itself (naos), from the testing to the torn veil."
     }
   }
 }

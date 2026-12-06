@@ -498,6 +498,21 @@
       ],
       "total": 3
     },
+    "prophet": {
+      "count": 1,
+      "verses": [
+        22
+      ],
+      "hits": [
+        {
+          "v": 22,
+          "pre": "…happened so that what was spoken by Yahweh through the ",
+          "hit": "prophet",
+          "post": " might be filled full, saying:…"
+        }
+      ],
+      "total": 1
+    },
     "raise": {
       "count": 1,
       "verses": [
@@ -958,6 +973,42 @@
       ],
       "total": 1
     },
+    "prophet": {
+      "count": 4,
+      "verses": [
+        5,
+        15,
+        17,
+        23
+      ],
+      "hits": [
+        {
+          "v": 5,
+          "pre": "…hem of Judea; for thus it has been written through the ",
+          "hit": "prophet",
+          "post": ":…"
+        },
+        {
+          "v": 15,
+          "pre": "…t be filled full what was spoken by Yahweh through the ",
+          "hit": "prophet",
+          "post": ", saying, \"Out of Egypt I called my son.\" (Hos 11:1)…"
+        },
+        {
+          "v": 17,
+          "pre": "…n was filled full what was spoken through Jeremiah the ",
+          "hit": "prophet",
+          "post": ", saying,…"
+        },
+        {
+          "v": 23,
+          "pre": "…that might be filled full what was spoken through the ",
+          "hit": "prophets",
+          "post": ", that he shall be called a Nazarene.…"
+        }
+      ],
+      "total": 4
+    },
     "raise": {
       "count": 4,
       "verses": [
@@ -1331,6 +1382,21 @@
       ],
       "total": 3
     },
+    "prophet": {
+      "count": 1,
+      "verses": [
+        3
+      ],
+      "hits": [
+        {
+          "v": 3,
+          "pre": "…For this is the one spoken of through Isaiah the ",
+          "hit": "prophet",
+          "post": ", saying: \"A voice of one crying-out in the wilderness…"
+        }
+      ],
+      "total": 1
+    },
     "raise": {
       "count": 1,
       "verses": [
@@ -1512,6 +1578,21 @@
         }
       ],
       "total": 3
+    },
+    "temple": {
+      "count": 1,
+      "verses": [
+        5
+      ],
+      "hits": [
+        {
+          "v": 5,
+          "pre": "…and he stood him on the pinnacle (little-wing) of the ",
+          "hit": "temple",
+          "post": ",…"
+        }
+      ],
+      "total": 1
     },
     "test": {
       "count": 3,
@@ -1918,6 +1999,21 @@
         }
       ],
       "total": 5
+    },
+    "prophet": {
+      "count": 1,
+      "verses": [
+        14
+      ],
+      "hits": [
+        {
+          "v": 14,
+          "pre": "…so that what was spoken through Ēsaias the ",
+          "hit": "prophet",
+          "post": " might be filled full, saying:…"
+        }
+      ],
+      "total": 1
     },
     "release": {
       "count": 2,
@@ -2675,6 +2771,22 @@
         }
       ],
       "total": 1
+    },
+    "prophet": {
+      "count": 2,
+      "verses": [
+        12,
+        17
+      ],
+      "hits": [
+        {
+          "v": 12,
+          "pre": "…wage is much in the skies; for so they persecuted the ",
+          "hit": "prophets",
+          "post": " who were before y'all.…"
+        }
+      ],
+      "total": 2
     },
     "release": {
       "count": 2,
@@ -4072,6 +4184,29 @@
       ],
       "total": 3
     },
+    "prophet": {
+      "count": 3,
+      "verses": [
+        12,
+        15,
+        22
+      ],
+      "hits": [
+        {
+          "v": 15,
+          "pre": "…Keep yourselves clear of the ",
+          "hit": "sham-prophets",
+          "post": ", who come at y'all dressed in sheep's wool but underne…"
+        },
+        {
+          "v": 22,
+          "pre": "…will say to me on that Day: \"Master! Master! Didn't we ",
+          "hit": "prophesy",
+          "post": " by your name — and by your name throw out demons — and…"
+        }
+      ],
+      "total": 3
+    },
     "release": {
       "count": 1,
       "verses": [
@@ -4486,6 +4621,21 @@
           "pre": "…they roused him, saying, \"Master, save — we are being ",
           "hit": "destroyed",
           "post": "!\"…"
+        }
+      ],
+      "total": 1
+    },
+    "prophet": {
+      "count": 1,
+      "verses": [
+        17
+      ],
+      "hits": [
+        {
+          "v": 17,
+          "pre": "…so that what was spoken through Isaiah the ",
+          "hit": "prophet",
+          "post": " might be filled full: \"He himself took our weaknesses…"
         }
       ],
       "total": 1
@@ -6110,6 +6260,21 @@
       ],
       "total": 4
     },
+    "prophet": {
+      "count": 3,
+      "verses": [
+        41
+      ],
+      "hits": [
+        {
+          "v": 41,
+          "pre": "…The one receiving a ",
+          "hit": "prophet",
+          "post": " in the name of a prophet will take a prophet's wage; a…"
+        }
+      ],
+      "total": 3
+    },
     "raise": {
       "count": 1,
       "verses": [
@@ -6805,8 +6970,8 @@
         {
           "v": 13,
           "pre": "…For all ",
-          "hit": "the prophets and the law",
-          "post": " prophesied until John;…"
+          "hit": "the prophets",
+          "post": " and the law prophesied until John;…"
         }
       ],
       "total": 1
@@ -6869,6 +7034,28 @@
         }
       ],
       "total": 1
+    },
+    "prophet": {
+      "count": 4,
+      "verses": [
+        9,
+        13
+      ],
+      "hits": [
+        {
+          "v": 9,
+          "pre": "…But what did y'all go out to see? A ",
+          "hit": "prophet",
+          "post": "? Yes, I tell y'all, and more than a prophet.…"
+        },
+        {
+          "v": 13,
+          "pre": "…For all the prophets and the law ",
+          "hit": "prophesied",
+          "post": " until John;…"
+        }
+      ],
+      "total": 4
     },
     "raise": {
       "count": 2,
@@ -7713,6 +7900,28 @@
       ],
       "total": 4
     },
+    "prophet": {
+      "count": 2,
+      "verses": [
+        17,
+        39
+      ],
+      "hits": [
+        {
+          "v": 17,
+          "pre": "…so that what was spoken through Isaiah the ",
+          "hit": "prophet",
+          "post": " might be filled full, saying:…"
+        },
+        {
+          "v": 39,
+          "pre": "…sign will be given to it except the sign of Jonah the ",
+          "hit": "prophet",
+          "post": ".…"
+        }
+      ],
+      "total": 2
+    },
     "raise": {
       "count": 2,
       "verses": [
@@ -8110,6 +8319,28 @@
         }
       ],
       "total": 3
+    },
+    "temple": {
+      "count": 2,
+      "verses": [
+        5,
+        6
+      ],
+      "hits": [
+        {
+          "v": 5,
+          "pre": "…ead in the Law that on the Sabbaths the priests in the ",
+          "hit": "temple",
+          "post": " treat the Sabbath as common and are guiltless?…"
+        },
+        {
+          "v": 6,
+          "pre": "…I say to y'all: something greater than the ",
+          "hit": "temple",
+          "post": " is here.…"
+        }
+      ],
+      "total": 2
     },
     "throw": {
       "count": 8,
@@ -9225,6 +9456,35 @@
       ],
       "total": 13
     },
+    "prophet": {
+      "count": 3,
+      "verses": [
+        14,
+        17,
+        35
+      ],
+      "hits": [
+        {
+          "v": 14,
+          "pre": "…And in them the ",
+          "hit": "prophecy",
+          "post": " of Isaiah is being filled up, which says: 'With hearin…"
+        },
+        {
+          "v": 17,
+          "pre": "…For amen I say to y'all: many ",
+          "hit": "prophets",
+          "post": " and righteous ones longed to perceive what y'all see a…"
+        },
+        {
+          "v": 35,
+          "pre": "…so that what was spoken through the ",
+          "hit": "prophet",
+          "post": " might be filled full, saying: 'I will open my mouth in…"
+        }
+      ],
+      "total": 3
+    },
     "release": {
       "count": 2,
       "verses": [
@@ -10242,6 +10502,28 @@
       ],
       "total": 1
     },
+    "prophet": {
+      "count": 2,
+      "verses": [
+        5,
+        57
+      ],
+      "hits": [
+        {
+          "v": 57,
+          "pre": "…hey were tripped up in him. But Jesus said to them, \"A ",
+          "hit": "prophet",
+          "post": " is not without honor except in the hometown and in his…"
+        },
+        {
+          "v": 5,
+          "pre": "…l him, he feared the crowd, because they held him as a ",
+          "hit": "prophet",
+          "post": ".…"
+        }
+      ],
+      "total": 2
+    },
     "raise": {
       "count": 1,
       "verses": [
@@ -11061,6 +11343,21 @@
       ],
       "total": 2
     },
+    "prophet": {
+      "count": 1,
+      "verses": [
+        7
+      ],
+      "hits": [
+        {
+          "v": 7,
+          "pre": "…Stage-actors! Isaiah ",
+          "hit": "prophesied",
+          "post": " well about y'all, saying,…"
+        }
+      ],
+      "total": 1
+    },
     "release": {
       "count": 1,
       "verses": [
@@ -11551,6 +11848,21 @@
           "pre": "…g it, said, \"Why are y'all reasoning among yourselves, ",
           "hit": "little-faiths",
           "post": ", because y'all took no bread?…"
+        }
+      ],
+      "total": 1
+    },
+    "prophet": {
+      "count": 1,
+      "verses": [
+        14
+      ],
+      "hits": [
+        {
+          "v": 14,
+          "pre": "…er; others, Elijah; and others, Jeremiah or one of the ",
+          "hit": "prophets",
+          "post": ".\"…"
         }
       ],
       "total": 1
@@ -14897,6 +15209,964 @@
         }
       ],
       "total": 1
+    }
+  },
+  "unit-21": {
+    "authority": {
+      "count": 4,
+      "verses": [
+        23,
+        24,
+        27
+      ],
+      "hits": [
+        {
+          "v": 23,
+          "pre": "…eople came to him as he was teaching, saying, “By what ",
+          "hit": "authority",
+          "post": " are you doing these things? And who gave you this auth…"
+        },
+        {
+          "v": 23,
+          "pre": "…eople came to him as he was teaching, saying, “By what ",
+          "hit": "authority",
+          "post": " are you doing these things? And who gave you this auth…"
+        },
+        {
+          "v": 24,
+          "pre": "…which if y’all tell me, I too will tell y’all by what ",
+          "hit": "authority",
+          "post": " I do these things.…"
+        },
+        {
+          "v": 27,
+          "pre": "…He too said to them, “Neither do I tell y’all by what ",
+          "hit": "authority",
+          "post": " I do these things.…"
+        }
+      ],
+      "total": 4
+    },
+    "bandit": {
+      "count": 1,
+      "verses": [
+        13
+      ],
+      "hits": [
+        {
+          "v": 13,
+          "pre": "…d a house of prayer,’ but y’all are making it a den of ",
+          "hit": "bandits",
+          "post": ".” (Isa 56:7) (Jer 7:11)…"
+        }
+      ],
+      "total": 1
+    },
+    "blind": {
+      "count": 1,
+      "verses": [
+        14
+      ],
+      "hits": [
+        {
+          "v": 14,
+          "pre": "…And ",
+          "hit": "blind",
+          "post": " and lame came to him in the temple, and he healed them…"
+        }
+      ],
+      "total": 1
+    },
+    "build": {
+      "count": 2,
+      "verses": [
+        33,
+        42
+      ],
+      "hits": [
+        {
+          "v": 33,
+          "pre": "…nd put a hedge around it and dug a winepress in it and ",
+          "hit": "built",
+          "post": " a tower, and leased it to tenant farmers and went abro…"
+        },
+        {
+          "v": 42,
+          "pre": "…y’all never read in the Scriptures, ‘A stone that the ",
+          "hit": "builders",
+          "post": " rejected, this one has become the cornerstone; from Ya…"
+        }
+      ],
+      "total": 2
+    },
+    "call": {
+      "count": 1,
+      "verses": [
+        13
+      ],
+      "hits": [
+        {
+          "v": 13,
+          "pre": "…he says to them, “It stands written, ‘My house will be ",
+          "hit": "called",
+          "post": " a house of prayer,’ but y’all are making it a den of b…"
+        }
+      ],
+      "total": 1
+    },
+    "changed-mind": {
+      "count": 2,
+      "verses": [
+        29,
+        32
+      ],
+      "hits": [
+        {
+          "v": 29,
+          "pre": "…he answered and said, ‘I do not want to’; but later he ",
+          "hit": "changed his mind",
+          "post": " and went.…"
+        },
+        {
+          "v": 32,
+          "pre": "…rusted him; and y’all, when y’all saw it, did not even ",
+          "hit": "change y’all’s minds",
+          "post": " later so as to trust him.…"
+        }
+      ],
+      "total": 2
+    },
+    "colt": {
+      "count": 3,
+      "verses": [
+        2,
+        5,
+        7
+      ],
+      "hits": [
+        {
+          "v": 2,
+          "pre": "…l, and right away y’all will find a donkey tied, and a ",
+          "hit": "colt",
+          "post": " with her; untie them and bring them to me.…"
+        },
+        {
+          "v": 5,
+          "pre": "…ming to you, gentle, and mounted on a donkey, and on a ",
+          "hit": "colt",
+          "post": ", the son of a pack animal.’” (Isa 62:11) (Zech 9:9)…"
+        },
+        {
+          "v": 7,
+          "pre": "…brought the donkey and the ",
+          "hit": "colt",
+          "post": ", and put cloaks on them, and he sat on top of them.…"
+        }
+      ],
+      "total": 3
+    },
+    "come-here": {
+      "count": 1,
+      "verses": [
+        38
+      ],
+      "hits": [
+        {
+          "v": 38,
+          "pre": "…ing the son, said among themselves, ‘This is the heir; ",
+          "hit": "come here",
+          "post": ", let us kill him and have his inheritance.’ (Gen 37:20…"
+        }
+      ],
+      "total": 1
+    },
+    "donkey": {
+      "count": 3,
+      "verses": [
+        2,
+        5,
+        7
+      ],
+      "hits": [
+        {
+          "v": 2,
+          "pre": "…llage opposite y’all, and right away y’all will find a ",
+          "hit": "donkey",
+          "post": " tied, and a colt with her; untie them and bring them t…"
+        },
+        {
+          "v": 5,
+          "pre": "…, your king is coming to you, gentle, and mounted on a ",
+          "hit": "donkey",
+          "post": ", and on a colt, the son of a pack animal.’” (Isa 62:11…"
+        },
+        {
+          "v": 7,
+          "pre": "…brought the ",
+          "hit": "donkey",
+          "post": " and the colt, and put cloaks on them, and he sat on to…"
+        }
+      ],
+      "total": 3
+    },
+    "eye": {
+      "count": 1,
+      "verses": [
+        42
+      ],
+      "hits": [
+        {
+          "v": 42,
+          "pre": "…rom Yahweh this came to be, and it is marvelous in our ",
+          "hit": "eyes",
+          "post": "’? (Ps 118:22–23)…"
+        }
+      ],
+      "total": 1
+    },
+    "faith": {
+      "count": 6,
+      "verses": [
+        21,
+        22,
+        25,
+        32
+      ],
+      "hits": [
+        {
+          "v": 21,
+          "pre": "…ed and said to them, “Amen I tell y’all, if y’all have ",
+          "hit": "trust",
+          "post": " and do not doubt, not only will y’all do what was done…"
+        },
+        {
+          "v": 22,
+          "pre": "…And all things, whatever y’all ask in prayer, ",
+          "hit": "trusting",
+          "post": ", y’all will receive.”…"
+        },
+        {
+          "v": 25,
+          "pre": "…m the sky,’ he will say to us, ‘Why then did y’all not ",
+          "hit": "trust",
+          "post": " him?’…"
+        },
+        {
+          "v": 32,
+          "pre": "…o y’all in the way of righteousness, and y’all did not ",
+          "hit": "trust",
+          "post": " him; but the tax collectors and the prostitutes truste…"
+        },
+        {
+          "v": 32,
+          "pre": "…trust him; but the tax collectors and the prostitutes ",
+          "hit": "trusted",
+          "post": " him; and y’all, when y’all saw it, did not even change…"
+        },
+        {
+          "v": 32,
+          "pre": "…o y’all in the way of righteousness, and y’all did not ",
+          "hit": "trust",
+          "post": " him; but the tax collectors and the prostitutes truste…"
+        }
+      ],
+      "total": 6
+    },
+    "father": {
+      "count": 1,
+      "verses": [
+        31
+      ],
+      "hits": [
+        {
+          "v": 31,
+          "pre": "…Which of the two did the will of the ",
+          "hit": "father",
+          "post": "?” They say, “The first.” Jesus says to them, “Amen I t…"
+        }
+      ],
+      "total": 1
+    },
+    "fear": {
+      "count": 2,
+      "verses": [
+        26,
+        46
+      ],
+      "hits": [
+        {
+          "v": 26,
+          "pre": "…But if we say, ‘From humans,’ we ",
+          "hit": "fear",
+          "post": " the crowd, for all hold John as a prophet.”…"
+        },
+        {
+          "v": 46,
+          "pre": "…and seeking to seize him, they ",
+          "hit": "feared",
+          "post": " the crowds, because they held him as a prophet.…"
+        }
+      ],
+      "total": 2
+    },
+    "fig-tree": {
+      "count": 4,
+      "verses": [
+        19,
+        20,
+        21
+      ],
+      "hits": [
+        {
+          "v": 19,
+          "pre": "…And seeing one ",
+          "hit": "fig tree",
+          "post": " on the road, he came to it and found nothing on it exc…"
+        },
+        {
+          "v": 19,
+          "pre": "…And seeing one ",
+          "hit": "fig tree",
+          "post": " on the road, he came to it and found nothing on it exc…"
+        },
+        {
+          "v": 20,
+          "pre": "…eeing it, the learners marvelled, saying, “How did the ",
+          "hit": "fig tree",
+          "post": " wither immediately?”…"
+        },
+        {
+          "v": 21,
+          "pre": "…not doubt, not only will y’all do what was done to the ",
+          "hit": "fig tree",
+          "post": ", but even if y’all say to this mountain, ‘Be lifted up…"
+        }
+      ],
+      "total": 4
+    },
+    "follow": {
+      "count": 1,
+      "verses": [
+        9
+      ],
+      "hits": [
+        {
+          "v": 9,
+          "pre": "…And the crowds going ahead of him and those ",
+          "hit": "following",
+          "post": " were crying out, saying, “Hosanna to the Son of David!…"
+        }
+      ],
+      "total": 1
+    },
+    "fruit": {
+      "count": 5,
+      "verses": [
+        19,
+        34,
+        41,
+        43
+      ],
+      "hits": [
+        {
+          "v": 19,
+          "pre": "…eaves only, and he says to it, “May there no longer be ",
+          "hit": "fruit",
+          "post": " from you, into the age!” And the fig tree withered imm…"
+        },
+        {
+          "v": 34,
+          "pre": "…And when the season of the ",
+          "hit": "fruits",
+          "post": " drew near, he sent his slaves to the tenant farmers to…"
+        },
+        {
+          "v": 34,
+          "pre": "…And when the season of the ",
+          "hit": "fruits",
+          "post": " drew near, he sent his slaves to the tenant farmers to…"
+        },
+        {
+          "v": 41,
+          "pre": "…vineyard to other tenant farmers who will give him the ",
+          "hit": "fruits",
+          "post": " in their seasons.”…"
+        },
+        {
+          "v": 43,
+          "pre": "…e taken from y’all and given to a nation producing its ",
+          "hit": "fruits",
+          "post": ".…"
+        }
+      ],
+      "total": 5
+    },
+    "fulfill": {
+      "count": 1,
+      "verses": [
+        4
+      ],
+      "hits": [
+        {
+          "v": 4,
+          "pre": "…d so that what was spoken through the prophet might be ",
+          "hit": "filled full",
+          "post": ", saying,…"
+        }
+      ],
+      "total": 1
+    },
+    "gentle": {
+      "count": 1,
+      "verses": [
+        5
+      ],
+      "hits": [
+        {
+          "v": 5,
+          "pre": "…e daughter of Zion, ‘Look, your king is coming to you, ",
+          "hit": "gentle",
+          "post": ", and mounted on a donkey, and on a colt, the son of a…"
+        }
+      ],
+      "total": 1
+    },
+    "hosanna": {
+      "count": 3,
+      "verses": [
+        9,
+        15
+      ],
+      "hits": [
+        {
+          "v": 9,
+          "pre": "…d of him and those following were crying out, saying, “",
+          "hit": "Hosanna",
+          "post": " to the Son of David! Blessed is the one who comes in t…"
+        },
+        {
+          "v": 9,
+          "pre": "…d of him and those following were crying out, saying, “",
+          "hit": "Hosanna",
+          "post": " to the Son of David! Blessed is the one who comes in t…"
+        },
+        {
+          "v": 15,
+          "pre": "…and the children crying out in the temple and saying, “",
+          "hit": "Hosanna",
+          "post": " to the Son of David,” they were indignant,…"
+        }
+      ],
+      "total": 3
+    },
+    "house": {
+      "count": 2,
+      "verses": [
+        13
+      ],
+      "hits": [
+        {
+          "v": 13,
+          "pre": "…and he says to them, “It stands written, ‘My ",
+          "hit": "house",
+          "post": " will be called a house of prayer,’ but y’all are makin…"
+        },
+        {
+          "v": 13,
+          "pre": "…and he says to them, “It stands written, ‘My ",
+          "hit": "house",
+          "post": " will be called a house of prayer,’ but y’all are makin…"
+        }
+      ],
+      "total": 2
+    },
+    "householder": {
+      "count": 1,
+      "verses": [
+        33
+      ],
+      "hits": [
+        {
+          "v": 33,
+          "pre": "…“Hear another parable. There was a man, a ",
+          "hit": "master of the house",
+          "post": ", who planted a vineyard and put a hedge around it and…"
+        }
+      ],
+      "total": 1
+    },
+    "immerse": {
+      "count": 1,
+      "verses": [
+        25
+      ],
+      "hits": [
+        {
+          "v": 25,
+          "pre": "…The ",
+          "hit": "immersion",
+          "post": " of John, where was it from? From the sky or from human…"
+        }
+      ],
+      "total": 1
+    },
+    "inherit": {
+      "count": 2,
+      "verses": [
+        38
+      ],
+      "hits": [
+        {
+          "v": 38,
+          "pre": "…s, seeing the son, said among themselves, ‘This is the ",
+          "hit": "heir",
+          "post": "; come here, let us kill him and have his inheritance.’…"
+        },
+        {
+          "v": 38,
+          "pre": "…s is the heir; come here, let us kill him and have his ",
+          "hit": "inheritance",
+          "post": ".’ (Gen 37:20)…"
+        }
+      ],
+      "total": 2
+    },
+    "king": {
+      "count": 1,
+      "verses": [
+        5
+      ],
+      "hits": [
+        {
+          "v": 5,
+          "pre": "…“Say to the daughter of Zion, ‘Look, your ",
+          "hit": "king",
+          "post": " is coming to you, gentle, and mounted on a donkey, and…"
+        }
+      ],
+      "total": 1
+    },
+    "kingdom": {
+      "count": 2,
+      "verses": [
+        31,
+        43
+      ],
+      "hits": [
+        {
+          "v": 31,
+          "pre": "…tax collectors and the prostitutes are going into the ",
+          "hit": "kingdom",
+          "post": " of God ahead of y’all.…"
+        },
+        {
+          "v": 43,
+          "pre": "…Because of this I tell y’all that the ",
+          "hit": "kingdom",
+          "post": " of God will be taken from y’all and given to a nation…"
+        }
+      ],
+      "total": 2
+    },
+    "learn": {
+      "count": 3,
+      "verses": [
+        1,
+        6,
+        20
+      ],
+      "hits": [
+        {
+          "v": 1,
+          "pre": "…Bethphage, to the Mount of Olives, then Jesus sent two ",
+          "hit": "learners",
+          "post": ",…"
+        },
+        {
+          "v": 6,
+          "pre": "…And the ",
+          "hit": "learners",
+          "post": ", having gone and done just as Jesus directed them,…"
+        },
+        {
+          "v": 20,
+          "pre": "…And seeing it, the ",
+          "hit": "learners",
+          "post": " marvelled, saying, “How did the fig tree wither immedi…"
+        }
+      ],
+      "total": 3
+    },
+    "lose": {
+      "count": 1,
+      "verses": [
+        41
+      ],
+      "hits": [
+        {
+          "v": 41,
+          "pre": "…They say to him, “Those wretches! Wretchedly he will ",
+          "hit": "destroy",
+          "post": " them, and he will lease the vineyard to other tenant f…"
+        }
+      ],
+      "total": 1
+    },
+    "nations": {
+      "count": 1,
+      "verses": [
+        43
+      ],
+      "hits": [
+        {
+          "v": 43,
+          "pre": "…kingdom of God will be taken from y’all and given to a ",
+          "hit": "nation",
+          "post": " producing its fruits.…"
+        }
+      ],
+      "total": 1
+    },
+    "praise": {
+      "count": 1,
+      "verses": [
+        16
+      ],
+      "hits": [
+        {
+          "v": 16,
+          "pre": "…mouth of infants and nursing babies you have prepared ",
+          "hit": "praise",
+          "post": "’?” (Ps 8:2)…"
+        }
+      ],
+      "total": 1
+    },
+    "prayer": {
+      "count": 2,
+      "verses": [
+        13,
+        22
+      ],
+      "hits": [
+        {
+          "v": 13,
+          "pre": "…It stands written, ‘My house will be called a house of ",
+          "hit": "prayer",
+          "post": ",’ but y’all are making it a den of bandits.” (Isa 56:7…"
+        },
+        {
+          "v": 22,
+          "pre": "…And all things, whatever y’all ask in ",
+          "hit": "prayer",
+          "post": ", trusting, y’all will receive.”…"
+        }
+      ],
+      "total": 2
+    },
+    "prophet": {
+      "count": 4,
+      "verses": [
+        4,
+        11,
+        26,
+        46
+      ],
+      "hits": [
+        {
+          "v": 4,
+          "pre": "…And this happened so that what was spoken through the ",
+          "hit": "prophet",
+          "post": " might be filled full, saying,…"
+        },
+        {
+          "v": 11,
+          "pre": "…And the crowds were saying, “This is the ",
+          "hit": "prophet",
+          "post": " Jesus, the one from Nazareth of Galilee.”…"
+        },
+        {
+          "v": 26,
+          "pre": "…rom humans,’ we fear the crowd, for all hold John as a ",
+          "hit": "prophet",
+          "post": ".”…"
+        },
+        {
+          "v": 46,
+          "pre": "…im, they feared the crowds, because they held him as a ",
+          "hit": "prophet",
+          "post": ".…"
+        }
+      ],
+      "total": 4
+    },
+    "righteous": {
+      "count": 1,
+      "verses": [
+        32
+      ],
+      "hits": [
+        {
+          "v": 32,
+          "pre": "…For John came to y’all in the way of ",
+          "hit": "righteousness",
+          "post": ", and y’all did not trust him; but the tax collectors a…"
+        }
+      ],
+      "total": 1
+    },
+    "sea": {
+      "count": 1,
+      "verses": [
+        21
+      ],
+      "hits": [
+        {
+          "v": 21,
+          "pre": "…ay to this mountain, ‘Be lifted up and thrown into the ",
+          "hit": "sea",
+          "post": ",’ it will happen.…"
+        }
+      ],
+      "total": 1
+    },
+    "seek": {
+      "count": 1,
+      "verses": [
+        46
+      ],
+      "hits": [
+        {
+          "v": 46,
+          "pre": "…and ",
+          "hit": "seeking",
+          "post": " to seize him, they feared the crowds, because they hel…"
+        }
+      ],
+      "total": 1
+    },
+    "shaken": {
+      "count": 1,
+      "verses": [
+        10
+      ],
+      "hits": [
+        {
+          "v": 10,
+          "pre": "…And when he had entered Jerusalem, the whole city was ",
+          "hit": "shaken",
+          "post": ", saying, “Who is this?”…"
+        }
+      ],
+      "total": 1
+    },
+    "son-of-david": {
+      "count": 2,
+      "verses": [
+        9,
+        15
+      ],
+      "hits": [
+        {
+          "v": 9,
+          "pre": "…ose following were crying out, saying, “Hosanna to the ",
+          "hit": "Son of David",
+          "post": "! Blessed is the one who comes in the name of Yahweh! H…"
+        },
+        {
+          "v": 15,
+          "pre": "…n crying out in the temple and saying, “Hosanna to the ",
+          "hit": "Son of David",
+          "post": ",” they were indignant,…"
+        }
+      ],
+      "total": 2
+    },
+    "stone": {
+      "count": 2,
+      "verses": [
+        42,
+        44
+      ],
+      "hits": [
+        {
+          "v": 42,
+          "pre": "…to them, “Have y’all never read in the Scriptures, ‘A ",
+          "hit": "stone",
+          "post": " that the builders rejected, this one has become the co…"
+        },
+        {
+          "v": 44,
+          "pre": "…And the one who falls on this ",
+          "hit": "stone",
+          "post": " will be broken to pieces; and on whomever it falls, it…"
+        }
+      ],
+      "total": 2
+    },
+    "temple": {
+      "count": 5,
+      "verses": [
+        12,
+        14,
+        15,
+        23
+      ],
+      "hits": [
+        {
+          "v": 12,
+          "pre": "…And Jesus entered into the ",
+          "hit": "temple",
+          "post": " and threw out all those selling and buying in the temp…"
+        },
+        {
+          "v": 12,
+          "pre": "…And Jesus entered into the ",
+          "hit": "temple",
+          "post": " and threw out all those selling and buying in the temp…"
+        },
+        {
+          "v": 14,
+          "pre": "…And blind and lame came to him in the ",
+          "hit": "temple",
+          "post": ", and he healed them.…"
+        },
+        {
+          "v": 15,
+          "pre": "…things that he did, and the children crying out in the ",
+          "hit": "temple",
+          "post": " and saying, “Hosanna to the Son of David,” they were i…"
+        },
+        {
+          "v": 23,
+          "pre": "…And when he had come into the ",
+          "hit": "temple",
+          "post": ", the chief priests and the elders of the people came t…"
+        }
+      ],
+      "total": 5
+    },
+    "tenant": {
+      "count": 6,
+      "verses": [
+        33,
+        34,
+        35,
+        38,
+        40,
+        41
+      ],
+      "hits": [
+        {
+          "v": 33,
+          "pre": "…a winepress in it and built a tower, and leased it to ",
+          "hit": "tenant farmers",
+          "post": " and went abroad.…"
+        },
+        {
+          "v": 34,
+          "pre": "…son of the fruits drew near, he sent his slaves to the ",
+          "hit": "tenant farmers",
+          "post": " to receive his fruits.…"
+        },
+        {
+          "v": 35,
+          "pre": "…And the ",
+          "hit": "tenant farmers",
+          "post": ", taking his slaves, beat one, killed another, and ston…"
+        },
+        {
+          "v": 38,
+          "pre": "…But the ",
+          "hit": "tenant farmers",
+          "post": ", seeing the son, said among themselves, ‘This is the h…"
+        },
+        {
+          "v": 40,
+          "pre": "…master of the vineyard comes, what will he do to those ",
+          "hit": "tenant farmers",
+          "post": "?”…"
+        },
+        {
+          "v": 41,
+          "pre": "…destroy them, and he will lease the vineyard to other ",
+          "hit": "tenant farmers",
+          "post": " who will give him the fruits in their seasons.”…"
+        }
+      ],
+      "total": 6
+    },
+    "throw": {
+      "count": 3,
+      "verses": [
+        12,
+        21,
+        39
+      ],
+      "hits": [
+        {
+          "v": 12,
+          "pre": "…And Jesus entered into the temple and ",
+          "hit": "threw out",
+          "post": " all those selling and buying in the temple, and he ove…"
+        },
+        {
+          "v": 21,
+          "pre": "…even if y’all say to this mountain, ‘Be lifted up and ",
+          "hit": "thrown",
+          "post": " into the sea,’ it will happen.…"
+        },
+        {
+          "v": 39,
+          "pre": "…And taking him, they ",
+          "hit": "threw him out",
+          "post": " of the vineyard and killed him.…"
+        }
+      ],
+      "total": 3
+    },
+    "vineyard": {
+      "count": 5,
+      "verses": [
+        28,
+        33,
+        39,
+        40,
+        41
+      ],
+      "hits": [
+        {
+          "v": 28,
+          "pre": "…ng to the first he said, ‘Child, go, work today in the ",
+          "hit": "vineyard",
+          "post": ".’…"
+        },
+        {
+          "v": 33,
+          "pre": "…There was a man, a master of the house, who planted a ",
+          "hit": "vineyard",
+          "post": " and put a hedge around it and dug a winepress in it an…"
+        },
+        {
+          "v": 39,
+          "pre": "…And taking him, they threw him out of the ",
+          "hit": "vineyard",
+          "post": " and killed him.…"
+        },
+        {
+          "v": 40,
+          "pre": "…So when the master of the ",
+          "hit": "vineyard",
+          "post": " comes, what will he do to those tenant farmers?”…"
+        },
+        {
+          "v": 41,
+          "pre": "…Wretchedly he will destroy them, and he will lease the ",
+          "hit": "vineyard",
+          "post": " to other tenant farmers who will give him the fruits i…"
+        }
+      ],
+      "total": 5
     }
   }
 }

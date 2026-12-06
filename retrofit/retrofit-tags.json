@@ -737,6 +737,230 @@
       "root": "blind",
       "text": "blind",
       "w": "01122205"
+    },
+    {
+      "unit": "unit-01",
+      "verse": "1:22",
+      "root": "prophet",
+      "text": "prophet",
+      "w": "01012213"
+    },
+    {
+      "unit": "unit-02",
+      "verse": "2:5",
+      "root": "prophet",
+      "text": "prophet",
+      "w": "01020514"
+    },
+    {
+      "unit": "unit-02",
+      "verse": "2:15",
+      "root": "prophet",
+      "text": "prophet",
+      "w": "01021516"
+    },
+    {
+      "unit": "unit-02",
+      "verse": "2:17",
+      "root": "prophet",
+      "text": "prophet",
+      "w": "01021708"
+    },
+    {
+      "unit": "unit-02",
+      "verse": "2:23",
+      "root": "prophet",
+      "text": "prophets",
+      "w": "01022314"
+    },
+    {
+      "unit": "unit-03",
+      "verse": "3:3",
+      "root": "prophet",
+      "text": "prophet",
+      "w": "01030309"
+    },
+    {
+      "unit": "unit-03",
+      "verse": "4:5",
+      "root": "temple",
+      "text": "temple",
+      "w": "01040517"
+    },
+    {
+      "unit": "unit-04",
+      "verse": "4:14",
+      "root": "prophet",
+      "text": "prophet",
+      "w": "01041408"
+    },
+    {
+      "unit": "unit-05",
+      "verse": "5:12",
+      "root": "prophet",
+      "text": "prophets",
+      "w": "01051216"
+    },
+    {
+      "unit": "unit-05",
+      "verse": "5:17",
+      "root": "prophet",
+      "text": "Prophets",
+      "w": "01051710"
+    },
+    {
+      "unit": "unit-07",
+      "verse": "7:12",
+      "root": "prophet",
+      "text": "Prophets",
+      "w": "01071223"
+    },
+    {
+      "unit": "unit-07",
+      "verse": "7:15",
+      "root": "prophet",
+      "text": "sham-prophets",
+      "w": "01071504"
+    },
+    {
+      "unit": "unit-07",
+      "verse": "7:22",
+      "root": "prophet",
+      "text": "prophesy",
+      "w": "01072214"
+    },
+    {
+      "unit": "unit-08",
+      "verse": "8:17",
+      "root": "prophet",
+      "text": "prophet",
+      "w": "01081708"
+    },
+    {
+      "unit": "unit-10",
+      "verse": "10:41",
+      "root": "prophet",
+      "text": "prophet",
+      "w": "01104103"
+    },
+    {
+      "unit": "unit-10",
+      "verse": "10:41",
+      "root": "prophet",
+      "text": "prophet",
+      "w": "01104106"
+    },
+    {
+      "unit": "unit-10",
+      "verse": "10:41",
+      "root": "prophet",
+      "text": "prophet",
+      "w": "01104108"
+    },
+    {
+      "unit": "unit-11",
+      "verse": "11:9",
+      "root": "prophet",
+      "text": "prophet",
+      "w": "01110904"
+    },
+    {
+      "unit": "unit-11",
+      "verse": "11:9",
+      "root": "prophet",
+      "text": "prophet",
+      "w": "01110911"
+    },
+    {
+      "unit": "unit-11",
+      "verse": "11:13",
+      "root": "prophet",
+      "text": "prophets",
+      "w": "01111304"
+    },
+    {
+      "unit": "unit-11",
+      "verse": "11:13",
+      "root": "prophet",
+      "text": "prophesied",
+      "w": "01111310"
+    },
+    {
+      "unit": "unit-12",
+      "verse": "12:17",
+      "root": "prophet",
+      "text": "prophet",
+      "w": "01121708"
+    },
+    {
+      "unit": "unit-12",
+      "verse": "12:39",
+      "root": "prophet",
+      "text": "prophet",
+      "w": "01123923"
+    },
+    {
+      "unit": "unit-12",
+      "verse": "12:5",
+      "root": "temple",
+      "text": "temple",
+      "w": "01120514"
+    },
+    {
+      "unit": "unit-12",
+      "verse": "12:6",
+      "root": "temple",
+      "text": "temple",
+      "w": "01120606"
+    },
+    {
+      "unit": "unit-13",
+      "verse": "13:14",
+      "root": "prophet",
+      "text": "prophecy",
+      "w": "01131405"
+    },
+    {
+      "unit": "unit-13",
+      "verse": "13:17",
+      "root": "prophet",
+      "text": "prophets",
+      "w": "01131707"
+    },
+    {
+      "unit": "unit-13",
+      "verse": "13:35",
+      "root": "prophet",
+      "text": "prophet",
+      "w": "01133507"
+    },
+    {
+      "unit": "unit-14",
+      "verse": "13:57",
+      "root": "prophet",
+      "text": "prophet",
+      "w": "01135712"
+    },
+    {
+      "unit": "unit-14",
+      "verse": "14:5",
+      "root": "prophet",
+      "text": "prophet",
+      "w": "01140510"
+    },
+    {
+      "unit": "unit-15",
+      "verse": "15:7",
+      "root": "prophet",
+      "text": "prophesied",
+      "w": "01150703"
+    },
+    {
+      "unit": "unit-16",
+      "verse": "16:14",
+      "root": "prophet",
+      "text": "prophets",
+      "w": "01161418"
     }
   ]
 }

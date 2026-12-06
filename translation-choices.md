@@ -183,3 +183,7 @@ Used consistently where they've appeared, not tracked book-wide.
 - **crucify** — stauroō (20:19), the verb of the thread `cross`; the gloss ties it to the noun stauros. Added with unit 20.
 - **master it down over, lord it over** — katakyrieuō (20:25), keeping "Master" for kyrios; the compound's "down" stays audible (France, D&A). Unit-local root `master-down`.
 - **hire** — misthoomai (20:1, 7), shown under the `wage` colour; the gloss explains the link to misthos. Added with unit 20.
+- **bandit, a den of bandits** — lēstēs (21:13); Lane chose it over "robber". Added with unit 21.
+- **cornerstone** — kephalē gōnias, "head of the corner" (21:42); Lane's choice.
+- **change one's mind** — metamelomai (21:29, 32; 27:3), kept apart from "turn" (metanoeō).
+- **Blessed** — eulogēmenos in the acclamation of 21:9 (and likely 23:39); the gloss marks that it is not makarios.

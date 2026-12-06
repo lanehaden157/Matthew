@@ -6,11 +6,11 @@
   "abbrev": "Matt",
   "language": "greek",
   "versification": "source",
-  "core": "0.36.1",
+  "core": "0.39.0",
   "hub": "https://lanehaden157.github.io/bible/",
   "overlay": "discourse",
   "unit_count": 28,
-  "units_built": 20,
+  "units_built": 21,
   "files": {
     "units.json": {
       "schema": 1

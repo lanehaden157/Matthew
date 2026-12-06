@@ -1276,10 +1276,98 @@
     {
       "n": 21,
       "slug": "unit-21",
-      "passage": "Matthew 21:1-46",
+      "passage": "Matthew 21:1–46",
       "title": "The King Enters; the Temple Judged",
       "movement": 3,
-      "built": false
+      "built": true,
+      "roots": {
+        "donkey": {
+          "color": "#b1481f",
+          "translit": "onos",
+          "gloss": "donkey",
+          "example": "a donkey tied",
+          "echo": "Zech 9:9 with Isa 62:11 — the king comes to the daughter of Zion on a donkey; the opening words are Isaiah’s, where salvation is arriving, and the Greek of Zechariah has “pack animal” here"
+        },
+        "colt": {
+          "color": "#8c6d1f",
+          "translit": "pōlos",
+          "gloss": "colt, foal",
+          "example": "and a colt with her",
+          "echo": "Gen 49:11; Zech 9:9 — Judah’s ruler ties his foal, and Zion’s king rides one"
+        },
+        "hosanna": {
+          "color": "#55642f",
+          "translit": "hōsanna",
+          "gloss": "hosanna, from the Hebrew for “save now”",
+          "example": "Hosanna to the Son of David",
+          "echo": "Ps 118:25–26 — “save us now”, and then “blessed is he who comes”, from a festival psalm"
+        },
+        "shaken": {
+          "color": "#7a3f5c",
+          "translit": "seiō",
+          "gloss": "shake, as an earthquake does",
+          "example": "the whole city was shaken",
+          "echo": "Matt 27:51; 28:4 — the earth is shaken at the death, and the guards at the tomb"
+        },
+        "bandit": {
+          "color": "#2f4f7a",
+          "translit": "lēstēs",
+          "gloss": "bandit, violent robber",
+          "example": "a den of bandits",
+          "echo": "Jer 7:11 — has this house become a den of robbers? The word returns for the two crucified with Jesus (27:38, 44)"
+        },
+        "prayer": {
+          "color": "#a67c1e",
+          "translit": "proseuchē",
+          "gloss": "prayer",
+          "example": "a house of prayer",
+          "echo": "Isa 56:7 — my house will be called a house of prayer for all peoples"
+        },
+        "praise": {
+          "color": "#1e7a5c",
+          "translit": "ainos",
+          "gloss": "praise",
+          "example": "you have prepared praise",
+          "echo": "Ps 8:2 — babes and infants; the Hebrew has “strength” where the Greek has “praise”"
+        },
+        "fig-tree": {
+          "color": "#005847",
+          "translit": "sykē",
+          "gloss": "fig tree",
+          "example": "one fig tree on the road",
+          "echo": "Jer 8:13; Mic 7:1 — no figs on the fig tree, and the early fig longed for and not found"
+        },
+        "changed-mind": {
+          "color": "#006494",
+          "translit": "metamelomai",
+          "gloss": "change one’s mind, regret",
+          "example": "later he changed his mind",
+          "echo": "Matt 27:3 — Judas changes his mind when he sees Jesus condemned"
+        },
+        "vineyard": {
+          "color": "#5a5a9c",
+          "translit": "ampelōn",
+          "gloss": "vineyard",
+          "example": "who planted a vineyard",
+          "echo": "Isa 5:1–7 — the song of the beloved’s vineyard, which is the house of Israel"
+        },
+        "tenant": {
+          "color": "#945042",
+          "translit": "geōrgos",
+          "gloss": "tenant farmer, worker of the land",
+          "example": "leased it to tenant farmers"
+        },
+        "stone": {
+          "color": "#a24860",
+          "translit": "lithos",
+          "gloss": "stone",
+          "example": "A stone that the builders rejected",
+          "echo": "Ps 118:22–23 — the rejected stone made the cornerstone, in the same psalm the crowd sings at the gate"
+        }
+      },
+      "contract": "0.39.0",
+      "discourse": false,
+      "descriptor": "the ride in, the tables, the fig tree, and two parables against the leaders"
     },
     {
       "n": 22,
