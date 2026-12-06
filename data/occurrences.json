@@ -1201,6 +1201,21 @@
       ],
       "total": 1
     },
+    "command": {
+      "count": 1,
+      "verses": [
+        6
+      ],
+      "hits": [
+        {
+          "v": 6,
+          "pre": "…, throw yourself down; for it stands written: 'He will ",
+          "hit": "command",
+          "post": " his angels concerning you, and upon their hands they w…"
+        }
+      ],
+      "total": 1
+    },
     "father": {
       "count": 1,
       "verses": [
@@ -2248,6 +2263,21 @@
       ],
       "total": 1
     },
+    "command": {
+      "count": 1,
+      "verses": [
+        19
+      ],
+      "hits": [
+        {
+          "v": 19,
+          "pre": "…Whoever therefore relaxes one of the least of these ",
+          "hit": "commandments",
+          "post": " and so teaches men shall be called least in the kingdo…"
+        }
+      ],
+      "total": 1
+    },
     "enemy": {
       "count": 2,
       "verses": [
@@ -2444,6 +2474,21 @@
       ],
       "total": 1
     },
+    "good": {
+      "count": 1,
+      "verses": [
+        45
+      ],
+      "hits": [
+        {
+          "v": 45,
+          "pre": "…e skies, for he makes his sun rise on the evil and the ",
+          "hit": "good",
+          "post": " and rains on the just and the unjust.…"
+        }
+      ],
+      "total": 1
+    },
     "hand-over": {
       "count": 1,
       "verses": [
@@ -2529,6 +2574,21 @@
           "pre": "…upon the lampstand, and it shines for all those in the ",
           "hit": "house",
           "post": ".…"
+        }
+      ],
+      "total": 1
+    },
+    "inherit": {
+      "count": 1,
+      "verses": [
+        5
+      ],
+      "hits": [
+        {
+          "v": 5,
+          "pre": "…Blessed are the gentle, for they shall ",
+          "hit": "inherit",
+          "post": " the earth.…"
         }
       ],
       "total": 1
@@ -4021,6 +4081,35 @@
       ],
       "total": 3
     },
+    "good": {
+      "count": 4,
+      "verses": [
+        11,
+        17,
+        18
+      ],
+      "hits": [
+        {
+          "v": 11,
+          "pre": "…So if y'all, being evil, know how to give ",
+          "hit": "good",
+          "post": " gifts to y'all's children, how much more will y'all's…"
+        },
+        {
+          "v": 17,
+          "pre": "…So every ",
+          "hit": "good",
+          "post": " tree makes fine fruit, but the rotten tree makes evil…"
+        },
+        {
+          "v": 18,
+          "pre": "…A ",
+          "hit": "good",
+          "post": " tree cannot make evil fruits, and a rotten tree cannot…"
+        }
+      ],
+      "total": 4
+    },
     "house": {
       "count": 4,
       "verses": [
@@ -4138,6 +4227,21 @@
           "pre": "…I never knew y'all. Get away from me, y'all workers of ",
           "hit": "lawlessness",
           "post": ".\" (Ps 6:8)…"
+        }
+      ],
+      "total": 1
+    },
+    "life": {
+      "count": 1,
+      "verses": [
+        14
+      ],
+      "hits": [
+        {
+          "v": 14,
+          "pre": "…the gate and squeezed is the road that leads off into ",
+          "hit": "life",
+          "post": " — and few are the ones who find it.…"
         }
       ],
       "total": 1
@@ -4405,6 +4509,21 @@
         }
       ],
       "total": 3
+    },
+    "charge-sharply": {
+      "count": 1,
+      "verses": [
+        26
+      ],
+      "hits": [
+        {
+          "v": 26,
+          "pre": "…ds, y'all little-faiths?\" Then, having been raised, he ",
+          "hit": "charged",
+          "post": " the winds and the sea sharply, and there was a great s…"
+        }
+      ],
+      "total": 1
     },
     "clean": {
       "count": 3,
@@ -6682,6 +6801,21 @@
       ],
       "total": 2
     },
+    "child": {
+      "count": 1,
+      "verses": [
+        16
+      ],
+      "hits": [
+        {
+          "v": 16,
+          "pre": "…ut to what shall I compare this generation? It is like ",
+          "hit": "children",
+          "post": " sitting in the marketplaces, who call out to the other…"
+        }
+      ],
+      "total": 1
+    },
     "clean": {
       "count": 1,
       "verses": [
@@ -7341,6 +7475,21 @@
       ],
       "total": 1
     },
+    "charge-sharply": {
+      "count": 1,
+      "verses": [
+        16
+      ],
+      "hits": [
+        {
+          "v": 16,
+          "pre": "…and he ",
+          "hit": "charged them sharply",
+          "post": " that they not make him manifest,…"
+        }
+      ],
+      "total": 1
+    },
     "clean": {
       "count": 1,
       "verses": [
@@ -7587,6 +7736,28 @@
           "pre": "…worse than the first. So it will be also for this evil ",
           "hit": "generation",
           "post": ".\"…"
+        }
+      ],
+      "total": 4
+    },
+    "good": {
+      "count": 4,
+      "verses": [
+        34,
+        35
+      ],
+      "hits": [
+        {
+          "v": 34,
+          "pre": "…Offspring of vipers! How can y'all speak ",
+          "hit": "good",
+          "post": " things, being evil? For out of the overflow of the hea…"
+        },
+        {
+          "v": 35,
+          "pre": "…The ",
+          "hit": "good",
+          "post": " person out of the good treasure throws out good things…"
         }
       ],
       "total": 4
@@ -9507,6 +9678,21 @@
       ],
       "total": 3
     },
+    "rich": {
+      "count": 1,
+      "verses": [
+        22
+      ],
+      "hits": [
+        {
+          "v": 22,
+          "pre": "…e care that pulls apart, of the age, and the deceit of ",
+          "hit": "wealth",
+          "post": " choke the word, and it becomes fruitless.…"
+        }
+      ],
+      "total": 1
+    },
     "righteous": {
       "count": 3,
       "verses": [
@@ -10109,6 +10295,21 @@
         }
       ],
       "total": 2
+    },
+    "child": {
+      "count": 1,
+      "verses": [
+        21
+      ],
+      "hits": [
+        {
+          "v": 21,
+          "pre": "…ing were about five thousand men, apart from women and ",
+          "hit": "children",
+          "post": ".…"
+        }
+      ],
+      "total": 1
     },
     "compassion": {
       "count": 1,
@@ -10958,6 +11159,36 @@
           "pre": "…And look: a ",
           "hit": "Canaanite",
           "post": " woman, coming out from those borders, kept crying out,…"
+        }
+      ],
+      "total": 1
+    },
+    "child": {
+      "count": 1,
+      "verses": [
+        38
+      ],
+      "hits": [
+        {
+          "v": 38,
+          "pre": "…se eating were four thousand men, apart from women and ",
+          "hit": "children",
+          "post": ".…"
+        }
+      ],
+      "total": 1
+    },
+    "command": {
+      "count": 1,
+      "verses": [
+        3
+      ],
+      "hits": [
+        {
+          "v": 3,
+          "pre": "…ring, said to them, \"Why do y'all also step across the ",
+          "hit": "commandment",
+          "post": " of God because of your handing-down?…"
         }
       ],
       "total": 1
@@ -12026,6 +12257,43 @@
           "pre": "…And he was ",
           "hit": "changed in form",
           "post": " in front of them, and his face shone like the sun, and…"
+        }
+      ],
+      "total": 1
+    },
+    "charge-sharply": {
+      "count": 2,
+      "verses": [
+        18,
+        22
+      ],
+      "hits": [
+        {
+          "v": 22,
+          "pre": "…And Peter, taking him aside, began to ",
+          "hit": "charge him sharply",
+          "post": ", saying, \"God be gracious to you, Master! This shall b…"
+        },
+        {
+          "v": 18,
+          "pre": "…And Jesus ",
+          "hit": "charged it sharply",
+          "post": ", and the demon went out from him, and the boy was heal…"
+        }
+      ],
+      "total": 2
+    },
+    "command": {
+      "count": 1,
+      "verses": [
+        9
+      ],
+      "hits": [
+        {
+          "v": 9,
+          "pre": "…And as they were coming down from the mountain, Jesus ",
+          "hit": "commanded",
+          "post": " them, saying, \"Tell no one the vision until the Son of…"
         }
       ],
       "total": 1
@@ -13126,6 +13394,28 @@
         }
       ],
       "total": 1
+    },
+    "life": {
+      "count": 2,
+      "verses": [
+        8,
+        9
+      ],
+      "hits": [
+        {
+          "v": 8,
+          "pre": "…d throw it from you; it is better for you to come into ",
+          "hit": "life",
+          "post": " maimed or lame than, having two hands or two feet, to…"
+        },
+        {
+          "v": 9,
+          "pre": "…d throw it from you; it is better for you to come into ",
+          "hit": "life",
+          "post": " one-eyed than, having two eyes, to be thrown into the…"
+        }
+      ],
+      "total": 2
     },
     "long-tempered": {
       "count": 2,

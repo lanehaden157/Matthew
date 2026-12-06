@@ -961,6 +961,181 @@
       "root": "prophet",
       "text": "prophets",
       "w": "01161418"
+    },
+    {
+      "unit": "unit-03",
+      "verse": "4:6",
+      "root": "command",
+      "text": "command",
+      "w": "01040618"
+    },
+    {
+      "unit": "unit-05",
+      "verse": 5,
+      "root": "inherit",
+      "text": "inherit",
+      "w": "01050506"
+    },
+    {
+      "unit": "unit-05",
+      "verse": 45,
+      "root": "good",
+      "text": "good",
+      "w": "01054518"
+    },
+    {
+      "unit": "unit-05",
+      "verse": 19,
+      "root": "command",
+      "text": "commandments",
+      "w": "01051907"
+    },
+    {
+      "unit": "unit-07",
+      "verse": 11,
+      "root": "good",
+      "text": "good",
+      "w": "01071108"
+    },
+    {
+      "unit": "unit-07",
+      "verse": 11,
+      "root": "good",
+      "text": "good",
+      "w": "01071123"
+    },
+    {
+      "unit": "unit-07",
+      "verse": 17,
+      "root": "good",
+      "text": "good",
+      "w": "01071704"
+    },
+    {
+      "unit": "unit-07",
+      "verse": 18,
+      "root": "good",
+      "text": "good",
+      "w": "01071804"
+    },
+    {
+      "unit": "unit-07",
+      "verse": 14,
+      "root": "life",
+      "text": "life",
+      "w": "01071413"
+    },
+    {
+      "unit": "unit-08",
+      "verse": 26,
+      "root": "charge-sharply",
+      "text": "charged",
+      "w": "01082610"
+    },
+    {
+      "unit": "unit-11",
+      "verse": 16,
+      "root": "child",
+      "text": "children",
+      "w": "01111609"
+    },
+    {
+      "unit": "unit-12",
+      "verse": 34,
+      "root": "good",
+      "text": "good",
+      "w": "01123405"
+    },
+    {
+      "unit": "unit-12",
+      "verse": 35,
+      "root": "good",
+      "text": "good",
+      "w": "01123502"
+    },
+    {
+      "unit": "unit-12",
+      "verse": 35,
+      "root": "good",
+      "text": "good",
+      "w": "01123506"
+    },
+    {
+      "unit": "unit-12",
+      "verse": 35,
+      "root": "good",
+      "text": "good",
+      "w": "01123509"
+    },
+    {
+      "unit": "unit-12",
+      "verse": 16,
+      "root": "charge-sharply",
+      "text": "charged them sharply",
+      "w": "01121602"
+    },
+    {
+      "unit": "unit-13",
+      "verse": 22,
+      "root": "rich",
+      "text": "wealth",
+      "w": "01132223"
+    },
+    {
+      "unit": "unit-14",
+      "verse": "14:21",
+      "root": "child",
+      "text": "children",
+      "w": "01142111"
+    },
+    {
+      "unit": "unit-15",
+      "verse": 38,
+      "root": "child",
+      "text": "children",
+      "w": "01153810"
+    },
+    {
+      "unit": "unit-15",
+      "verse": 3,
+      "root": "command",
+      "text": "commandment",
+      "w": "01150312"
+    },
+    {
+      "unit": "unit-17",
+      "verse": "16:22",
+      "root": "charge-sharply",
+      "text": "charge him sharply",
+      "w": "01162207"
+    },
+    {
+      "unit": "unit-17",
+      "verse": "17:18",
+      "root": "charge-sharply",
+      "text": "charged it sharply",
+      "w": "01171802"
+    },
+    {
+      "unit": "unit-17",
+      "verse": "17:9",
+      "root": "command",
+      "text": "commanded",
+      "w": "01170907"
+    },
+    {
+      "unit": "unit-18",
+      "verse": 8,
+      "root": "life",
+      "text": "life",
+      "w": "01180824"
+    },
+    {
+      "unit": "unit-18",
+      "verse": 9,
+      "root": "life",
+      "text": "life",
+      "w": "01180920"
     }
   ]
 }
