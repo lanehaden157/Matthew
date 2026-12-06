@@ -274,3 +274,5 @@ Read this first. 3 lines max per session.
 - 2026-10-30: Unit 18 ported (debt, gain, mikros promoted); instruction docs trimmed.
 - 2026-11-04: Core 0.25.0 vendored; field, style ref, translation-choices aligned.
 - 2026-11-05: Core 0.27.0 vendored (0.26.0 earlier); three-chat loop and template changes taken, base recorded. Packs from unit 19 only; `lxx --checks` covers Greek checks. Units 1-13 still boxed.
+- 2026-11-11: Lean instructions (core 0.30.1 vendored): `CLAUDE.md` imports the shared guide, style reference holds only this book's differences, field points each chat at its card; workflow, handoff and ledger templates, `canon-decisions.md` and `project-side/README.md` removed; logs and summaries moved to `history/`. Pushed and synced; field needs a re-paste.
+- 2026-11-19: Unit 19 ported; 8 threads promoted (inherit, rich, good, charge-sharply, child, whole, command, life), deuro added to come-here; old local roots command/life/whole renamed order/psyche/holos. Pushed and synced.
