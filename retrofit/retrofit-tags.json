@@ -221,6 +221,12 @@
     }
   ],
   "add": [
+    {"unit": "unit-05", "verse": 43, "root": "love", "text": "love", "w": "01054304", "why": "Agapēseis 5:43"},
+    {"unit": "unit-05", "verse": 44, "root": "love", "text": "love", "w": "01054405", "why": "agapate 5:44"},
+    {"unit": "unit-05", "verse": 46, "root": "love", "text": "love", "w": "01054603", "why": "agapēsēte 5:46"},
+    {"unit": "unit-05", "verse": 46, "root": "love", "text": "loving", "w": "01054605", "why": "agapōntas 5:46"},
+    {"unit": "unit-06", "verse": 24, "root": "love", "text": "love", "w": "01062414", "why": "agapēsei 6:24"},
+    {"unit": "unit-19", "verse": 19, "root": "love", "text": "love", "w": "01191908", "why": "Agapēseis 19:19"},
     {
       "_c": "Occurrences the audit found untagged once these roots existed (the 'learn' and 'clean' threads had no stem entry before, so were never audited). Coverage policy: every occurrence is tagged."
     },

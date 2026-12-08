@@ -241,6 +241,11 @@
           "unit": 11,
           "ref": "11:13",
           "note": "'all the prophets and the law' — the inclusio's own vocabulary returns, order reversed, prophets now first; reopened after being marked closed at 7:12"
+        },
+        {
+          "unit": 22,
+          "ref": "22:40",
+          "note": "The Sermon’s frame phrase returns: both hang on love."
         }
       ],
       "note": "Frames the body of the Sermon, opened 5:17 and closed 7:12. Spanned Units 5-7; now closed."
@@ -320,6 +325,11 @@
           "unit": 19,
           "ref": "19:14, 27, 29",
           "note": "The same verb: let the children alone, we left all things, whoever left houses."
+        },
+        {
+          "unit": 22,
+          "ref": "22:22, 25",
+          "note": "They leave him; a brother leaves his wife."
         }
       ],
       "note": "Same verb for letting go a debt, a fever, a boat, the dead. Unit 6 prayer -> Unit 8 healings -> Unit 9 forgiveness."
@@ -412,6 +422,11 @@
           "unit": 21,
           "ref": "21:12, 21, 39",
           "note": "Sellers thrown out, a mountain thrown into the sea, a son thrown out of the vineyard."
+        },
+        {
+          "unit": 22,
+          "ref": "22:13",
+          "note": "Thrown out into the outer darkness."
         }
       ],
       "note": "Unit 8 cluster: the tormented servant thrown down (8:6), the sons of the kingdom cast out (8:12), the fever, the storm. Watch for the dragnet and the outer darkness later."
@@ -1017,6 +1032,11 @@
           "unit": 21,
           "ref": "21:41",
           "note": "The hearers’ own sentence: he will destroy them."
+        },
+        {
+          "unit": 22,
+          "ref": "22:7",
+          "note": "The king destroys the murderers."
         }
       ],
       "note": "apollymi — the lost sheep (10:6), then the losing that is done on purpose (10:39) and a reward never lost (10:42); the lost sheep returns at 15:24 and 18:12-14."
@@ -1212,6 +1232,11 @@
           "unit": 21,
           "ref": "21:38",
           "note": "The summons that called fishers now calls to a murder."
+        },
+        {
+          "unit": 22,
+          "ref": "22:4",
+          "note": "The summons to the fishers now calls to a feast."
         }
       ],
       "note": "deute — 'come here, and I will make you fishers of men' (4:19) is the thread's true open; the invitation returns at 11:28 to all who labor."
@@ -1576,6 +1601,11 @@
         {
           "unit": 12,
           "ref": "12:28, 31-32"
+        },
+        {
+          "unit": 22,
+          "ref": "22:43",
+          "note": "David speaks in the Spirit."
         }
       ],
       "note": "pneuma — conceived of the Holy Spirit (1:18) to the Spirit descending like a dove (3:16) to the Sermon's first beatitude (5:3) to the unforgivable sin against the Spirit (12:31-32).",
@@ -1641,6 +1671,11 @@
           "unit": 21,
           "ref": "21:31, 43",
           "note": "Others go into the kingdom of God ahead; it is taken and given."
+        },
+        {
+          "unit": 22,
+          "ref": "22:2",
+          "note": "A kingdom pictured as a son’s wedding feast."
         }
       ],
       "note": "basileia — 'the kingdom of the skies has drawn near' (3:2, 4:17) governs the Sermon's beatitudes and the parables to come. Distinct from basileus 'king' (10:18, 17:25, 18:23, 22:2), a different word not tracked here.",
@@ -1682,6 +1717,11 @@
           "unit": 20,
           "ref": "20:15",
           "note": "The evil eye of the Sermon (6:23) turned on God’s own goodness."
+        },
+        {
+          "unit": 22,
+          "ref": "22:10, 18",
+          "note": "Evil and good at one table; the questioners’ evil."
         }
       ],
       "note": "ponēros — tagged from its first occurrence (5:11) but the tracked thread proper opens at the Lord's Prayer's 'deliver us from the evil one' (6:13), which the Sermon and the parables keep answering.",
@@ -2007,6 +2047,11 @@
           "unit": 21,
           "ref": "21:1, 6, 20",
           "note": "The learners fetch the animals, and later marvel at the tree."
+        },
+        {
+          "unit": 22,
+          "ref": "22:16",
+          "note": "The Pharisees have learners too."
         }
       ],
       "note": "mathētēs — 'learner,' from manthanō, 'to learn.' Rendered 'learner' rather than the loan-word 'disciple' throughout the running translation, to keep the ordinary sense of the word audible."
@@ -2033,6 +2078,11 @@
           "unit": 14,
           "ref": "13:58",
           "note": "few acts of power at home, for lack of trust — and Herod credits the acts of power to a dead John (14:2)"
+        },
+        {
+          "unit": 22,
+          "ref": "22:29",
+          "note": "Not knowing the power of God."
         }
       ],
       "note": "dynamis — 'act of power, mighty work.' Kept literal rather than 'miracle' (which implies a modern category of the supernatural Matthew doesn't use) or 'power' alone (which loses the countable, event-shaped sense — these are things done, plural)."
@@ -2366,6 +2416,11 @@
           "unit": 20,
           "ref": "20:15",
           "note": "Is it not permitted me? The Sabbath-quarrel word, now asked of God’s right to give."
+        },
+        {
+          "unit": 22,
+          "ref": "22:17",
+          "note": "The legal question, now about Caesar."
         }
       ],
       "note": "Promoted at the unit-12 port (2026-09-20). The legal-question verb; every Matthean use is a dispute over what Torah allows (14:4, 19:3, 20:15, 22:17, 27:6)."
@@ -2382,7 +2437,13 @@
         "unit": 12,
         "ref": "12:14"
       },
-      "payoffs": [],
+      "payoffs": [
+        {
+          "unit": 22,
+          "ref": "22:15",
+          "note": "The leaders take counsel again."
+        }
+      ],
       "note": "Promoted at the unit-12 port (2026-09-20). The leaders 'take counsel' — 12:14, 22:15, 27:1, 27:7, 28:12: the plot from the Sabbath healing to the bribed guards."
     },
     {
@@ -2541,6 +2602,11 @@
           "unit": 19,
           "ref": "19:8",
           "note": "Moses allowed it toward y'all's heart-hardness: the heart that needs the surgery Deuteronomy names."
+        },
+        {
+          "unit": 22,
+          "ref": "22:37",
+          "note": "With all your heart."
         }
       ],
       "note": "Promoted at the unit-13 port (2026-09-26): kardia, every form. Ahead: 15:8–19 (heart vs lips; what defiles) and 22:37 (the Shema)."
@@ -2588,6 +2654,11 @@
           "unit": 13,
           "ref": "13:25, 28, 39",
           "note": "an enemy sowed the weeds; 'the enemy who sowed them is the slanderer'"
+        },
+        {
+          "unit": 22,
+          "ref": "22:44",
+          "note": "Enemies put under his feet."
         }
       ],
       "note": "Promoted at the unit-13 port (2026-09-26): echthros / echthra. Ahead: 22:44."
@@ -2681,6 +2752,11 @@
           "unit": 18,
           "ref": "18:20",
           "note": "Two or three gathered into his name: the harvest-gathering verb now names the community itself."
+        },
+        {
+          "unit": 22,
+          "ref": "22:10, 34, 41",
+          "note": "Guests gathered in; then the Pharisees gathered against him."
         }
       ],
       "note": "Promoted at the unit-13 port (2026-09-26): synagō · episynagō; synagōgē (synagogue) is a separate word and not tagged. John's harvest (3:12) is reframed as delayed at 13:30. Ahead: 22:10–34; 24:28, 31; 25:24–26."
@@ -2775,6 +2851,11 @@
           "unit": 13,
           "ref": "13:42, 50",
           "note": "'there will be the weeping and the grinding of the teeth'"
+        },
+        {
+          "unit": 22,
+          "ref": "22:13",
+          "note": "The refrain sounds inside the wedding hall."
         }
       ],
       "note": "Promoted at the unit-13 port (2026-09-26): fixed phrase, Matthew's signature refrain. Ahead: 22:13; 24:51; 25:30."
@@ -3014,6 +3095,11 @@
           "unit": 19,
           "ref": "19:25",
           "note": "Knocked clean out of themselves, as the crowds were at the Sermon; here it is the learners."
+        },
+        {
+          "unit": 22,
+          "ref": "22:33",
+          "note": "The crowds’ astonishment, as after the Sermon."
         }
       ],
       "note": "Promoted at the unit-14 port (2026-10-01): ekplēssomai. The crowds’ astonishment at the Sermon (7:28) curdles into offense at Nazareth (13:54). Ahead: 19:25, 22:33."
@@ -3332,6 +3418,11 @@
           "unit": 20,
           "ref": "20:15",
           "note": "Because I am good: the one who is the good (19:17) speaks."
+        },
+        {
+          "unit": 22,
+          "ref": "22:10",
+          "note": "Gathered with the evil."
         }
       ],
       "note": "The counterpart of the tracked evil, and the subject of the man's question; the landowner returns to it at 20:15.",
@@ -3425,6 +3516,11 @@
           "unit": 19,
           "note": "Moses 'commanded', say the Pharisees; Jesus says he allowed, and sends the young man back to the commandments.",
           "ref": "19:7"
+        },
+        {
+          "unit": 22,
+          "ref": "22:36–40",
+          "note": "The great commandment and its second."
         }
       ],
       "note": "Lane, Unit 19. Moses 'commanded' at 19:7; Jesus' commands close the book (28:20). May map to the canon thread 'charge': confirm in bible-core.",
@@ -3491,6 +3587,11 @@
           "unit": 20,
           "note": "Whoever wants to be great will be y’all’s servant; the Son of Man came not to be served but to serve.",
           "ref": "20:26"
+        },
+        {
+          "unit": 22,
+          "ref": "22:13",
+          "note": "The attendants carry out the verdict."
         }
       ],
       "note": "Waiting on others, from the angels and Peter’s mother-in-law to the women at the cross (27:55). doulos stays ‘slave’, a separate word.",
@@ -3540,6 +3641,11 @@
           "unit": 21,
           "note": "This is the prophet Jesus; John held as a prophet; Jesus held as a prophet.",
           "ref": "21:4"
+        },
+        {
+          "unit": 22,
+          "ref": "22:40",
+          "note": "The Prophets hang on the two commands."
         }
       ],
       "note": "Runs from the formula quotations through John, the sham-prophets and the prophet without honour to the crowds’ verdict in Jerusalem.",
@@ -3566,6 +3672,28 @@
       ],
       "note": "The temple courts (hieron) and the sanctuary itself (naos), from the testing to the torn veil.",
       "color": "#8030c0"
+    },
+    {
+      "id": "love",
+      "root": "love",
+      "translit": "agapaō · agapē",
+      "gloss": "love",
+      "status": "open",
+      "tagged": true,
+      "opens": {
+        "unit": 5,
+        "ref": "5:43",
+        "note": "You shall love your neighbor, stretched to the enemy."
+      },
+      "payoffs": [
+        {
+          "unit": 22,
+          "note": "Love for God and love for neighbor: the two commands on which the Law and the Prophets hang.",
+          "ref": "22:37"
+        }
+      ],
+      "note": "From the enemy-love of the Sermon through the two masters and the great commandments to the love that cools (24:12).",
+      "color": "#589038"
     }
   ]
 }

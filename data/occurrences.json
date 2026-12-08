@@ -2781,6 +2781,41 @@
       ],
       "total": 2
     },
+    "love": {
+      "count": 4,
+      "verses": [
+        43,
+        44,
+        46
+      ],
+      "hits": [
+        {
+          "v": 43,
+          "pre": "…Y'all heard that it was said: “You shall ",
+          "hit": "love",
+          "post": " your neighbor and hate your enemy.”…"
+        },
+        {
+          "v": 44,
+          "pre": "…But I say to y'all, ",
+          "hit": "love",
+          "post": " y'all's enemies and pray for those persecuting y'all,…"
+        },
+        {
+          "v": 46,
+          "pre": "…For if y'all ",
+          "hit": "love",
+          "post": " those loving y'all, what wage have y'all? Do not even…"
+        },
+        {
+          "v": 46,
+          "pre": "…For if y'all love those ",
+          "hit": "loving",
+          "post": " y'all, what wage have y'all? Do not even the tax colle…"
+        }
+      ],
+      "total": 4
+    },
     "mercy": {
       "count": 2,
       "verses": [
@@ -3388,6 +3423,21 @@
           "pre": "…to an oven — will he not much more clothe y’all, y’all ",
           "hit": "little-faiths",
           "post": "?…"
+        }
+      ],
+      "total": 1
+    },
+    "love": {
+      "count": 1,
+      "verses": [
+        24
+      ],
+      "hits": [
+        {
+          "v": 24,
+          "pre": "…e for two masters; for either he will hate the one and ",
+          "hit": "love",
+          "post": " the other, or he will hold fast to one and look down o…"
         }
       ],
       "total": 1
@@ -14378,6 +14428,21 @@
       ],
       "total": 3
     },
+    "love": {
+      "count": 1,
+      "verses": [
+        19
+      ],
+      "hits": [
+        {
+          "v": 19,
+          "pre": "…and the mother, (Exod 20:12; Deut 5:16) and you shall ",
+          "hit": "love",
+          "post": " your neighbor as yourself.” (Lev 19:18)…"
+        }
+      ],
+      "total": 1
+    },
     "make-room": {
       "count": 3,
       "verses": [
@@ -16457,6 +16522,813 @@
         }
       ],
       "total": 5
+    }
+  },
+  "unit-22": {
+    "acts-of-power": {
+      "count": 1,
+      "verses": [
+        29
+      ],
+      "hits": [
+        {
+          "v": 29,
+          "pre": "…e going astray, knowing neither the Scriptures nor the ",
+          "hit": "power",
+          "post": " of God.…"
+        }
+      ],
+      "total": 1
+    },
+    "anointed": {
+      "count": 1,
+      "verses": [
+        42
+      ],
+      "hits": [
+        {
+          "v": 42,
+          "pre": "…saying, “What do y’all think about the ",
+          "hit": "Anointed One",
+          "post": "? Whose son is he?” They say to him, “David’s.”…"
+        }
+      ],
+      "total": 1
+    },
+    "astonish": {
+      "count": 1,
+      "verses": [
+        33
+      ],
+      "hits": [
+        {
+          "v": 33,
+          "pre": "…And hearing it, the crowds were ",
+          "hit": "struck clean out of themselves",
+          "post": " at his teaching.…"
+        }
+      ],
+      "total": 1
+    },
+    "call": {
+      "count": 8,
+      "verses": [
+        3,
+        4,
+        8,
+        9,
+        14,
+        43,
+        45
+      ],
+      "hits": [
+        {
+          "v": 3,
+          "pre": "…And he sent his slaves to ",
+          "hit": "call",
+          "post": " those who had been called to the wedding feast, and th…"
+        },
+        {
+          "v": 3,
+          "pre": "…And he sent his slaves to call those who had been ",
+          "hit": "called",
+          "post": " to the wedding feast, and they were not willing to com…"
+        },
+        {
+          "v": 4,
+          "pre": "…e sent other slaves, saying, ‘Tell those who have been ",
+          "hit": "called",
+          "post": ", “Look, I have prepared my dinner; my bulls and fatten…"
+        },
+        {
+          "v": 8,
+          "pre": "…s, ‘The wedding feast is ready, but those who had been ",
+          "hit": "called",
+          "post": " were not worthy.…"
+        },
+        {
+          "v": 9,
+          "pre": "…Go therefore to where the roads lead out, and ",
+          "hit": "call",
+          "post": " to the wedding feast as many as y’all find.’…"
+        },
+        {
+          "v": 14,
+          "pre": "…For many are ",
+          "hit": "called",
+          "post": ", but few are chosen.”…"
+        },
+        {
+          "v": 43,
+          "pre": "…He says to them, “How then does David, in the Spirit, ",
+          "hit": "call",
+          "post": " him Master, saying,…"
+        },
+        {
+          "v": 45,
+          "pre": "…If then David ",
+          "hit": "calls",
+          "post": " him Master, how is he his son?”…"
+        }
+      ],
+      "total": 8
+    },
+    "chosen": {
+      "count": 1,
+      "verses": [
+        14
+      ],
+      "hits": [
+        {
+          "v": 14,
+          "pre": "…For many are called, but few are ",
+          "hit": "chosen",
+          "post": ".”…"
+        }
+      ],
+      "total": 1
+    },
+    "come-here": {
+      "count": 1,
+      "verses": [
+        4
+      ],
+      "hits": [
+        {
+          "v": 4,
+          "pre": "…ened animals are slaughtered, and everything is ready. ",
+          "hit": "Come here",
+          "post": " to the wedding feast!”’…"
+        }
+      ],
+      "total": 1
+    },
+    "command": {
+      "count": 3,
+      "verses": [
+        36,
+        38,
+        40
+      ],
+      "hits": [
+        {
+          "v": 36,
+          "pre": "…“Teacher, what sort of ",
+          "hit": "commandment",
+          "post": " is great in the Law?”…"
+        },
+        {
+          "v": 38,
+          "pre": "…This is the great and first ",
+          "hit": "commandment",
+          "post": ".…"
+        },
+        {
+          "v": 40,
+          "pre": "…On these two ",
+          "hit": "commandments",
+          "post": " hangs the whole Law, and the Prophets.”…"
+        }
+      ],
+      "total": 3
+    },
+    "counsel": {
+      "count": 1,
+      "verses": [
+        15
+      ],
+      "hits": [
+        {
+          "v": 15,
+          "pre": "…Then the Pharisees went and ",
+          "hit": "took counsel",
+          "post": " how they might snare him in a word.…"
+        }
+      ],
+      "total": 1
+    },
+    "enemy": {
+      "count": 1,
+      "verses": [
+        44
+      ],
+      "hits": [
+        {
+          "v": 44,
+          "pre": "…d to my Master, “Sit at my right hand until I put your ",
+          "hit": "enemies",
+          "post": " under your feet”’? (Ps 110:1)…"
+        }
+      ],
+      "total": 1
+    },
+    "evil": {
+      "count": 2,
+      "verses": [
+        10,
+        18
+      ],
+      "hits": [
+        {
+          "v": 10,
+          "pre": "…into the roads and gathered all whom they found, both ",
+          "hit": "evil",
+          "post": " and good; and the wedding hall was filled with people…"
+        },
+        {
+          "v": 18,
+          "pre": "…But Jesus, knowing their ",
+          "hit": "evil",
+          "post": ", said, “Why do y’all test me, stage-actors?…"
+        }
+      ],
+      "total": 2
+    },
+    "friend": {
+      "count": 1,
+      "verses": [
+        12
+      ],
+      "hits": [
+        {
+          "v": 12,
+          "pre": "…and he says to him, ‘",
+          "hit": "Friend",
+          "post": ", how did you get in here without a wedding garment?’ A…"
+        }
+      ],
+      "total": 1
+    },
+    "garment": {
+      "count": 3,
+      "verses": [
+        11,
+        12
+      ],
+      "hits": [
+        {
+          "v": 11,
+          "pre": "…in to look at those reclining, he saw there a man not ",
+          "hit": "dressed",
+          "post": " in a wedding garment,…"
+        },
+        {
+          "v": 11,
+          "pre": "…reclining, he saw there a man not dressed in a wedding ",
+          "hit": "garment",
+          "post": ",…"
+        },
+        {
+          "v": 12,
+          "pre": "…im, ‘Friend, how did you get in here without a wedding ",
+          "hit": "garment",
+          "post": "?’ And he was muzzled.…"
+        }
+      ],
+      "total": 3
+    },
+    "gather": {
+      "count": 3,
+      "verses": [
+        10,
+        34,
+        41
+      ],
+      "hits": [
+        {
+          "v": 10,
+          "pre": "…And those slaves went out into the roads and ",
+          "hit": "gathered",
+          "post": " all whom they found, both evil and good; and the weddi…"
+        },
+        {
+          "v": 34,
+          "pre": "…Pharisees, hearing that he had muzzled the Sadducees, ",
+          "hit": "gathered",
+          "post": " together in one place.…"
+        },
+        {
+          "v": 41,
+          "pre": "…Now while the Pharisees were ",
+          "hit": "gathered",
+          "post": ", Jesus questioned them,…"
+        }
+      ],
+      "total": 3
+    },
+    "good": {
+      "count": 1,
+      "verses": [
+        10
+      ],
+      "hits": [
+        {
+          "v": 10,
+          "pre": "…roads and gathered all whom they found, both evil and ",
+          "hit": "good",
+          "post": "; and the wedding hall was filled with people reclining…"
+        }
+      ],
+      "total": 1
+    },
+    "heart": {
+      "count": 1,
+      "verses": [
+        37
+      ],
+      "hits": [
+        {
+          "v": 37,
+          "pre": "…to him, “‘You shall love Yahweh your God with all your ",
+          "hit": "heart",
+          "post": " and with all your life and with all your mind.’ (Deut…"
+        }
+      ],
+      "total": 1
+    },
+    "image": {
+      "count": 1,
+      "verses": [
+        20
+      ],
+      "hits": [
+        {
+          "v": 20,
+          "pre": "…And he says to them, “Whose is this ",
+          "hit": "image",
+          "post": " and inscription?”…"
+        }
+      ],
+      "total": 1
+    },
+    "king": {
+      "count": 4,
+      "verses": [
+        2,
+        7,
+        11,
+        13
+      ],
+      "hits": [
+        {
+          "v": 2,
+          "pre": "…“The ",
+          "hit": "king",
+          "post": "dom of the skies has become like a man, a king, who mad…"
+        },
+        {
+          "v": 7,
+          "pre": "…And the ",
+          "hit": "king",
+          "post": " was angry, and sending his troops he destroyed those m…"
+        },
+        {
+          "v": 11,
+          "pre": "…“But when the ",
+          "hit": "king",
+          "post": " came in to look at those reclining, he saw there a man…"
+        },
+        {
+          "v": 13,
+          "pre": "…Then the ",
+          "hit": "king",
+          "post": " said to the servants, ‘Bind him feet and hands and thr…"
+        }
+      ],
+      "total": 4
+    },
+    "kingdom": {
+      "count": 1,
+      "verses": [
+        2
+      ],
+      "hits": [
+        {
+          "v": 2,
+          "pre": "…“The ",
+          "hit": "kingdom",
+          "post": " of the skies has become like a man, a king, who made a…"
+        }
+      ],
+      "total": 1
+    },
+    "law-prophets": {
+      "count": 1,
+      "verses": [
+        40
+      ],
+      "hits": [
+        {
+          "v": 40,
+          "pre": "…On these two commandments hangs ",
+          "hit": "the whole Law, and the Prophets",
+          "post": ".”…"
+        }
+      ],
+      "total": 1
+    },
+    "learn": {
+      "count": 1,
+      "verses": [
+        16
+      ],
+      "hits": [
+        {
+          "v": 16,
+          "pre": "…And they send to him their ",
+          "hit": "learners",
+          "post": " with the Herodians, saying, “Teacher, we know that you…"
+        }
+      ],
+      "total": 1
+    },
+    "lose": {
+      "count": 1,
+      "verses": [
+        7
+      ],
+      "hits": [
+        {
+          "v": 7,
+          "pre": "…And the king was angry, and sending his troops he ",
+          "hit": "destroyed",
+          "post": " those murderers and burned their city.…"
+        }
+      ],
+      "total": 1
+    },
+    "love": {
+      "count": 2,
+      "verses": [
+        37,
+        39
+      ],
+      "hits": [
+        {
+          "v": 37,
+          "pre": "…And he said to him, “‘You shall ",
+          "hit": "love",
+          "post": " Yahweh your God with all your heart and with all your…"
+        },
+        {
+          "v": 39,
+          "pre": "…And a second is like it: ‘You shall ",
+          "hit": "love",
+          "post": " your neighbor as yourself.’ (Lev 19:18)…"
+        }
+      ],
+      "total": 2
+    },
+    "mind": {
+      "count": 1,
+      "verses": [
+        37
+      ],
+      "hits": [
+        {
+          "v": 37,
+          "pre": "…ll your heart and with all your life and with all your ",
+          "hit": "mind",
+          "post": ".’ (Deut 6:5)…"
+        }
+      ],
+      "total": 1
+    },
+    "neighbor": {
+      "count": 1,
+      "verses": [
+        39
+      ],
+      "hits": [
+        {
+          "v": 39,
+          "pre": "…And a second is like it: ‘You shall love your ",
+          "hit": "neighbor",
+          "post": " as yourself.’ (Lev 19:18)…"
+        }
+      ],
+      "total": 1
+    },
+    "permitted": {
+      "count": 1,
+      "verses": [
+        17
+      ],
+      "hits": [
+        {
+          "v": 17,
+          "pre": "…Tell us, then, what you think: ",
+          "hit": "is it permitted",
+          "post": " to give the head tax to Caesar, or not?”…"
+        }
+      ],
+      "total": 1
+    },
+    "prophet": {
+      "count": 1,
+      "verses": [
+        40
+      ],
+      "hits": [],
+      "total": 1
+    },
+    "release": {
+      "count": 2,
+      "verses": [
+        22,
+        25
+      ],
+      "hits": [
+        {
+          "v": 22,
+          "pre": "…And hearing it they marvelled, and ",
+          "hit": "leaving",
+          "post": " him they went away.…"
+        },
+        {
+          "v": 25,
+          "pre": "…And the first married and died, and having no seed he ",
+          "hit": "left",
+          "post": " his wife to his brother;…"
+        }
+      ],
+      "total": 2
+    },
+    "resurrection": {
+      "count": 5,
+      "verses": [
+        23,
+        24,
+        28,
+        30,
+        31
+      ],
+      "hits": [
+        {
+          "v": 23,
+          "pre": "…On that day Sadducees came to him, saying there is no ",
+          "hit": "resurrection",
+          "post": ", and they questioned him,…"
+        },
+        {
+          "v": 24,
+          "pre": "…ving no children, his brother shall marry his wife and ",
+          "hit": "raise up",
+          "post": " seed for his brother.’ (Deut 25:5–6)…"
+        },
+        {
+          "v": 28,
+          "pre": "…In the ",
+          "hit": "resurrection",
+          "post": ", then, whose wife of the seven will she be? For they a…"
+        },
+        {
+          "v": 30,
+          "pre": "…For in the ",
+          "hit": "resurrection",
+          "post": " they neither marry nor are given in marriage, but are…"
+        },
+        {
+          "v": 31,
+          "pre": "…But concerning the ",
+          "hit": "resurrection",
+          "post": " of the dead, have y’all not read what was spoken to y’…"
+        }
+      ],
+      "total": 5
+    },
+    "right-hand": {
+      "count": 1,
+      "verses": [
+        44
+      ],
+      "hits": [
+        {
+          "v": 44,
+          "pre": "…‘Yahweh said to my Master, “Sit at my ",
+          "hit": "right hand",
+          "post": " until I put your enemies under your feet”’? (Ps 110:1)…"
+        }
+      ],
+      "total": 1
+    },
+    "serve": {
+      "count": 1,
+      "verses": [
+        13
+      ],
+      "hits": [
+        {
+          "v": 13,
+          "pre": "…Then the king said to the ",
+          "hit": "servants",
+          "post": ", ‘Bind him feet and hands and throw him out into the o…"
+        }
+      ],
+      "total": 1
+    },
+    "silence": {
+      "count": 2,
+      "verses": [
+        12,
+        34
+      ],
+      "hits": [
+        {
+          "v": 12,
+          "pre": "…you get in here without a wedding garment?’ And he was ",
+          "hit": "muzzled",
+          "post": ".…"
+        },
+        {
+          "v": 34,
+          "pre": "…But the Pharisees, hearing that he had ",
+          "hit": "muzzled",
+          "post": " the Sadducees, gathered together in one place.…"
+        }
+      ],
+      "total": 2
+    },
+    "spirit": {
+      "count": 1,
+      "verses": [
+        43
+      ],
+      "hits": [
+        {
+          "v": 43,
+          "pre": "…He says to them, “How then does David, in the ",
+          "hit": "Spirit",
+          "post": ", call him Master, saying,…"
+        }
+      ],
+      "total": 1
+    },
+    "stage-actor": {
+      "count": 1,
+      "verses": [
+        18
+      ],
+      "hits": [
+        {
+          "v": 18,
+          "pre": "…esus, knowing their evil, said, “Why do y’all test me, ",
+          "hit": "stage-actors",
+          "post": "?…"
+        }
+      ],
+      "total": 1
+    },
+    "test": {
+      "count": 2,
+      "verses": [
+        18,
+        35
+      ],
+      "hits": [
+        {
+          "v": 18,
+          "pre": "…But Jesus, knowing their evil, said, “Why do y’all ",
+          "hit": "test",
+          "post": " me, stage-actors?…"
+        },
+        {
+          "v": 35,
+          "pre": "…And one of them, an expert in the law, questioned him, ",
+          "hit": "testing",
+          "post": " him,…"
+        }
+      ],
+      "total": 2
+    },
+    "throw": {
+      "count": 1,
+      "verses": [
+        13
+      ],
+      "hits": [
+        {
+          "v": 13,
+          "pre": "…ing said to the servants, ‘Bind him feet and hands and ",
+          "hit": "throw him out",
+          "post": " into the outer darkness; there will be the weeping and…"
+        }
+      ],
+      "total": 1
+    },
+    "wedding": {
+      "count": 11,
+      "verses": [
+        2,
+        3,
+        4,
+        8,
+        9,
+        10,
+        11,
+        12,
+        25,
+        30
+      ],
+      "hits": [
+        {
+          "v": 2,
+          "pre": "…of the skies has become like a man, a king, who made a ",
+          "hit": "wedding feast",
+          "post": " for his son.…"
+        },
+        {
+          "v": 3,
+          "pre": "…nt his slaves to call those who had been called to the ",
+          "hit": "wedding feast",
+          "post": ", and they were not willing to come.…"
+        },
+        {
+          "v": 4,
+          "pre": "…slaughtered, and everything is ready. Come here to the ",
+          "hit": "wedding feast",
+          "post": "!”’…"
+        },
+        {
+          "v": 8,
+          "pre": "…Then he says to his slaves, ‘The ",
+          "hit": "wedding feast",
+          "post": " is ready, but those who had been called were not worth…"
+        },
+        {
+          "v": 9,
+          "pre": "…therefore to where the roads lead out, and call to the ",
+          "hit": "wedding feast",
+          "post": " as many as y’all find.’…"
+        },
+        {
+          "v": 10,
+          "pre": "…hered all whom they found, both evil and good; and the ",
+          "hit": "wedding hall",
+          "post": " was filled with people reclining.…"
+        },
+        {
+          "v": 11,
+          "pre": "…t those reclining, he saw there a man not dressed in a ",
+          "hit": "wedding",
+          "post": " garment,…"
+        },
+        {
+          "v": 12,
+          "pre": "…ays to him, ‘Friend, how did you get in here without a ",
+          "hit": "wedding",
+          "post": " garment?’ And he was muzzled.…"
+        },
+        {
+          "v": 25,
+          "pre": "…Now there were with us seven brothers. And the first ",
+          "hit": "married",
+          "post": " and died, and having no seed he left his wife to his b…"
+        },
+        {
+          "v": 30,
+          "pre": "…For in the resurrection they neither ",
+          "hit": "marry",
+          "post": " nor are given in marriage, but are like angels in the…"
+        },
+        {
+          "v": 30,
+          "pre": "…For in the resurrection they neither marry nor are ",
+          "hit": "given in marriage",
+          "post": ", but are like angels in the sky.…"
+        }
+      ],
+      "total": 11
+    },
+    "weeping-grinding": {
+      "count": 1,
+      "verses": [
+        13
+      ],
+      "hits": [
+        {
+          "v": 13,
+          "pre": "…d throw him out into the outer darkness; there will be ",
+          "hit": "the weeping and the grinding of the teeth",
+          "post": ".’…"
+        }
+      ],
+      "total": 1
+    },
+    "worthy": {
+      "count": 1,
+      "verses": [
+        8
+      ],
+      "hits": [
+        {
+          "v": 8,
+          "pre": "…feast is ready, but those who had been called were not ",
+          "hit": "worthy",
+          "post": ".…"
+        }
+      ],
+      "total": 1
     }
   }
 }

@@ -1372,10 +1372,86 @@
     {
       "n": 22,
       "slug": "unit-22",
-      "passage": "Matthew 22:1-46",
+      "passage": "Matthew 22:1–46",
       "title": "The Banquet and the Four Questions",
       "movement": 3,
-      "built": false
+      "built": true,
+      "roots": {
+        "wedding": {
+          "color": "#b1481f",
+          "translit": "gamos · gameō · gamizō",
+          "gloss": "wedding, wedding feast; marry",
+          "example": "who made a wedding feast for his son"
+        },
+        "garment": {
+          "color": "#8c6d1f",
+          "translit": "endyma · endyō",
+          "gloss": "garment; dress",
+          "example": "without a wedding garment",
+          "echo": "Zeph 1:7–8 — at the feast of Yahweh’s day, invited guests, and a reckoning with those dressed in foreign clothing"
+        },
+        "friend": {
+          "color": "#55642f",
+          "translit": "hetairos",
+          "gloss": "companion; a cool “friend”",
+          "example": "Friend, how did you get in here"
+        },
+        "silence": {
+          "color": "#3d6b4a",
+          "translit": "phimoō",
+          "gloss": "muzzle, shut the mouth",
+          "example": "he was muzzled"
+        },
+        "chosen": {
+          "color": "#1f6e7a",
+          "translit": "eklektos",
+          "gloss": "chosen, picked out",
+          "example": "few are chosen"
+        },
+        "stage-actor": {
+          "color": "#8a2f3a",
+          "translit": "hypokritēs",
+          "gloss": "stage-actor (the word behind ‘hypocrite’)",
+          "example": "Why do y’all test me, stage-actors"
+        },
+        "image": {
+          "color": "#2f4f7a",
+          "translit": "eikōn",
+          "gloss": "image, likeness",
+          "example": "Whose is this image"
+        },
+        "resurrection": {
+          "color": "#a67c1e",
+          "translit": "anastasis · anistēmi",
+          "gloss": "resurrection; raise up",
+          "example": "raise up seed for his brother",
+          "echo": "Deut 25:5–6 — the brother raises up the dead man’s name; the verb is of the same family as resurrection"
+        },
+        "mind": {
+          "color": "#1e7a5c",
+          "translit": "dianoia",
+          "gloss": "mind, understanding",
+          "example": "with all your mind",
+          "echo": "Deut 6:5 — heart, life and might; Matthew’s third word is mind"
+        },
+        "neighbor": {
+          "color": "#5c3f7a",
+          "translit": "plēsion",
+          "gloss": "neighbor, the one near",
+          "example": "love your neighbor as yourself",
+          "echo": "Lev 19:18 — said where hatred of a brother and grudges are forbidden"
+        },
+        "right-hand": {
+          "color": "#005847",
+          "translit": "dexios",
+          "gloss": "right, the right hand",
+          "example": "Sit at my right hand",
+          "echo": "Ps 110:1 — the seat beside God; Matt 26:64 returns to it before the high priest"
+        }
+      },
+      "contract": "0.39.0",
+      "discourse": false,
+      "descriptor": "a wedding feast refused, three traps, and one question back"
     },
     {
       "n": 23,
