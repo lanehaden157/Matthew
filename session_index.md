@@ -3,7 +3,7 @@
 Read this first. Standing state, then the last three sessions, one line each. Older lines → `history/session_index_archive.md`; logs and summaries are in `history/` (read only if needed).
 
 ## Standing state
-- On bible-core 0.36.1. Units 1-13 are boxed (`legacy` stamp: tags only, never re-port); 14-19 went through core.
+- On bible-core 0.39.0. Units 1-13 are boxed (`legacy` stamp: tags only, never re-port); 14 on went through core.
 - Pre-core state: tag `pre-revert-2026-09-29`; old pipeline in `archive/pipeline/`.
 - v2 (this folder, from 2026-11-24): units built entirely in Claude Code (`/finish`, `/unit N`); Claude.ai project, sync and chat cards retired. Old folder `../Matthew` is frozen.
 

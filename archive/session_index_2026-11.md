@@ -1,2 +1,0 @@
-- 2026-11-24: v2 setup: repo copied to `Matthew v2`; sources indexed by verse in `sources/sections/` (Constable, France NICNT, D&A vol. 3 by OCR, Chrysostom, Catena, Ellicott, WEB parallels) and read through `tools/kit.py`; chat cards, field and sync removed. Per unit: study session, `fact-checker`, `builder`; instructions terse. Unit 20 pilot next.
-- 2026-11-24: Unit 20 ported (v2 pilot); cup, serve, blind promoted and retrofitted (units 3, 8-12, 15, tags only); 14 local roots; test 12 ok. Pushed.
