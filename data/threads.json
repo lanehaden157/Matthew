@@ -195,6 +195,11 @@
           "unit": 21,
           "ref": "21:21",
           "note": "Even this mountain thrown into the sea."
+        },
+        {
+          "unit": 23,
+          "ref": "23:15",
+          "note": "Sea and dry land crossed for one convert."
         }
       ],
       "note": "Sea/Galilee geography in Unit 4; in Unit 8 the sea becomes a chaos-and-authority stage."
@@ -330,6 +335,11 @@
           "unit": 22,
           "ref": "22:22, 25",
           "note": "They leave him; a brother leaves his wife."
+        },
+        {
+          "unit": 23,
+          "ref": "23:13, 23, 38",
+          "note": "They do not let others in, they let go of what is heavy, and their house is left to them."
         }
       ],
       "note": "Same verb for letting go a debt, a fever, a boat, the dead. Unit 6 prayer -> Unit 8 healings -> Unit 9 forgiveness."
@@ -657,6 +667,11 @@
         {
           "unit": 20,
           "ref": "20:30-31"
+        },
+        {
+          "unit": 23,
+          "ref": "23:23",
+          "note": "Hosea’s loyal-love, among the heavier things."
         }
       ],
       "note": "Hosea 6:6 (eleos = LXX for hesed, covenant loyalty, not mere pity): 'I want loyal-love and not sacrifice.' Cited at 9:13, repeated at 12:7, cried out at 9:27."
@@ -843,6 +858,11 @@
           "unit": 21,
           "ref": "21:33, 42",
           "note": "He builds a tower; the builders reject a stone."
+        },
+        {
+          "unit": 23,
+          "ref": "23:29",
+          "note": "Building tombs for the prophets."
         }
       ],
       "note": "The wise builder builds on rock (7:24) -> 'I will build my assembly' (16:18)."
@@ -907,6 +927,11 @@
         {
           "unit": 21,
           "ref": "21:21"
+        },
+        {
+          "unit": 23,
+          "ref": "23:23",
+          "note": "Trust, or faithfulness, the third of the heavier things."
         }
       ],
       "note": "The centurion's pistis (8:10, 'not even in Israel') vs. the disciples' oligopistoi (see little-faith). Runs through the healings to 15:28 and the mountain-moving sayings."
@@ -981,6 +1006,11 @@
           "unit": 20,
           "ref": "20:19",
           "note": "The first time a prediction names crucifixion."
+        },
+        {
+          "unit": 23,
+          "ref": "23:34",
+          "note": "Those he sends will be crucified, as he will be."
         },
         {
           "unit": 27,
@@ -1201,6 +1231,11 @@
           "unit": 17,
           "ref": "17:17",
           "note": "The 'twisted generation' of Moses' song (Deut 32:5), now the crowd and the learners."
+        },
+        {
+          "unit": 23,
+          "ref": "23:36",
+          "note": "All of it comes upon this generation."
         }
       ],
       "note": "genea shifts from the literal genealogical generations of 1:17 to a moral class of people, opening its tracked sense at 11:16 ('this generation'). The 1:17 occurrence is tagged for lexical completeness, not claimed as the same sense."
@@ -1480,6 +1515,11 @@
           "unit": 21,
           "ref": "21:31",
           "note": "Which one did the father’s will?"
+        },
+        {
+          "unit": 23,
+          "ref": "23:9, 30, 32",
+          "note": "One Father in the skies; then the fathers who killed the prophets."
         }
       ],
       "note": "patēr — tagged at every occurrence including the ordinary human sense (2:22, Herod's father); the tracked thread proper opens at 5:16, 'your Father who is in the skies,' Matthew's characteristic address for God.",
@@ -1525,6 +1565,11 @@
           "unit": 21,
           "ref": "21:32",
           "note": "John came in the way of righteousness."
+        },
+        {
+          "unit": 23,
+          "ref": "23:28–29, 35",
+          "note": "Righteous to look at; the righteous who were killed."
         }
       ],
       "note": "dikaios / dikaiosynē — Joseph 'a righteous man' (1:19) opens it; the Sermon makes righteousness the thing hungered for, persecuted for, and exceeded (5:6-20), then sought first (6:33).",
@@ -1676,6 +1721,11 @@
           "unit": 22,
           "ref": "22:2",
           "note": "A kingdom pictured as a son’s wedding feast."
+        },
+        {
+          "unit": 23,
+          "ref": "23:13",
+          "note": "Shut in people’s faces."
         }
       ],
       "note": "basileia — 'the kingdom of the skies has drawn near' (3:2, 4:17) governs the Sermon's beatitudes and the parables to come. Distinct from basileus 'king' (10:18, 17:25, 18:23, 22:2), a different word not tracked here.",
@@ -1826,6 +1876,11 @@
           "unit": 21,
           "ref": "21:4",
           "note": "Filled full: the formula returns for the king who rides in."
+        },
+        {
+          "unit": 23,
+          "ref": "23:32",
+          "note": "The measure of the fathers, filled full."
         }
       ],
       "note": "plēroō — the formula-quotation verb (1:22 and on) becomes Jesus' own stated relationship to the Law and the Prophets (5:17).",
@@ -2052,6 +2107,11 @@
           "unit": 22,
           "ref": "22:16",
           "note": "The Pharisees have learners too."
+        },
+        {
+          "unit": 23,
+          "ref": "23:1",
+          "note": "The learners hear the warning beside the crowds."
         }
       ],
       "note": "mathētēs — 'learner,' from manthanō, 'to learn.' Rendered 'learner' rather than the loan-word 'disciple' throughout the running translation, to keep the ordinary sense of the word audible."
@@ -2170,6 +2230,11 @@
           "unit": 10,
           "ref": "10:8",
           "note": "cleansing the leprous becomes one of the four powers handed to the Twelve"
+        },
+        {
+          "unit": 23,
+          "ref": "23:25–26",
+          "note": "Cleanse the inside first."
         }
       ],
       "note": "Promoted from unit-08's local palette when katharizō recurred in the mission charge at 10:8."
@@ -2216,6 +2281,11 @@
           "unit": 20,
           "ref": "20:18",
           "note": "They will judge against him for death; the verb returns at 27:3."
+        },
+        {
+          "unit": 23,
+          "ref": "23:23, 33",
+          "note": "Justice let go of; judgment not escaped."
         }
       ],
       "note": "Promoted at the unit-12 port (2026-09-20): a unit-07 local root that recurred through 10:15, 11:22–24 and all of 12. krinō · krisis · kritēs · katakrinō; 5:40 krithēnai is rendered 'sue' (go to law)."
@@ -2385,6 +2455,11 @@
           "unit": 21,
           "ref": "21:13",
           "note": "My house: a house of prayer made into a den."
+        },
+        {
+          "unit": 23,
+          "ref": "23:38",
+          "note": "My house has become y’all’s house, and it is left."
         }
       ],
       "note": "Promoted at the unit-12 port (2026-09-20). oikia · oikos and oikiakos ('household'); oikodespotēs ('master of the house') is not tagged. Ahead: 'y'all's house is left desolate' (23:38)."
@@ -2757,6 +2832,11 @@
           "unit": 22,
           "ref": "22:10, 34, 41",
           "note": "Guests gathered in; then the Pharisees gathered against him."
+        },
+        {
+          "unit": 23,
+          "ref": "23:37",
+          "note": "How often he wanted to gather."
         }
       ],
       "note": "Promoted at the unit-13 port (2026-09-26): synagō · episynagō; synagōgē (synagogue) is a separate word and not tagged. John's harvest (3:12) is reframed as delayed at 13:30. Ahead: 22:10–34; 24:28, 31; 25:24–26."
@@ -2783,6 +2863,11 @@
           "unit": 13,
           "ref": "13:19",
           "note": "the evil one comes and snatches what was sown in his heart"
+        },
+        {
+          "unit": 23,
+          "ref": "23:25",
+          "note": "Plunder fills the cup."
         }
       ],
       "note": "Promoted at the unit-13 port (2026-09-26): harpazō and compounds (diarpazō); harpax ('ravenous', 7:15) deliberately left untagged. A tight three-unit arc: the kingdom snatched, the strong man plundered, the seed snatched back."
@@ -2877,6 +2962,11 @@
           "unit": 13,
           "ref": "13:41",
           "note": "the angels collect out of his kingdom all the stumbling-blocks and those doing lawlessness"
+        },
+        {
+          "unit": 23,
+          "ref": "23:28",
+          "note": "Said to experts in the Law."
         }
       ],
       "note": "Promoted at the unit-13 port (2026-09-26): anomia. Four occurrences, all at moments of judgment. Ahead: 23:28; 24:12."
@@ -3069,6 +3159,11 @@
           "unit": 14,
           "ref": "14:13–15",
           "note": "Jesus withdraws to a desert place, and the crowd follows"
+        },
+        {
+          "unit": 23,
+          "ref": "23:38",
+          "note": "The house becomes a wilderness."
         }
       ],
       "note": "Promoted at the unit-14 port (2026-10-01): erēmos, erēmia; formerly a unit-3 local root. John, the temptation, the withdrawals to a desert place. Ahead: 15:33, 23:38, 24:26."
@@ -3300,6 +3395,11 @@
           "unit": 18,
           "ref": "18:24-34",
           "note": "The ten-thousand-talent debt released, the hundred-denarii debt exacted: the prayer staged as a parable."
+        },
+        {
+          "unit": 23,
+          "ref": "23:16, 18",
+          "note": "Which oath leaves a person owing."
         }
       ]
     },
@@ -3565,6 +3665,11 @@
           "unit": 20,
           "note": "Can y’all drink the cup I am about to drink? The prophets’ cup from God’s hand, now in Jesus’ hand.",
           "ref": "20:22"
+        },
+        {
+          "unit": 23,
+          "ref": "23:25–26",
+          "note": "A clean outside, and plunder within."
         }
       ],
       "note": "Runs from a cup of cold water (10:42) through the woes (23:25–26) to the supper (26:27) and Gethsemane (26:39).",
@@ -3592,6 +3697,11 @@
           "unit": 22,
           "ref": "22:13",
           "note": "The attendants carry out the verdict."
+        },
+        {
+          "unit": 23,
+          "ref": "23:11",
+          "note": "The greater one is the servant, as on the road to Jerusalem."
         }
       ],
       "note": "Waiting on others, from the angels and Peter’s mother-in-law to the women at the cross (27:55). doulos stays ‘slave’, a separate word.",
@@ -3619,6 +3729,11 @@
           "unit": 21,
           "ref": "21:14",
           "note": "The blind come to him in the temple: the last healing Matthew tells."
+        },
+        {
+          "unit": 23,
+          "ref": "23:16–26",
+          "note": "Five times, of people whose work was to guide."
         }
       ],
       "note": "The blind healed (9, 11, 12, 15, 21) and the blind guides (15:14; 23).",
@@ -3646,6 +3761,11 @@
           "unit": 22,
           "ref": "22:40",
           "note": "The Prophets hang on the two commands."
+        },
+        {
+          "unit": 23,
+          "ref": "23:29–37",
+          "note": "Killed, entombed, sent again, killed again."
         }
       ],
       "note": "Runs from the formula quotations through John, the sham-prophets and the prophet without honour to the crowds’ verdict in Jerusalem.",
@@ -3668,6 +3788,11 @@
           "unit": 21,
           "note": "He enters the temple, throws out the traders, heals there and teaches there.",
           "ref": "21:12"
+        },
+        {
+          "unit": 23,
+          "ref": "23:16–21, 35",
+          "note": "The temple makes the gold holy; blood was shed beside it."
         }
       ],
       "note": "The temple courts (hieron) and the sanctuary itself (naos), from the testing to the torn veil.",
@@ -3694,6 +3819,28 @@
       ],
       "note": "From the enemy-love of the Sermon through the two masters and the great commandments to the love that cools (24:12).",
       "color": "#589038"
+    },
+    {
+      "id": "blood",
+      "root": "blood",
+      "translit": "haima",
+      "gloss": "blood",
+      "status": "open",
+      "tagged": true,
+      "opens": {
+        "unit": 16,
+        "ref": "16:17",
+        "note": "Flesh and blood did not reveal it."
+      },
+      "payoffs": [
+        {
+          "unit": 23,
+          "note": "The blood of the prophets, and all the righteous blood from Abel to Zechariah.",
+          "ref": "23:30"
+        }
+      ],
+      "note": "From flesh and blood (16:17) to the prophets’ blood (23:30, 35), the cup poured out for many (26:28), and the blood money and ‘his blood on us’ of the trial (27:4–25). The bleeding woman’s verb (9:20) stays apart.",
+      "color": "#5880a0"
     }
   ]
 }

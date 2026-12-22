@@ -1456,11 +1456,126 @@
     {
       "n": 23,
       "slug": "unit-23",
-      "passage": "Matthew 23:1-39",
+      "passage": "Matthew 23:1–39",
       "title": "Seven Woes and a Lament",
       "movement": 3,
-      "built": false,
-      "discourse": 5
+      "built": true,
+      "discourse": false,
+      "roots": {
+        "woe": {
+          "color": "#b1481f",
+          "translit": "ouai",
+          "gloss": "woe; the cry raised over the dead",
+          "example": "Woe to y’all, scribes and Pharisees",
+          "echo": "Isa 5:8–24 — after the song of a vineyard that bore bad fruit come six woes, and among them great houses left desolate; Matthew has the same order, vineyard, woes, desolate house, but speaks to teachers and not mainly to the rich"
+        },
+        "stage-actor": {
+          "color": "#8c6d1f",
+          "translit": "hypokritēs · hypokrisis",
+          "gloss": "stage-actor (the word behind ‘hypocrite’); play-acting",
+          "example": "full of stage-acting and lawlessness"
+        },
+        "seat": {
+          "color": "#55642f",
+          "translit": "kathedra · prōtokathedria",
+          "gloss": "seat, chair; the first seat",
+          "example": "On the seat of Moses"
+        },
+        "heavy": {
+          "color": "#7a3f5c",
+          "translit": "barys",
+          "gloss": "heavy; weighty",
+          "example": "the heavier things of the Law"
+        },
+        "burden": {
+          "color": "#8a2f3a",
+          "translit": "phortion",
+          "gloss": "load, burden",
+          "example": "They tie up heavy burdens",
+          "echo": "Matt 11:28–30 — the only other use in this Gospel: his burden is light, and he gives rest to the loaded"
+        },
+        "want": {
+          "color": "#2f4f7a",
+          "translit": "thelō",
+          "gloss": "want, wish, will",
+          "example": "How often I wanted to gather your children"
+        },
+        "seen": {
+          "color": "#a67c1e",
+          "translit": "theaomai",
+          "gloss": "gaze at",
+          "example": "toward being gazed at by people",
+          "echo": "Matt 6:1 — the Sermon’s warning about right-doing done to be gazed at"
+        },
+        "instructor": {
+          "color": "#1e7a5c",
+          "translit": "kathēgētēs",
+          "gloss": "instructor, tutor",
+          "example": "Nor be called instructors"
+        },
+        "lift-up": {
+          "color": "#005847",
+          "translit": "hypsoō",
+          "gloss": "lift up, raise high",
+          "example": "whoever lowers himself will be lifted up"
+        },
+        "lower": {
+          "color": "#006494",
+          "translit": "tapeinoō",
+          "gloss": "lower, bring low",
+          "example": "whoever lifts himself up will be lowered",
+          "echo": "Jas 4:10; 1 Pet 5:5–6 — the letters hand the saying on to the churches"
+        },
+        "shut": {
+          "color": "#5a5a9c",
+          "translit": "kleiō",
+          "gloss": "shut, lock",
+          "example": "y’all shut the kingdom of the skies",
+          "echo": "Matt 16:19 — the noun for ‘keys’ is of the same family: Peter is given keys, and here a door is locked"
+        },
+        "guide": {
+          "color": "#945042",
+          "translit": "hodēgos",
+          "gloss": "one who leads along the road",
+          "example": "blind guides",
+          "echo": "Matt 15:14 — the blind leading the blind into a pit; Rom 2:19 — the boast of being a guide of the blind"
+        },
+        "swear": {
+          "color": "#a24860",
+          "translit": "omnyō",
+          "gloss": "swear an oath",
+          "example": "Whoever swears by the temple",
+          "echo": "Matt 5:34–36 — do not swear at all"
+        },
+        "make-holy": {
+          "color": "#00807c",
+          "translit": "hagiazō",
+          "gloss": "make holy, set apart",
+          "example": "the altar that makes the gift holy"
+        },
+        "whitewash": {
+          "color": "#007da2",
+          "translit": "koniaō",
+          "gloss": "whitewash, plaster with lime",
+          "example": "whitewashed tombs",
+          "echo": "Acts 23:3 — Paul calls the high priest a whitewashed wall"
+        },
+        "measure": {
+          "color": "#557f44",
+          "translit": "metron",
+          "gloss": "measure",
+          "example": "the measure of y’all’s fathers"
+        },
+        "wings": {
+          "color": "#aa5a88",
+          "translit": "pteryx",
+          "gloss": "wing",
+          "example": "under her wings",
+          "echo": "Ruth 2:12; Ps 91:4 — refuge under the wings of Israel’s God, with the same Greek phrase as here; Deut 32:11 — an eagle over her young. There the bird is God; here Jesus says it of himself, and the chicks would not come"
+        }
+      },
+      "contract": "0.39.0",
+      "descriptor": "a warning to followers, seven woes to teachers, and a cry over the city"
     },
     {
       "n": 24,

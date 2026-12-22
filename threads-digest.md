@@ -1,6 +1,6 @@
 # Cross-unit threads — canonical digest
 
-Generated from `data/threads.json` (version 1). 109 threads, 109 open.
+Generated from `data/threads.json` (version 1). 110 threads, 110 open.
 
 **The source of truth for thread tagging.** Tag every occurrence of a thread below with `<span class="r" data-root="<id>">…</span>` (the porter fills `data-w`) and list it under `threads.opens` / `threads.payoffs`. A root not listed here is unit-local: declare it in the unit's `roots`. To propose one, add it to `threads.candidates` with a one-line reason and the lemma `ids` you saw in `Matthew-words.tsv`. **Claude decides, biased toward book-wide** (a local root that later pays off is worse than a tracked one that doesn't), and asks Lane only when genuinely unsure.
 
@@ -8,15 +8,15 @@ Generated from `data/threads.json` (version 1). 109 threads, 109 open.
 |---|---|---|---|---|
 | `anointed` | christos | anointed one / Christ | 1 (1:1) | 2 (2:4) · 11 (11:2) · 16 (16:16, 20) · 22 (22:42) · 23 (23:10) · 24 (24:5, 23) · 26 (26:63, 68) · 27 (27:17, 22) |
 | `call` | kaleō | call, name | 1 (1:21) | 9 (9:13) · 20 (20:8) · 21 (21:13) · 22 (22:3-9) · 23 (23:8-10) |
-| `fulfill` | plēroō | fill full / fulfill | 1 (1:22) | 3 (3:15) · 5 (5:17) · 12 (12:17) · 13 (13:35) · 14 (14:20) · 21 (21:4) |
-| `prophet` | prophētēs · prophēteuō | prophet; prophesy | 1 (1:22) | 21 (21:4) · 22 (22:40) |
+| `fulfill` | plēroō | fill full / fulfill | 1 (1:22) | 3 (3:15) · 5 (5:17) · 12 (12:17) · 13 (13:35) · 14 (14:20) · 21 (21:4) · 23 (23:32) |
+| `prophet` | prophētēs · prophēteuō | prophet; prophesy | 1 (1:22) | 21 (21:4) · 22 (22:40) · 23 (23:29–37) |
 | `raise` | egeirō | raise up, rouse from lying down | 1 (1:24) | 8 (8:15) · 9 (9:25) · 14 (14:2) · 17 (16:21) · 20 (20:19) · 28 (28:6-7) |
-| `righteous` | dikaios · dikaiosynē | righteous(ness) | 1 (1:19) | 3 (3:15) · 5 (5:6, 10, 20; 6:33) · 12 (12:37) · 13 (13:43) · 20 (20:4) · 21 (21:32) |
+| `righteous` | dikaios · dikaiosynē | righteous(ness) | 1 (1:19) | 3 (3:15) · 5 (5:6, 10, 20; 6:33) · 12 (12:37) · 13 (13:43) · 20 (20:4) · 21 (21:32) · 23 (23:28–29, 35) |
 | `save` | sōzō | save / heal / rescue | 1 (1:21) | 9 (9:21-22) · 10 (10:22) · 14 (14:30) · 17 (16:25) · 19 (19:25) · 27 (27:42) |
 | `sin` | hamartia · hamartanō | sin, failure to hit the mark | 1 (1:21) | 9 (9:2-6, 10-13) · 11 (11:19) · 18 (18:15, 21) · 26 (26:28) |
 | `spirit` | pneuma | spirit | 1 (1:18) | 3 (3:16) · 5 (5:3) · 12 (12:28, 31-32) · 22 (22:43) |
 | `child` | paidion | child | 2 (2:8) | 19 (19:13) |
-| `house` | oikia · oikos | house, household | 2 (2:11) | 7 (7:24–27) · 10 (10:6) · 12 (12:25–29, 12:44) · 13 (13:1) · 14 (13:57) · 17 (17:25) · 19 (19:29) · 21 (21:13) |
+| `house` | oikia · oikos | house, household | 2 (2:11) | 7 (7:24–27) · 10 (10:6) · 12 (12:25–29, 12:44) · 13 (13:1) · 14 (13:57) · 17 (17:25) · 19 (19:29) · 21 (21:13) · 23 (23:38) |
 | `joy` | chara · chairō | joy; rejoice | 2 (2:10) | 13 (13:20, 44) · 18 (18:13) |
 | `king` | basileus | king | 2 (2:1) | 14 (14:9) · 17 (17:25) · 18 (18:23) · 21 (21:5) · 22 (22:2–13) · 27 (27:11–42) |
 | `seek` | zēteō | seek | 2 (2:13) | 6 (6:33) · 7 (7:7) · 13 (13:45) · 16 (16:4) · 18 (18:12) · 21 (21:46) |
@@ -25,15 +25,15 @@ Generated from `data/threads.json` (version 1). 109 threads, 109 open.
 | `worship` | proskyneō | worship, bow down | 2 (2:2) | 3 (4:9-10) · 14 (14:33) · 18 (18:26) · 20 (20:20) · 28 (28:9, 17) |
 | `command` | entolē · entellomai | command; commandment | 3 (4:6) | 19 (19:7) · 22 (22:36–40) |
 | `fruit` | karpos | fruit | 3 (3:8–10) | 7 (7:16–20) · 12 (12:33) · 13 (13:8) · 21 (21:19, 34, 41, 43) |
-| `gather` | synagō · episynagō | gather | 3 (3:12) | 6 (6:26) · 12 (12:30) · 13 (13:2, 30, 47) · 18 (18:20) · 22 (22:10, 34, 41) |
+| `gather` | synagō · episynagō | gather | 3 (3:12) | 6 (6:26) · 12 (12:30) · 13 (13:2, 30, 47) · 18 (18:20) · 22 (22:10, 34, 41) · 23 (23:37) |
 | `immerse` | baptizō · baptisma · baptistēs | immerse (bapt-) | 3 (3:1) | 11 (11:11-12) · 14 (14:2) · 16 (16:14) · 17 (17:13) · 21 (21:25) |
-| `kingdom` | basileia | kingdom | 3 (3:2) | 4 (4:17) · 5 (5:3, 10, 19-20) · 12 (12:28) · 13 (13:1-52) · 16 (16:19) · 17 (16:28) · 18 (18:1-4, 23) · 19 (19:12, 14, 23–24) · 20 (20:1, 21) · 21 (21:31, 43) · 22 (22:2) |
+| `kingdom` | basileia | kingdom | 3 (3:2) | 4 (4:17) · 5 (5:3, 10, 19-20) · 12 (12:28) · 13 (13:1-52) · 16 (16:19) · 17 (16:28) · 18 (18:1-4, 23) · 19 (19:12, 14, 23–24) · 20 (20:1, 21) · 21 (21:31, 43) · 22 (22:2) · 23 (23:13) |
 | `metanoia` | metanoia · metanoeō | repent, change one's mind | 3 (3:2) | 4 (4:17) · 11 (11:20) · 12 (12:41) |
-| `serve` | diakoneō · diakonos | serve; servant | 3 (4:11) | 20 (20:26) · 22 (22:13) |
-| `temple` | hieron · naos | temple; sanctuary | 3 (4:5) | 21 (21:12) |
+| `serve` | diakoneō · diakonos | serve; servant | 3 (4:11) | 20 (20:26) · 22 (22:13) · 23 (23:11) |
+| `temple` | hieron · naos | temple; sanctuary | 3 (4:5) | 21 (21:12) · 23 (23:16–21, 35) |
 | `test` | peirazō | test / tempt | 3 (4:3) | 16 (16:1) · 19 (19:3) · 22 (22:18, 35) |
 | `well-pleased` | eudokeō | be well pleased, take delight in | 3 (3:17) | 11 (11:26) · 12 (12:18) · 17 (17:5) |
-| `wilderness` | erēmos | wilderness, desert place | 3 (3:1) | 14 (14:13–15) |
+| `wilderness` | erēmos | wilderness, desert place | 3 (3:1) | 14 (14:13–15) · 23 (23:38) |
 | `worthy` | axios | worthy, of matching weight | 3 (3:8) | 10 (10:10-11, 37-38) · 22 (22:8) |
 | `apo-tote` | apo tote | "from that time" | 4 (4:17) | 17 (16:21) |
 | `bread` | artos | bread | 4 (4:3–4) | 14 (14:17–19) · 16 (16:5) |
@@ -43,68 +43,68 @@ Generated from `data/threads.json` (version 1). 109 threads, 109 open.
 | `good-news` | euangelion | good news / gospel | 4 (4:23) | 11 (11:5) · 24 (24:14) · 26 (26:13) |
 | `light` | phōs | light | 4 (4:16) | 5 (5:14) · 6 (6:23) · 17 (17:2) |
 | `nations` | ethnē | nations / Gentiles | 4 (4:15) | 10 (10:5, 18) · 12 (12:18, 12:21) · 18 (18:17) · 20 (20:19, 25) · 21 (21:43) · 28 (28:19) |
-| `sea` | thalassa | sea | 4 (4:15) | 8 (8:24-32) · 13 (13:1) · 14 (14:25) · 17 (17:27) · 18 (18:6) · 21 (21:21) |
+| `sea` | thalassa | sea | 4 (4:15) | 8 (8:24-32) · 13 (13:1) · 14 (14:25) · 17 (17:27) · 18 (18:6) · 21 (21:21) · 23 (23:15) |
 | `blessed` | makarios | blessed / fortunate | 5 (5:3-11) | 11 (11:6) · 13 (13:16) · 16 (16:17) · 24 (24:46) |
 | `enemy` | echthros | enemy | 5 (5:43–44) | 10 (10:36) · 13 (13:25, 28, 39) · 22 (22:44) |
 | `eye` | ophthalmos | eye | 5 (5:29) | 7 (7:3–5) · 13 (13:15–16) · 17 (17:8) · 18 (18:9) · 20 (20:15, 33) · 21 (21:42) |
-| `father` | patēr | Father | 5 (5:16) | 6 (6:9) · 11 (11:25-27) · 13 (13:43) · 16 (16:17) · 17 (16:27) · 18 (18:10-35) · 19 (19:5, 19, 29) · 20 (20:23) · 21 (21:31) |
+| `father` | patēr | Father | 5 (5:16) | 6 (6:9) · 11 (11:25-27) · 13 (13:43) · 16 (16:17) · 17 (16:27) · 18 (18:10-35) · 19 (19:5, 19, 29) · 20 (20:23) · 21 (21:31) · 23 (23:9, 30, 32) |
 | `gehenna` | geenna | Gehenna | 5 (5:22) | 10 (10:28) · 18 (18:9) · 23 (23:15, 33) |
 | `gentle` | praus | gentle, humble | 5 (5:5) | 11 (11:29) · 21 (21:5) |
 | `good` | agathos | good | 5 (5:45) | 19 (19:16) · 20 (20:15) · 22 (22:10) |
 | `heart` | kardia | heart | 5 (5:8) | 11 (11:29) · 12 (12:34) · 13 (13:15, 19) · 18 (18:35) · 19 (19:8) · 22 (22:37) |
 | `inherit` | klēronomeō · klēronomia · klēronomos | inherit; inheritance; heir | 5 (5:5) | 19 (19:29) · 21 (21:38) |
-| `judge` | krinō · krisis · kritēs · katakrinō | judge; judgment; judge against | 5 (5:21–25) | 7 (7:1–2) · 10 (10:15) · 11 (11:22–24) · 12 (12:18–42) · 19 (19:28) · 20 (20:18) |
+| `judge` | krinō · krisis · kritēs · katakrinō | judge; judgment; judge against | 5 (5:21–25) | 7 (7:1–2) · 10 (10:15) · 11 (11:22–24) · 12 (12:18–42) · 19 (19:28) · 20 (20:18) · 23 (23:23, 33) |
 | `law-prophets` | ho nomos kai hoi prophētai | the Law & the Prophets | 5 (5:17) | 7 (7:12) · 11 (11:13) · 22 (22:40) |
-| `learn` | mathētēs | learner | 5 (5:1) | 8 (8:23) · 9 (9:14) · 11 (11:2) · 12 (12:49) · 13 (13:52) · 14 (14:12) · 16 (16:5) · 17 (16:21) · 18 (18:1) · 19 (19:10, 13, 23, 25) · 20 (20:17) · 21 (21:1, 6, 20) · 22 (22:16) |
+| `learn` | mathētēs | learner | 5 (5:1) | 8 (8:23) · 9 (9:14) · 11 (11:2) · 12 (12:49) · 13 (13:52) · 14 (14:12) · 16 (16:5) · 17 (16:21) · 18 (18:1) · 19 (19:10, 13, 23, 25) · 20 (20:17) · 21 (21:1, 6, 20) · 22 (22:16) · 23 (23:1) |
 | `love` | agapaō · agapē | love | 5 (5:43) | 22 (22:37) |
 | `peace` | eirēnē | peace | 5 (5:9) | 10 (10:13, 34) |
 | `skandalon` | skandalon · skandalizō | trip up / trap-trigger, cause to stumble | 5 (5:29) | 11 (11:6) · 13 (13:21) · 14 (13:57) · 17 (16:23) · 18 (18:6-9) · 26 (26:31-33) |
 | `wage` | misthos | wage / reward | 5 (5:12) | 6 (6:1-16) · 10 (10:41-42) · 20 (20:1, 7, 8) |
 | `whole` | teleios | whole | 5 (5:48) | 19 (19:21) |
 | `anxious` | merimnaō | be pulled apart with care | 6 (6:25) | 10 (10:19) · 13 (13:22) |
-| `debt` | opheilē · opheilēma · opheiletēs · opheilō | debt; debtor; owe | 6 (6:12) | 18 (18:24-34) |
+| `debt` | opheilē · opheilēma · opheiletēs · opheilō | debt; debtor; owe | 6 (6:12) | 18 (18:24-34) · 23 (23:16, 18) |
 | `evil` | ponēros | evil / the evil one | 6 (6:13) | 7 (7:11, 17-18) · 13 (13:19, 38) · 16 (16:4) · 18 (18:32) · 20 (20:15) · 22 (22:10, 18) |
 | `hide` | kryptō · apokryptō · kryptos | hide; hidden | 6 (6:4) | 11 (11:25) · 13 (13:33, 35, 44) |
 | `little-faith` | oligopistoi | "little-faiths" | 6 (6:30) | 8 (8:26) · 14 (14:31) · 16 (16:8) · 17 (17:20) |
-| `release` | aphiēmi | release / let go / leave | 6 (6:12) | 8 (8:15) · 9 (9:2) · 12 (12:31–32) · 13 (13:30) · 18 (18:21-35) · 19 (19:14, 27, 29) · 22 (22:22, 25) |
+| `release` | aphiēmi | release / let go / leave | 6 (6:12) | 8 (8:15) · 9 (9:2) · 12 (12:31–32) · 13 (13:30) · 18 (18:21-35) · 19 (19:14, 27, 29) · 22 (22:22, 25) · 23 (23:13, 23, 38) |
 | `acts-of-power` | dynamis | acts of power | 7 (7:22) | 11 (11:20-23) · 14 (13:58) · 22 (22:29) |
 | `astonish` | ekplēssomai | be struck out of oneself, astonished | 7 (7:28) | 14 (13:54) · 19 (19:25) · 22 (22:33) |
 | `authority` | exousia | authority | 7 (7:29) | 8 (8:9) · 9 (9:6, 8) · 10 (10:1) · 21 (21:23–27) · 28 (28:18) |
-| `build` | oikodomeō | build | 7 (7:24) | 16 (16:18) · 21 (21:33, 42) |
+| `build` | oikodomeō | build | 7 (7:24) | 16 (16:18) · 21 (21:33, 42) · 23 (23:29) |
 | `foolish` | mōros | foolish / dull | 7 (7:26) | 23 (23:17) · 25 (25:2, 3, 8) |
-| `lawlessness` | anomia | lawlessness | 7 (7:23) | 13 (13:41) |
+| `lawlessness` | anomia | lawlessness | 7 (7:23) | 13 (13:41) · 23 (23:28) |
 | `life` | zōē | life | 7 (7:14) | 19 (19:16) |
 | `rock` | petra | rock (bedrock) | 7 (7:24-25) | 16 (16:18) |
 | `rotten` | sapros | rotten | 7 (7:17–18) | 12 (12:33) · 13 (13:48) |
 | `thorn` | akantha | thorn | 7 (7:16) | 13 (13:7, 22) |
 | `wise` | phronimos | shrewd / prudent | 7 (7:24) | 10 (10:16) · 24 (24:45) · 25 (25:2, 4, 8-9) |
 | `charge-sharply` | epitimaō | charge sharply | 8 (8:26) | 19 (19:13) · 20 (20:31) |
-| `clean` | katharizō | cleanse, make ritually pure | 8 (8:2-3) | 10 (10:8) |
-| `faith` | pistis · pisteuō | trust, faith | 8 (8:10) | 9 (9:2, 22, 29) · 14 (13:58) · 15 (15:28) · 17 (17:20) · 18 (18:6) · 21 (21:21) |
+| `clean` | katharizō | cleanse, make ritually pure | 8 (8:2-3) | 10 (10:8) · 23 (23:25–26) |
+| `faith` | pistis · pisteuō | trust, faith | 8 (8:10) | 9 (9:2, 22, 29) · 14 (13:58) · 15 (15:28) · 17 (17:20) · 18 (18:6) · 21 (21:21) · 23 (23:23) |
 | `shake` | seismos | shaking / earthquake / storm | 8 (8:24) | 27 (27:51-54) · 28 (28:2) |
 | `son-of-man` | ho huios tou anthrōpou | the Son of Man | 8 (8:20) | 9 (9:6) · 10 (10:23) · 11 (11:19) · 17 (16:27) · 17 (17:9, 17:22) · 19 (19:28) · 20 (20:18, 20:28) · 24 (24:27-44) · 25 (25:31) · 26 (26:24, 26:64) · 12 (12:8) · 13 (13:37) · 16 (16:13) |
 | `throw` | ballō | throw / cast / put / pour / clothe (broad range) | 8 (8:6) | 9 (9:2, 16-17, 25, 33-34) · 10 (9:38; 10:1, 8, 34) · 12 (12:20, 12:24–28, 12:35) · 13 (13:47) · 17 (17:19) · 18 (18:8-9, 30) · 21 (21:12, 21, 39) · 22 (22:13) |
 | `torment` | basanizō | torment | 8 (8:6) | 8 (8:29) · 14 (14:24) · 18 (18:34) |
 | `urge` | parakaleō | urge / entreat / call alongside | 8 (8:5) | 8 (8:31-34) · 14 (14:36) · 18 (18:29, 32) |
 | `weeping-grinding` | ho klauthmos kai ho brygmos tōn odontōn | "the weeping and the grinding of the teeth" | 8 (8:12) | 13 (13:42, 50) · 22 (22:13) |
-| `blind` | typhlos | blind | 9 (9:27) | 20 (20:30) · 21 (21:14) |
+| `blind` | typhlos | blind | 9 (9:27) | 20 (20:30) · 21 (21:14) · 23 (23:16–26) |
 | `compassion` | splanchnizomai | compassion (gut-wrenched) | 9 (9:36) | 14 (14:14) · 18 (18:27) · 20 (20:34) |
 | `defame` | blasphēmeō · blasphēmia | defame, speak injury against (blasphēm-) | 9 (9:3) | 12 (12:31) |
 | `fringe` | kraspedon | tassel / hem | 9 (9:20) | 14 (14:36) · 23 (23:5) |
-| `mercy` | eleos · eleeō | loyal-love, covenant-kindness | 9 (9:13) | 9 (9:27) · 12 (12:7) · 17 (17:15) · 18 (18:33) · 20 (20:30-31) |
+| `mercy` | eleos · eleeō | loyal-love, covenant-kindness | 9 (9:13) | 9 (9:27) · 12 (12:7) · 17 (17:15) · 18 (18:33) · 20 (20:30-31) · 23 (23:23) |
 | `son-of-david` | huios Dauid | Son of David | 9 (9:27) | 12 (12:23) · 15 (15:22) · 20 (20:30-31) · 21 (21:9, 21:15) |
 | `take-heart` | tharseō | take heart | 9 (9:2) | 9 (9:22) · 14 (14:27) |
-| `cross` | stauros | cross, execution-stake | 10 (10:38) | 17 (16:24) · 20 (20:19) · 27 (27:32, 40, 42) |
-| `cup` | potērion | cup | 10 (10:42) | 20 (20:22) |
+| `cross` | stauros | cross, execution-stake | 10 (10:38) | 17 (16:24) · 20 (20:19) · 23 (23:34) · 27 (27:32, 40, 42) |
+| `cup` | potērion | cup | 10 (10:42) | 20 (20:22) · 23 (23:25–26) |
 | `fear` | phobeō | fear, be afraid | 10 (10:26) | 10 (10:28, 31) · 14 (14:26-27) · 14 (14:27) · 17 (17:6-7) · 21 (21:26, 46) · 25 (25:25) · 27 (27:54) · 28 (28:4-10) |
 | `hand-over` | paradidōmi | hand over, deliver up, betray | 10 (10:4) | 10 (10:17, 19, 21) · 11 (11:27) · 17 (17:22) · 18 (18:34) · 20 (20:18-19) · 26 (26:2, 15-16, 21-25, 45-48) · 27 (27:2, 18, 26) |
 | `harvest` | therismos · theristēs · therizō | harvest; reaper; reap | 10 (9:37–38) | 13 (13:30) · 13 (13:39) |
 | `householder` | oikodespotēs | master of the house | 10 (10:25) | 13 (13:27, 52) · 20 (20:1, 11) · 21 (21:33) |
 | `lose` | apollymi | lose, destroy, be lost | 10 (10:6) | 10 (10:28, 39, 42) · 12 (12:14) · 15 (15:24) · 17 (16:25) · 18 (18:11-14) · 21 (21:41) · 22 (22:7) |
 | `mikros` | mikros | little; 'one of these little ones' | 10 (10:42) | 18 (18:6-14) |
-| `generation` | genea | generation; a class of people | 11 (11:16) | 12 (12:39–45) · 16 (16:4) · 17 (17:17) |
+| `generation` | genea | generation; a class of people | 11 (11:16) | 12 (12:39–45) · 16 (16:4) · 17 (17:17) · 23 (23:36) |
 | `rest` | anapausis · anapauō | rest, give rest | 11 (11:28–29) | 12 (12:43) |
-| `snatch` | harpazō | snatch, seize | 11 (11:12) | 12 (12:29) · 13 (13:19) |
+| `snatch` | harpazō | snatch, seize | 11 (11:12) | 12 (12:29) · 13 (13:19) · 23 (23:25) |
 | `counsel` | symboulion | council, plot — 'take counsel' | 12 (12:14) | 22 (22:15) |
 | `permitted` | exestin · exon | it is permitted (the legal question) | 12 (12:2–12) | 14 (14:4) · 19 (19:3) · 20 (20:15) · 22 (22:17) |
 | `sign` | sēmeion | sign, token | 12 (12:38–39) | 16 (16:1) |
@@ -114,6 +114,7 @@ Generated from `data/threads.json` (version 1). 109 threads, 109 open.
 | `grieve` | lypeō | grieve, be sorrowful | 14 (14:9) | 14 (14:9) · 17 (17:23) · 18 (18:31) · 19 (19:22) |
 | `send-away` | apolyō | send away, release, divorce | 14 (14:15) | 14 (14:15, 22–23) · 15 (15:23, 32, 39) · 18 (18:27) · 19 (19:3–9) |
 | `waver` | distazō | waver, doubt | 14 (14:31) | 14 (14:31) |
+| `blood` | haima | blood | 16 (16:17) | 23 (23:30) |
 | `gain` | kerdainō | gain | 17 (16:26) | 18 (18:15) |
 
 ## Notes per thread
@@ -126,6 +127,7 @@ Generated from `data/threads.json` (version 1). 109 threads, 109 open.
 - **`authority`**: The crowds marvel that he teaches with authority (7:29); it runs to the mountain of commission (28:18).
 - **`blessed`**: makarios — promoted at the unit-16 port (2026-10-28).
 - **`blind`**: The blind healed (9, 11, 12, 15, 21) and the blind guides (15:14; 23).
+- **`blood`**: From flesh and blood (16:17) to the prophets’ blood (23:30, 35), the cup poured out for many (26:28), and the blood money and ‘his blood on us’ of the trial (27:4–25). The bleeding woman’s verb (9:20) stays apart.
 - **`bread`**: Promoted at the unit-14 port (2026-10-01): artos. The wilderness refusal (4:3–4) becomes the wilderness feeding (14:17–19) and the table (26:26). Ahead: 15:26–36, 16:5–12, 26:26.
 - **`build`**: The wise builder builds on rock (7:24) -> 'I will build my assembly' (16:18).
 - **`call`**: kaleō — the naming at 1:21 ('you shall call his name Jesus') becomes the calling of the unworthy (9:13) and the vocabulary of the kingdom's invitations. Distinct from prefixed compounds (parakaleō 'urge', proskaleomai 'summon', ekklēsia 'assembly'), each its own word.

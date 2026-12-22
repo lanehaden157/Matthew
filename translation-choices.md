@@ -56,7 +56,7 @@ Native script: `Matthew-words.tsv` and `MatthewSBLGNT.txt` carry Greek letters. 
 | householder | oikodespotēs | master of the house | |
 | immerse | baptizō · baptisma · baptistēs | **immerse / Immerser** (not "baptize", "Baptist") | |
 | joy | chara · chairō | joy; rejoice | |
-| judge | krinō · krisis · kritēs · katakrinō | judge; judgment; judge against; **sue** (5:40) | katadikazō "condemn" is local; spelling "judgment" |
+| judge | krinō · krisis · kritēs · katakrinō | judge; judgment; judge against; **sue** (5:40) | katadikazō "condemn" is local; spelling "judgment". **"justice"** at 23:23 only (Lane) |
 | king | basileus | king | distinct from basileia |
 | kingdom | basileia | kingdom | "kingdom of the skies" |
 | law-prophets | ho nomos kai hoi prophētai | "the Law and the Prophets" (phrase) | follows the Greek word order |
@@ -186,4 +186,6 @@ Used consistently where they've appeared, not tracked book-wide.
 - **bandit, a den of bandits** — lēstēs (21:13); Lane chose it over "robber". Added with unit 21.
 - **cornerstone** — kephalē gōnias, "head of the corner" (21:42); Lane's choice.
 - **change one's mind** — metamelomai (21:29, 32; 27:3), kept apart from "turn" (metanoeō).
+- **instructor** — kathēgētēs (23:10); Lane's choice, distinct from "teacher" (didaskalos).
+- **heavy / heavier** — barys (23:4, 23), one root kept audible; the gloss gives "weightier".
 - **Blessed** — eulogēmenos in the acclamation of 21:9 (and likely 23:39); the gloss marks that it is not makarios.

@@ -11898,6 +11898,21 @@
       ],
       "total": 1
     },
+    "blood": {
+      "count": 1,
+      "verses": [
+        17
+      ],
+      "hits": [
+        {
+          "v": 17,
+          "pre": "…, \"Blessed are you, Simon Bar-Jonah, because flesh and ",
+          "hit": "blood",
+          "post": " did not reveal it to you, but my Father in the skies.…"
+        }
+      ],
+      "total": 1
+    },
     "bread": {
       "count": 7,
       "verses": [
@@ -17329,6 +17344,1177 @@
         }
       ],
       "total": 1
+    }
+  },
+  "unit-23": {
+    "anointed": {
+      "count": 1,
+      "verses": [
+        10
+      ],
+      "hits": [
+        {
+          "v": 10,
+          "pre": "…ed instructors, because y’all’s instructor is one, the ",
+          "hit": "Anointed One",
+          "post": ".…"
+        }
+      ],
+      "total": 1
+    },
+    "blind": {
+      "count": 5,
+      "verses": [
+        16,
+        17,
+        19,
+        24,
+        26
+      ],
+      "hits": [
+        {
+          "v": 16,
+          "pre": "…“Woe to y’all, ",
+          "hit": "blind",
+          "post": " guides, who say, ‘Whoever swears by the temple, it is…"
+        },
+        {
+          "v": 17,
+          "pre": "…Fools and ",
+          "hit": "blind",
+          "post": "! For which is greater, the gold, or the temple that ma…"
+        },
+        {
+          "v": 19,
+          "pre": "",
+          "hit": "Blind men",
+          "post": "! For which is greater, the gift, or the altar that mak…"
+        },
+        {
+          "v": 24,
+          "pre": "",
+          "hit": "Blind",
+          "post": " guides, who strain out the gnat but swallow the camel!…"
+        },
+        {
+          "v": 26,
+          "pre": "",
+          "hit": "Blind",
+          "post": " Pharisee! First cleanse the inside of the cup and of t…"
+        }
+      ],
+      "total": 5
+    },
+    "blood": {
+      "count": 4,
+      "verses": [
+        30,
+        35
+      ],
+      "hits": [
+        {
+          "v": 30,
+          "pre": "…thers, we would not have been sharers with them in the ",
+          "hit": "blood",
+          "post": " of the prophets.’…"
+        },
+        {
+          "v": 35,
+          "pre": "…so that on y’all may come all the righteous ",
+          "hit": "blood",
+          "post": " poured out on the earth, from the blood of Abel the ri…"
+        },
+        {
+          "v": 35,
+          "pre": "…so that on y’all may come all the righteous ",
+          "hit": "blood",
+          "post": " poured out on the earth, from the blood of Abel the ri…"
+        },
+        {
+          "v": 35,
+          "pre": "…so that on y’all may come all the righteous ",
+          "hit": "blood",
+          "post": " poured out on the earth, from the blood of Abel the ri…"
+        }
+      ],
+      "total": 4
+    },
+    "build": {
+      "count": 1,
+      "verses": [
+        29
+      ],
+      "hits": [
+        {
+          "v": 29,
+          "pre": "…ll, scribes and Pharisees, stage-actors, because y’all ",
+          "hit": "build",
+          "post": " the tombs of the prophets and adorn the monuments of t…"
+        }
+      ],
+      "total": 1
+    },
+    "burden": {
+      "count": 1,
+      "verses": [
+        4
+      ],
+      "hits": [
+        {
+          "v": 4,
+          "pre": "…They tie up heavy ",
+          "hit": "burdens",
+          "post": " and lay them on people’s shoulders, but they themselve…"
+        }
+      ],
+      "total": 1
+    },
+    "call": {
+      "count": 4,
+      "verses": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "hits": [
+        {
+          "v": 7,
+          "pre": "…and the greetings in the marketplaces and being ",
+          "hit": "called",
+          "post": " ‘Rabbi’ by people.…"
+        },
+        {
+          "v": 8,
+          "pre": "…But y’all, do not be ",
+          "hit": "called",
+          "post": " ‘Rabbi,’ for one is y’all’s teacher, and y’all are all…"
+        },
+        {
+          "v": 9,
+          "pre": "…And do not ",
+          "hit": "call",
+          "post": " anyone on the earth y’all’s father, for one is y’all’s…"
+        },
+        {
+          "v": 10,
+          "pre": "…Nor be ",
+          "hit": "called",
+          "post": " instructors, because y’all’s instructor is one, the An…"
+        }
+      ],
+      "total": 4
+    },
+    "clean": {
+      "count": 3,
+      "verses": [
+        25,
+        26
+      ],
+      "hits": [
+        {
+          "v": 25,
+          "pre": "…ll, scribes and Pharisees, stage-actors, because y’all ",
+          "hit": "cleanse",
+          "post": " the outside of the cup and of the dish, but inside the…"
+        },
+        {
+          "v": 26,
+          "pre": "…Blind Pharisee! First ",
+          "hit": "cleanse",
+          "post": " the inside of the cup and of the dish, so that its out…"
+        },
+        {
+          "v": 26,
+          "pre": "…Blind Pharisee! First ",
+          "hit": "clean",
+          "post": "se the inside of the cup and of the dish, so that its o…"
+        }
+      ],
+      "total": 3
+    },
+    "cross": {
+      "count": 1,
+      "verses": [
+        34
+      ],
+      "hits": [
+        {
+          "v": 34,
+          "pre": "…wise men and scribes. Some of them y’all will kill and ",
+          "hit": "crucify",
+          "post": ", and some of them y’all will flog in y’all’s gathering…"
+        }
+      ],
+      "total": 1
+    },
+    "cup": {
+      "count": 2,
+      "verses": [
+        25,
+        26
+      ],
+      "hits": [
+        {
+          "v": 25,
+          "pre": "…stage-actors, because y’all cleanse the outside of the ",
+          "hit": "cup",
+          "post": " and of the dish, but inside they are full of plunder a…"
+        },
+        {
+          "v": 26,
+          "pre": "…Blind Pharisee! First cleanse the inside of the ",
+          "hit": "cup",
+          "post": " and of the dish, so that its outside also may become c…"
+        }
+      ],
+      "total": 2
+    },
+    "debt": {
+      "count": 2,
+      "verses": [
+        16,
+        18
+      ],
+      "hits": [
+        {
+          "v": 16,
+          "pre": "…nothing; but whoever swears by the gold of the temple ",
+          "hit": "owes it",
+          "post": ".’…"
+        },
+        {
+          "v": 18,
+          "pre": "…nothing; but whoever swears by the gift that is on it ",
+          "hit": "owes it",
+          "post": ".’…"
+        }
+      ],
+      "total": 2
+    },
+    "faith": {
+      "count": 1,
+      "verses": [
+        23
+      ],
+      "hits": [
+        {
+          "v": 23,
+          "pre": "…heavier things of the Law: justice and loyal-love and ",
+          "hit": "trust",
+          "post": ". These it was necessary to do, without letting go of t…"
+        }
+      ],
+      "total": 1
+    },
+    "father": {
+      "count": 4,
+      "verses": [
+        9,
+        30,
+        32
+      ],
+      "hits": [
+        {
+          "v": 9,
+          "pre": "…And do not call anyone on the earth y’all’s ",
+          "hit": "father",
+          "post": ", for one is y’all’s Father, the one in the skies.…"
+        },
+        {
+          "v": 9,
+          "pre": "…anyone on the earth y’all’s father, for one is y’all’s ",
+          "hit": "Father",
+          "post": ", the one in the skies.…"
+        },
+        {
+          "v": 30,
+          "pre": "…and y’all say, ‘If we had been in the days of our ",
+          "hit": "fathers",
+          "post": ", we would not have been sharers with them in the blood…"
+        },
+        {
+          "v": 32,
+          "pre": "…And y’all, fill full the measure of y’all’s ",
+          "hit": "fathers",
+          "post": "!…"
+        }
+      ],
+      "total": 4
+    },
+    "foolish": {
+      "count": 1,
+      "verses": [
+        17
+      ],
+      "hits": [
+        {
+          "v": 17,
+          "pre": "",
+          "hit": "Fools",
+          "post": " and blind! For which is greater, the gold, or the temp…"
+        }
+      ],
+      "total": 1
+    },
+    "fringe": {
+      "count": 1,
+      "verses": [
+        5
+      ],
+      "hits": [
+        {
+          "v": 5,
+          "pre": "…for they broaden their phylacteries and lengthen their ",
+          "hit": "fringes",
+          "post": ",…"
+        }
+      ],
+      "total": 1
+    },
+    "fulfill": {
+      "count": 1,
+      "verses": [
+        32
+      ],
+      "hits": [
+        {
+          "v": 32,
+          "pre": "…And y’all, ",
+          "hit": "fill full",
+          "post": " the measure of y’all’s fathers!…"
+        }
+      ],
+      "total": 1
+    },
+    "gather": {
+      "count": 2,
+      "verses": [
+        37
+      ],
+      "hits": [
+        {
+          "v": 37,
+          "pre": "…ts and stones those sent to her! How often I wanted to ",
+          "hit": "gather",
+          "post": " your children, the way a hen gathers her chicks under…"
+        },
+        {
+          "v": 37,
+          "pre": "…often I wanted to gather your children, the way a hen ",
+          "hit": "gathers",
+          "post": " her chicks under her wings, and y’all did not want it.…"
+        }
+      ],
+      "total": 2
+    },
+    "gehenna": {
+      "count": 2,
+      "verses": [
+        15,
+        33
+      ],
+      "hits": [
+        {
+          "v": 15,
+          "pre": "…he becomes one, y’all make him twice as much a son of ",
+          "hit": "Gehenna",
+          "post": " as y’all are.…"
+        },
+        {
+          "v": 33,
+          "pre": "…ng of vipers! How will y’all flee from the judgment of ",
+          "hit": "Gehenna",
+          "post": "?…"
+        }
+      ],
+      "total": 2
+    },
+    "generation": {
+      "count": 1,
+      "verses": [
+        36
+      ],
+      "hits": [
+        {
+          "v": 36,
+          "pre": "…n I say to y’all, all these things will come upon this ",
+          "hit": "generation",
+          "post": ".…"
+        }
+      ],
+      "total": 1
+    },
+    "guide": {
+      "count": 2,
+      "verses": [
+        16,
+        24
+      ],
+      "hits": [
+        {
+          "v": 16,
+          "pre": "…“Woe to y’all, blind ",
+          "hit": "guides",
+          "post": ", who say, ‘Whoever swears by the temple, it is nothing…"
+        },
+        {
+          "v": 24,
+          "pre": "…Blind ",
+          "hit": "guides",
+          "post": ", who strain out the gnat but swallow the camel!…"
+        }
+      ],
+      "total": 2
+    },
+    "heavy": {
+      "count": 2,
+      "verses": [
+        4,
+        23
+      ],
+      "hits": [
+        {
+          "v": 4,
+          "pre": "…They tie up ",
+          "hit": "heavy",
+          "post": " burdens and lay them on people’s shoulders, but they t…"
+        },
+        {
+          "v": 23,
+          "pre": "…int and the dill and the cumin, and have let go of the ",
+          "hit": "heavier",
+          "post": " things of the Law: justice and loyal-love and trust. T…"
+        }
+      ],
+      "total": 2
+    },
+    "house": {
+      "count": 1,
+      "verses": [
+        38
+      ],
+      "hits": [
+        {
+          "v": 38,
+          "pre": "…Look, y’all’s ",
+          "hit": "house",
+          "post": " is left to y’all, a wilderness.…"
+        }
+      ],
+      "total": 1
+    },
+    "instructor": {
+      "count": 2,
+      "verses": [
+        10
+      ],
+      "hits": [
+        {
+          "v": 10,
+          "pre": "…Nor be called ",
+          "hit": "instructors",
+          "post": ", because y’all’s instructor is one, the Anointed One.…"
+        },
+        {
+          "v": 10,
+          "pre": "…Nor be called ",
+          "hit": "instructor",
+          "post": "s, because y’all’s instructor is one, the Anointed One.…"
+        }
+      ],
+      "total": 2
+    },
+    "judge": {
+      "count": 2,
+      "verses": [
+        23,
+        33
+      ],
+      "hits": [
+        {
+          "v": 23,
+          "pre": "…min, and have let go of the heavier things of the Law: ",
+          "hit": "justice",
+          "post": " and loyal-love and trust. These it was necessary to do…"
+        },
+        {
+          "v": 33,
+          "pre": "…kes, offspring of vipers! How will y’all flee from the ",
+          "hit": "judgment",
+          "post": " of Gehenna?…"
+        }
+      ],
+      "total": 2
+    },
+    "kingdom": {
+      "count": 1,
+      "verses": [
+        13
+      ],
+      "hits": [
+        {
+          "v": 13,
+          "pre": "…es and Pharisees, stage-actors, because y’all shut the ",
+          "hit": "kingdom",
+          "post": " of the skies in front of people; for y’all do not come…"
+        }
+      ],
+      "total": 1
+    },
+    "lawlessness": {
+      "count": 1,
+      "verses": [
+        28
+      ],
+      "hits": [
+        {
+          "v": 28,
+          "pre": "…people, but inside y’all are full of stage-acting and ",
+          "hit": "lawlessness",
+          "post": ".…"
+        }
+      ],
+      "total": 1
+    },
+    "learn": {
+      "count": 1,
+      "verses": [
+        1
+      ],
+      "hits": [
+        {
+          "v": 1,
+          "pre": "…Then Jesus spoke to the crowds and to his ",
+          "hit": "learners",
+          "post": ",…"
+        }
+      ],
+      "total": 1
+    },
+    "lift-up": {
+      "count": 3,
+      "verses": [
+        12
+      ],
+      "hits": [
+        {
+          "v": 12,
+          "pre": "…And whoever ",
+          "hit": "lifts",
+          "post": " himself up will be lowered, and whoever lowers himself…"
+        },
+        {
+          "v": 12,
+          "pre": "…And whoever lifts himself ",
+          "hit": "up",
+          "post": " will be lowered, and whoever lowers himself will be li…"
+        },
+        {
+          "v": 12,
+          "pre": "…up will be lowered, and whoever lowers himself will be ",
+          "hit": "lifted up",
+          "post": ".…"
+        }
+      ],
+      "total": 3
+    },
+    "lower": {
+      "count": 2,
+      "verses": [
+        12
+      ],
+      "hits": [
+        {
+          "v": 12,
+          "pre": "…And whoever lifts himself up will be ",
+          "hit": "lowered",
+          "post": ", and whoever lowers himself will be lifted up.…"
+        },
+        {
+          "v": 12,
+          "pre": "…whoever lifts himself up will be lowered, and whoever ",
+          "hit": "lowers",
+          "post": " himself will be lifted up.…"
+        }
+      ],
+      "total": 2
+    },
+    "make-holy": {
+      "count": 4,
+      "verses": [
+        17,
+        19
+      ],
+      "hits": [
+        {
+          "v": 17,
+          "pre": "…nd! For which is greater, the gold, or the temple that ",
+          "hit": "made",
+          "post": " the gold holy?…"
+        },
+        {
+          "v": 17,
+          "pre": "…is greater, the gold, or the temple that made the gold ",
+          "hit": "holy",
+          "post": "?…"
+        },
+        {
+          "v": 19,
+          "pre": "…men! For which is greater, the gift, or the altar that ",
+          "hit": "makes",
+          "post": " the gift holy?…"
+        },
+        {
+          "v": 19,
+          "pre": "…is greater, the gift, or the altar that makes the gift ",
+          "hit": "holy",
+          "post": "?…"
+        }
+      ],
+      "total": 4
+    },
+    "measure": {
+      "count": 1,
+      "verses": [
+        32
+      ],
+      "hits": [
+        {
+          "v": 32,
+          "pre": "…And y’all, fill full the ",
+          "hit": "measure",
+          "post": " of y’all’s fathers!…"
+        }
+      ],
+      "total": 1
+    },
+    "mercy": {
+      "count": 1,
+      "verses": [
+        23
+      ],
+      "hits": [
+        {
+          "v": 23,
+          "pre": "…e let go of the heavier things of the Law: justice and ",
+          "hit": "loyal-love",
+          "post": " and trust. These it was necessary to do, without letti…"
+        }
+      ],
+      "total": 1
+    },
+    "prophet": {
+      "count": 5,
+      "verses": [
+        29,
+        30,
+        31,
+        34,
+        37
+      ],
+      "hits": [
+        {
+          "v": 29,
+          "pre": "…es, stage-actors, because y’all build the tombs of the ",
+          "hit": "prophets",
+          "post": " and adorn the monuments of the righteous,…"
+        },
+        {
+          "v": 30,
+          "pre": "…ld not have been sharers with them in the blood of the ",
+          "hit": "prophets",
+          "post": ".’…"
+        },
+        {
+          "v": 31,
+          "pre": "…urselves that y’all are sons of those who murdered the ",
+          "hit": "prophets",
+          "post": ".…"
+        },
+        {
+          "v": 34,
+          "pre": "…Because of this, look, I myself am sending to y’all ",
+          "hit": "prophets",
+          "post": " and wise men and scribes. Some of them y’all will kill…"
+        },
+        {
+          "v": 37,
+          "pre": "…“Jerusalem, Jerusalem, who kills the ",
+          "hit": "prophets",
+          "post": " and stones those sent to her! How often I wanted to ga…"
+        }
+      ],
+      "total": 5
+    },
+    "release": {
+      "count": 4,
+      "verses": [
+        13,
+        23,
+        38
+      ],
+      "hits": [
+        {
+          "v": 13,
+          "pre": "…ront of people; for y’all do not come in, nor do y’all ",
+          "hit": "let",
+          "post": " those who are coming in come in.…"
+        },
+        {
+          "v": 23,
+          "pre": "…ll tithe the mint and the dill and the cumin, and have ",
+          "hit": "let go of",
+          "post": " the heavier things of the Law: justice and loyal-love…"
+        },
+        {
+          "v": 23,
+          "pre": "…-love and trust. These it was necessary to do, without ",
+          "hit": "letting go of",
+          "post": " those.…"
+        },
+        {
+          "v": 38,
+          "pre": "…Look, y’all’s house is ",
+          "hit": "left",
+          "post": " to y’all, a wilderness.…"
+        }
+      ],
+      "total": 4
+    },
+    "righteous": {
+      "count": 4,
+      "verses": [
+        28,
+        29,
+        35
+      ],
+      "hits": [
+        {
+          "v": 28,
+          "pre": "…So also y’all on the outside look ",
+          "hit": "righteous",
+          "post": " to people, but inside y’all are full of stage-acting a…"
+        },
+        {
+          "v": 29,
+          "pre": "…e tombs of the prophets and adorn the monuments of the ",
+          "hit": "righteous",
+          "post": ",…"
+        },
+        {
+          "v": 35,
+          "pre": "…so that on y’all may come all the ",
+          "hit": "righteous",
+          "post": " blood poured out on the earth, from the blood of Abel…"
+        },
+        {
+          "v": 35,
+          "pre": "…so that on y’all may come all the ",
+          "hit": "righteous",
+          "post": " blood poured out on the earth, from the blood of Abel…"
+        }
+      ],
+      "total": 4
+    },
+    "sea": {
+      "count": 1,
+      "verses": [
+        15
+      ],
+      "hits": [
+        {
+          "v": 15,
+          "pre": "…d Pharisees, stage-actors, because y’all go around the ",
+          "hit": "sea",
+          "post": " and the dry land to make one convert, and when he beco…"
+        }
+      ],
+      "total": 1
+    },
+    "seat": {
+      "count": 2,
+      "verses": [
+        2,
+        6
+      ],
+      "hits": [
+        {
+          "v": 2,
+          "pre": "…saying, “On the ",
+          "hit": "seat",
+          "post": " of Moses the scribes and the Pharisees have sat down.…"
+        },
+        {
+          "v": 6,
+          "pre": "…and they love the first couch at the dinners and the ",
+          "hit": "first seats",
+          "post": " in the gathering-places…"
+        }
+      ],
+      "total": 2
+    },
+    "seen": {
+      "count": 1,
+      "verses": [
+        5
+      ],
+      "hits": [
+        {
+          "v": 5,
+          "pre": "…And all their deeds they do toward being ",
+          "hit": "gazed at",
+          "post": " by people; for they broaden their phylacteries and len…"
+        }
+      ],
+      "total": 1
+    },
+    "serve": {
+      "count": 1,
+      "verses": [
+        11
+      ],
+      "hits": [
+        {
+          "v": 11,
+          "pre": "…And the greater one among y’all will be y’all’s ",
+          "hit": "servant",
+          "post": ".…"
+        }
+      ],
+      "total": 1
+    },
+    "shut": {
+      "count": 1,
+      "verses": [
+        13
+      ],
+      "hits": [
+        {
+          "v": 13,
+          "pre": "…ll, scribes and Pharisees, stage-actors, because y’all ",
+          "hit": "shut",
+          "post": " the kingdom of the skies in front of people; for y’all…"
+        }
+      ],
+      "total": 1
+    },
+    "snatch": {
+      "count": 1,
+      "verses": [
+        25
+      ],
+      "hits": [
+        {
+          "v": 25,
+          "pre": "…f the cup and of the dish, but inside they are full of ",
+          "hit": "plunder",
+          "post": " and lack of self-control.…"
+        }
+      ],
+      "total": 1
+    },
+    "stage-actor": {
+      "count": 7,
+      "verses": [
+        13,
+        15,
+        23,
+        25,
+        27,
+        28,
+        29
+      ],
+      "hits": [
+        {
+          "v": 13,
+          "pre": "…“But woe to y’all, scribes and Pharisees, ",
+          "hit": "stage-actors",
+          "post": ", because y’all shut the kingdom of the skies in front…"
+        },
+        {
+          "v": 15,
+          "pre": "…“Woe to y’all, scribes and Pharisees, ",
+          "hit": "stage-actors",
+          "post": ", because y’all go around the sea and the dry land to m…"
+        },
+        {
+          "v": 23,
+          "pre": "…“Woe to y’all, scribes and Pharisees, ",
+          "hit": "stage-actors",
+          "post": ", because y’all tithe the mint and the dill and the cum…"
+        },
+        {
+          "v": 25,
+          "pre": "…“Woe to y’all, scribes and Pharisees, ",
+          "hit": "stage-actors",
+          "post": ", because y’all cleanse the outside of the cup and of t…"
+        },
+        {
+          "v": 27,
+          "pre": "…“Woe to y’all, scribes and Pharisees, ",
+          "hit": "stage-actors",
+          "post": ", because y’all are like whitewashed tombs, which on th…"
+        },
+        {
+          "v": 28,
+          "pre": "…look righteous to people, but inside y’all are full of ",
+          "hit": "stage-acting",
+          "post": " and lawlessness.…"
+        },
+        {
+          "v": 29,
+          "pre": "…“Woe to y’all, scribes and Pharisees, ",
+          "hit": "stage-actors",
+          "post": ", because y’all build the tombs of the prophets and ado…"
+        }
+      ],
+      "total": 7
+    },
+    "swear": {
+      "count": 10,
+      "verses": [
+        16,
+        18,
+        20,
+        21,
+        22
+      ],
+      "hits": [
+        {
+          "v": 16,
+          "pre": "…“Woe to y’all, blind guides, who say, ‘Whoever ",
+          "hit": "swears",
+          "post": " by the temple, it is nothing; but whoever swears by th…"
+        },
+        {
+          "v": 16,
+          "pre": "…“Woe to y’all, blind guides, who say, ‘Whoever ",
+          "hit": "swears",
+          "post": " by the temple, it is nothing; but whoever swears by th…"
+        },
+        {
+          "v": 18,
+          "pre": "…And, ‘Whoever ",
+          "hit": "swears",
+          "post": " by the altar, it is nothing; but whoever swears by the…"
+        },
+        {
+          "v": 18,
+          "pre": "…And, ‘Whoever ",
+          "hit": "swears",
+          "post": " by the altar, it is nothing; but whoever swears by the…"
+        },
+        {
+          "v": 20,
+          "pre": "…So the one who ",
+          "hit": "swears",
+          "post": " by the altar swears by it and by everything on it;…"
+        },
+        {
+          "v": 20,
+          "pre": "…So the one who ",
+          "hit": "swears",
+          "post": " by the altar swears by it and by everything on it;…"
+        },
+        {
+          "v": 21,
+          "pre": "…and the one who ",
+          "hit": "swears",
+          "post": " by the temple swears by it and by the one who dwells i…"
+        },
+        {
+          "v": 21,
+          "pre": "…and the one who ",
+          "hit": "swears",
+          "post": " by the temple swears by it and by the one who dwells i…"
+        },
+        {
+          "v": 22,
+          "pre": "…and the one who ",
+          "hit": "swears",
+          "post": " by the sky swears by the throne of God and by the one…"
+        },
+        {
+          "v": 22,
+          "pre": "…and the one who ",
+          "hit": "swears",
+          "post": " by the sky swears by the throne of God and by the one…"
+        }
+      ],
+      "total": 10
+    },
+    "temple": {
+      "count": 5,
+      "verses": [
+        16,
+        17,
+        21,
+        35
+      ],
+      "hits": [
+        {
+          "v": 16,
+          "pre": "…o y’all, blind guides, who say, ‘Whoever swears by the ",
+          "hit": "temple",
+          "post": ", it is nothing; but whoever swears by the gold of the…"
+        },
+        {
+          "v": 16,
+          "pre": "…o y’all, blind guides, who say, ‘Whoever swears by the ",
+          "hit": "temple",
+          "post": ", it is nothing; but whoever swears by the gold of the…"
+        },
+        {
+          "v": 17,
+          "pre": "…ools and blind! For which is greater, the gold, or the ",
+          "hit": "temple",
+          "post": " that made the gold holy?…"
+        },
+        {
+          "v": 21,
+          "pre": "…and the one who swears by the ",
+          "hit": "temple",
+          "post": " swears by it and by the one who dwells in it;…"
+        },
+        {
+          "v": 35,
+          "pre": "…riah son of Barachiah, whom y’all murdered between the ",
+          "hit": "temple",
+          "post": " and the altar.…"
+        }
+      ],
+      "total": 5
+    },
+    "want": {
+      "count": 3,
+      "verses": [
+        4,
+        37
+      ],
+      "hits": [
+        {
+          "v": 4,
+          "pre": "…them on people’s shoulders, but they themselves do not ",
+          "hit": "want",
+          "post": " to move them with a finger.…"
+        },
+        {
+          "v": 37,
+          "pre": "…the prophets and stones those sent to her! How often I ",
+          "hit": "wanted",
+          "post": " to gather your children, the way a hen gathers her chi…"
+        },
+        {
+          "v": 37,
+          "pre": "…the prophets and stones those sent to her! How often I ",
+          "hit": "want",
+          "post": "ed to gather your children, the way a hen gathers her c…"
+        }
+      ],
+      "total": 3
+    },
+    "whitewash": {
+      "count": 1,
+      "verses": [
+        27
+      ],
+      "hits": [
+        {
+          "v": 27,
+          "pre": "…es and Pharisees, stage-actors, because y’all are like ",
+          "hit": "whitewashed",
+          "post": " tombs, which on the outside look beautiful but inside…"
+        }
+      ],
+      "total": 1
+    },
+    "wilderness": {
+      "count": 1,
+      "verses": [
+        38
+      ],
+      "hits": [
+        {
+          "v": 38,
+          "pre": "…Look, y’all’s house is left to y’all, a ",
+          "hit": "wilderness",
+          "post": ".…"
+        }
+      ],
+      "total": 1
+    },
+    "wings": {
+      "count": 1,
+      "verses": [
+        37
+      ],
+      "hits": [
+        {
+          "v": 37,
+          "pre": "…r children, the way a hen gathers her chicks under her ",
+          "hit": "wings",
+          "post": ", and y’all did not want it.…"
+        }
+      ],
+      "total": 1
+    },
+    "woe": {
+      "count": 7,
+      "verses": [
+        13,
+        15,
+        16,
+        23,
+        25,
+        27,
+        29
+      ],
+      "hits": [
+        {
+          "v": 13,
+          "pre": "…“But ",
+          "hit": "woe",
+          "post": " to y’all, scribes and Pharisees, stage-actors, because…"
+        },
+        {
+          "v": 15,
+          "pre": "…“",
+          "hit": "Woe",
+          "post": " to y’all, scribes and Pharisees, stage-actors, because…"
+        },
+        {
+          "v": 16,
+          "pre": "…“",
+          "hit": "Woe",
+          "post": " to y’all, blind guides, who say, ‘Whoever swears by th…"
+        },
+        {
+          "v": 23,
+          "pre": "…“",
+          "hit": "Woe",
+          "post": " to y’all, scribes and Pharisees, stage-actors, because…"
+        },
+        {
+          "v": 25,
+          "pre": "…“",
+          "hit": "Woe",
+          "post": " to y’all, scribes and Pharisees, stage-actors, because…"
+        },
+        {
+          "v": 27,
+          "pre": "…“",
+          "hit": "Woe",
+          "post": " to y’all, scribes and Pharisees, stage-actors, because…"
+        },
+        {
+          "v": 29,
+          "pre": "…“",
+          "hit": "Woe",
+          "post": " to y’all, scribes and Pharisees, stage-actors, because…"
+        }
+      ],
+      "total": 7
     }
   }
 }

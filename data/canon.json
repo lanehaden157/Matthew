@@ -2296,6 +2296,278 @@
       "unit": 22,
       "note": "root right-hand",
       "source": "echo"
+    },
+    {
+      "from": "Matt 23:4",
+      "to": "Matt 11:28–30",
+      "kind": "echo",
+      "unit": 23,
+      "note": "root burden",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:5",
+      "to": "Matt 6:1",
+      "kind": "echo",
+      "unit": 23,
+      "note": "root seen",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:5",
+      "to": "Num 15:38–40",
+      "kind": "echo",
+      "unit": 23,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:9",
+      "to": "Mal 2:8–10",
+      "kind": "echo",
+      "unit": 23,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:12",
+      "to": "1 Pet 5:5–6",
+      "kind": "echo",
+      "unit": 23,
+      "note": "root lower",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:12",
+      "to": "Ezek 21:26",
+      "kind": "echo",
+      "unit": 23,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:12",
+      "to": "Isa 5:15–16",
+      "kind": "echo",
+      "unit": 23,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:12",
+      "to": "Jas 4:10",
+      "kind": "echo",
+      "unit": 23,
+      "note": "root lower",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:12",
+      "to": "Prov 29:23",
+      "kind": "echo",
+      "unit": 23,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:13",
+      "to": "Hab 2:6–20",
+      "kind": "echo",
+      "unit": 23,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:13",
+      "to": "Isa 5:8–24",
+      "kind": "echo",
+      "unit": 23,
+      "note": "root woe",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:13",
+      "to": "Matt 16:19",
+      "kind": "echo",
+      "unit": 23,
+      "note": "root shut",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:16",
+      "to": "Matt 15:14",
+      "kind": "echo",
+      "unit": 23,
+      "note": "root guide",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:16",
+      "to": "Matt 5:34–36",
+      "kind": "echo",
+      "unit": 23,
+      "note": "root swear",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:16",
+      "to": "Rom 2:19",
+      "kind": "echo",
+      "unit": 23,
+      "note": "root guide",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:19",
+      "to": "Exod 29:37",
+      "kind": "echo",
+      "unit": 23,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:22",
+      "to": "Isa 66:1",
+      "kind": "echo",
+      "unit": 23,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:23",
+      "to": "Mic 6:8",
+      "kind": "echo",
+      "unit": 23,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:27",
+      "to": "Acts 23:3",
+      "kind": "echo",
+      "unit": 23,
+      "note": "root whitewash",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:31",
+      "to": "Zech 1:1–6",
+      "kind": "echo",
+      "unit": 23,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:32",
+      "to": "1 Thess 2:16",
+      "kind": "echo",
+      "unit": 23,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:32",
+      "to": "Gen 15:16",
+      "kind": "echo",
+      "unit": 23,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:34",
+      "to": "2 Chr 36:15–16",
+      "kind": "echo",
+      "unit": 23,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:35",
+      "to": "2 Chr 24:17–25",
+      "kind": "story",
+      "unit": 23,
+      "note": "Zechariah in the temple court",
+      "source": "story"
+    },
+    {
+      "from": "Matt 23:35",
+      "to": "Gen 4:3–11",
+      "kind": "story",
+      "unit": 23,
+      "note": "Abel’s blood",
+      "source": "story"
+    },
+    {
+      "from": "Matt 23:37",
+      "to": "Deut 32:11",
+      "kind": "echo",
+      "unit": 23,
+      "note": "root wings",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:37",
+      "to": "Ps 91:4",
+      "kind": "echo",
+      "unit": 23,
+      "note": "root wings",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:37",
+      "to": "Ruth 2:12",
+      "kind": "echo",
+      "unit": 23,
+      "note": "root wings",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:38",
+      "to": "Ezek 10:18–19",
+      "kind": "echo",
+      "unit": 23,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:38",
+      "to": "Ezek 11:22–23",
+      "kind": "echo",
+      "unit": 23,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:38",
+      "to": "Jer 12:7",
+      "kind": "echo",
+      "unit": 23,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:38",
+      "to": "Jer 22:5",
+      "kind": "echo",
+      "unit": 23,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 23:38",
+      "to": "Jer 26:1–24",
+      "kind": "story",
+      "unit": 23,
+      "note": "Jeremiah’s temple sermon",
+      "source": "story"
+    },
+    {
+      "from": "Matt 23:38",
+      "to": "Jer 7:1–26",
+      "kind": "story",
+      "unit": 23,
+      "note": "Jeremiah’s temple sermon",
+      "source": "story"
     }
   ],
   "typescenes": [
