@@ -2568,6 +2568,486 @@
       "unit": 23,
       "note": "Jeremiah’s temple sermon",
       "source": "story"
+    },
+    {
+      "from": "Matt 24:2",
+      "to": "Jer 26:18",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root torn-down",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:2",
+      "to": "Mic 3:12",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root torn-down",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:2",
+      "to": "Hag 2:15",
+      "kind": "echo",
+      "unit": 24,
+      "note": "stone upon stone, the building of the second temple undone",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 24:3",
+      "to": "1 Thess 4:15",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root arrival",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:3",
+      "to": "2 Thess 2:1",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root arrival",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:3",
+      "to": "Dan 12:6–7",
+      "kind": "echo",
+      "unit": 24,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:3",
+      "to": "Jas 5:7",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root arrival",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:3",
+      "to": "Zech 14:4–5",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root olives",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:6",
+      "to": "Matt 10:22",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root end",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:7",
+      "to": "2 Chr 15:6",
+      "kind": "echo",
+      "unit": 24,
+      "note": "nation against nation",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 24:7",
+      "to": "Isa 19:2",
+      "kind": "echo",
+      "unit": 24,
+      "note": "city against city, kingdom against kingdom",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 24:8",
+      "to": "1 Thess 5:3",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root birth-pangs",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:8",
+      "to": "Isa 13:8",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root birth-pangs",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:8",
+      "to": "Isa 26:17",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root birth-pangs",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:8",
+      "to": "Jer 30:6–7",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root birth-pangs",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:8",
+      "to": "Mic 4:9–10",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root birth-pangs",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:9",
+      "to": "Dan 12:1",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root affliction",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:9",
+      "to": "Joel 2:2",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root affliction",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:13",
+      "to": "Dan 12:12",
+      "kind": "echo",
+      "unit": 24,
+      "note": "blessed is the one who waits",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 24:15",
+      "to": "Dan 11:31",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root abomination",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:15",
+      "to": "Dan 12:11",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root abomination",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:15",
+      "to": "Dan 9:27",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root abomination",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:15",
+      "to": "Lev 26:34",
+      "kind": "echo",
+      "unit": 24,
+      "note": "possible: the emptied land keeps its sabbaths",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 24:18",
+      "to": "Gen 19:17",
+      "kind": "echo",
+      "unit": 24,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:18",
+      "to": "Gen 19:26",
+      "kind": "echo",
+      "unit": 24,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:18",
+      "to": "Luke 17:32",
+      "kind": "echo",
+      "unit": 24,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:20",
+      "to": "Dan 11:31",
+      "kind": "story",
+      "unit": 24,
+      "note": "Antiochus and Mattathias",
+      "source": "story"
+    },
+    {
+      "from": "Matt 24:22",
+      "to": "Matt 22:14",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root chosen",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:24",
+      "to": "Deut 13:1–5",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root wonders",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:26",
+      "to": "Matt 6:6",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root storeroom",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:28",
+      "to": "Job 39:30",
+      "kind": "echo",
+      "unit": 24,
+      "note": "where the slain are, there is the eagle",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 24:29",
+      "to": "Isa 13:10",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root darkened",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:29",
+      "to": "Isa 34:4",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root darkened",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:30",
+      "to": "Dan 7:13–14",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root clouds",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:30",
+      "to": "Isa 11:10–12",
+      "kind": "echo",
+      "unit": 24,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:30",
+      "to": "Rev 1:7",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root beat-chest",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:30",
+      "to": "Zech 12:10–14",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root beat-chest",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:31",
+      "to": "Deut 30:4",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root ends",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:31",
+      "to": "Isa 27:13",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root trumpet",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:31",
+      "to": "Zech 2:6",
+      "kind": "echo",
+      "unit": 24,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:35",
+      "to": "Isa 40:8",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root pass-away",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:35",
+      "to": "Isa 51:6",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root pass-away",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:35",
+      "to": "Matt 5:18",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root pass-away",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:36",
+      "to": "Zech 14:7",
+      "kind": "echo",
+      "unit": 24,
+      "note": "a day known only to Yahweh",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 24:39",
+      "to": "Gen 6:5–7:23",
+      "kind": "story",
+      "unit": 24,
+      "note": "Noah and the flood",
+      "source": "story"
+    },
+    {
+      "from": "Matt 24:40",
+      "to": "Matt 2:13–14",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root take-along",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:40",
+      "to": "Matt 2:20–21",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root take-along",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:41",
+      "to": "Exod 11:5",
+      "kind": "echo",
+      "unit": 24,
+      "note": "death comes to the woman at the mill",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 24:43",
+      "to": "1 Thess 5:2",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root thief",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:43",
+      "to": "2 Pet 3:10",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root thief",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:43",
+      "to": "Matt 6:19–20",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root thief",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:43",
+      "to": "Rev 16:15",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root thief",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:43",
+      "to": "Rev 3:3",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root thief",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:45",
+      "to": "Ps 104:27",
+      "kind": "echo",
+      "unit": 24,
+      "note": "food at the right time, from God’s hand",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 24:47",
+      "to": "Gen 39:4–5",
+      "kind": "story",
+      "unit": 24,
+      "note": "Joseph set over the house",
+      "source": "story"
+    },
+    {
+      "from": "Matt 24:47",
+      "to": "Gen 41:33–41",
+      "kind": "story",
+      "unit": 24,
+      "note": "Joseph set over the house",
+      "source": "story"
+    },
+    {
+      "from": "Matt 24:48",
+      "to": "Exod 32:1",
+      "kind": "echo",
+      "unit": 24,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:50",
+      "to": "Hab 2:3",
+      "kind": "echo",
+      "unit": 24,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:51",
+      "to": "Matt 23:13–29",
+      "kind": "echo",
+      "unit": 24,
+      "note": "root stage-actor",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 24:51",
+      "to": "Exod 29:17",
+      "kind": "echo",
+      "unit": 24,
+      "note": "the verb for cutting up the ram",
+      "source": "meta"
     }
   ],
   "typescenes": [

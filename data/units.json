@@ -1580,11 +1580,184 @@
     {
       "n": 24,
       "slug": "unit-24",
-      "passage": "Matthew 24:1-51",
+      "passage": "Matthew 24:1–51",
       "title": "The Olivet Discourse (I): Temple and Son of Man",
       "movement": 3,
-      "built": false,
-      "discourse": 5
+      "built": true,
+      "discourse": true,
+      "roots": {
+        "torn-down": {
+          "color": "#8c6d1f",
+          "translit": "katalyō",
+          "gloss": "tear down, demolish",
+          "example": "that will not be torn down",
+          "echo": "Mic 3:12; Jer 26:18 — Micah said Jerusalem would become heaps of rubble; a century later elders quoted him to save Jeremiah’s life, and remembered that the king had prayed and the disaster was turned back. Here no way back is spoken. The verb returns as a charge at Jesus’ trial (26:61) and a taunt at the cross (27:40)"
+        },
+        "olives": {
+          "color": "#3d6b4a",
+          "translit": "oros tōn elaiōn",
+          "gloss": "the Mount of Olives, facing the temple from the east",
+          "example": "sitting on the Mount of Olives",
+          "echo": "Zech 14:4–5 — on a day to come God’s feet stand on this mountain, people flee as they once fled an earthquake, and God comes with all his holy ones: flight, shaking and a coming, all on this hill, and all in this chapter"
+        },
+        "arrival": {
+          "color": "#7a3f5c",
+          "translit": "parousia",
+          "gloss": "being present; arriving, as of a king’s visit",
+          "example": "the sign of your arrival",
+          "echo": "1 Thess 4:15; 2 Thess 2:1; Jas 5:7 — the letters use the same word for the coming of Jesus; among the Gospels only Matthew has it, and only in this chapter"
+        },
+        "end": {
+          "color": "#1f6e7a",
+          "translit": "telos",
+          "gloss": "end, goal",
+          "example": "it is not yet the end",
+          "echo": "Matt 10:22 — the same promise to the one who endures to the end, first given when the Twelve were sent out"
+        },
+        "birth-pangs": {
+          "color": "#9c5a1e",
+          "translit": "ōdin",
+          "gloss": "birth pang, labour pain",
+          "example": "the beginning of birth pangs",
+          "echo": "Isa 13:8; 26:17; Mic 4:9–10; Jer 30:6–7 — labour seizes people who face the day of God, and in Micah and Jeremiah rescue comes out of it; 1 Thess 5:3 takes the picture up again"
+        },
+        "affliction": {
+          "color": "#8a2f3a",
+          "translit": "thlipsis",
+          "gloss": "pressure, affliction",
+          "example": "there will be great affliction",
+          "echo": "Dan 12:1 — a time of trouble such as never was, with this same Greek word, and at once the promise that the people will be rescued; Joel 2:2 speaks the same way of the day of Yahweh. At 13:21 it was the pressure that trips up the rootless hearer"
+        },
+        "endure": {
+          "color": "#2f4f7a",
+          "translit": "hypomenō",
+          "gloss": "stay under, endure",
+          "example": "the one enduring to the end"
+        },
+        "abomination": {
+          "color": "#a67c1e",
+          "translit": "bdelygma",
+          "gloss": "something loathsome, often an idol",
+          "example": "the abomination that makes a wilderness",
+          "echo": "Dan 9:27; 11:31; 12:11 — an invader stops the daily sacrifice and sets up the abomination; the Greek has both of Matthew’s nouns"
+        },
+        "make-wilderness": {
+          "color": "#1e7a5c",
+          "translit": "erēmōsis",
+          "gloss": "the emptying of a place; built on the word for wilderness",
+          "example": "that makes a wilderness"
+        },
+        "cut-short": {
+          "color": "#005847",
+          "translit": "koloboō",
+          "gloss": "cut off, dock",
+          "example": "those days will be cut short"
+        },
+        "chosen": {
+          "color": "#006494",
+          "translit": "eklektos",
+          "gloss": "chosen, picked out",
+          "example": "his chosen from the four winds",
+          "echo": "Matt 22:14 — many called, few chosen"
+        },
+        "wonders": {
+          "color": "#5a5a9c",
+          "translit": "teras",
+          "gloss": "wonder, portent",
+          "example": "great signs and wonders",
+          "echo": "Deut 13:1–5 — a prophet or dreamer gives a sign or wonder, it comes true, and he says to follow other gods: do not listen, for God is testing whether you love him. The Greek has sign, wonder, prophet and the verb for leading astray"
+        },
+        "storeroom": {
+          "color": "#945042",
+          "translit": "tameion",
+          "gloss": "storeroom, inner room",
+          "example": "he is in the storerooms",
+          "echo": "Matt 6:6 — the private room for prayer, where the Father sees"
+        },
+        "vulture": {
+          "color": "#a24860",
+          "translit": "aetos",
+          "gloss": "eagle; also vulture",
+          "example": "there the vultures will be gathered"
+        },
+        "darkened": {
+          "color": "#00807c",
+          "translit": "skotizō",
+          "gloss": "darken",
+          "example": "the sun will be darkened",
+          "echo": "Isa 13:10; 34:4 — the sun and moon go dark when Babylon falls, and in the Greek the stars drop like leaves from a fig tree when God judges the nations"
+        },
+        "beat-chest": {
+          "color": "#007da2",
+          "translit": "koptō",
+          "gloss": "beat the chest, mourn",
+          "example": "all the tribes of the land will beat their chests",
+          "echo": "Zech 12:10–14 — Jerusalem looks on the one they pierced, and the land mourns tribe by tribe, with the same Greek verb and the same words for land and tribe. There a fountain is opened for the mourners in the next breath; Rev 1:7 joins this text to Daniel’s clouds, as Matthew does"
+        },
+        "clouds": {
+          "color": "#557f44",
+          "translit": "nephelē",
+          "gloss": "cloud",
+          "example": "coming on the clouds of the sky",
+          "echo": "Dan 7:13–14 — one like a son of man comes on the clouds of the sky to the Ancient of Days and is given authority, glory and a kingdom that all peoples serve; the older Greek version has Matthew’s ‘on the clouds’"
+        },
+        "trumpet": {
+          "color": "#a66566",
+          "translit": "salpinx",
+          "gloss": "trumpet",
+          "example": "with a great trumpet",
+          "echo": "Isa 27:13 — a great trumpet is blown, and those perishing in Assyria and Egypt come home to worship"
+        },
+        "ends": {
+          "color": "#827b4a",
+          "translit": "akron",
+          "gloss": "tip, furthest end",
+          "example": "from the ends of the skies to their ends",
+          "echo": "Deut 30:4 — even from the end of the sky to the end of the sky, Yahweh will gather the scattered: the promise of the end of exile"
+        },
+        "pass-away": {
+          "color": "#8b6cae",
+          "translit": "parerchomai",
+          "gloss": "go by, pass away",
+          "example": "my words will by no means pass away",
+          "echo": "Isa 40:8; 51:6 — grass withers and the skies vanish like smoke, but God’s word and rescue stand; Matt 5:18 said it of the Law. Here Jesus says it of his own words"
+        },
+        "take-along": {
+          "color": "#9c744c",
+          "translit": "paralambanō",
+          "gloss": "take along with oneself",
+          "example": "one is taken along and one is left",
+          "echo": "Matt 2:13–14, 20–21 — Joseph takes the child and his mother to safety, twice"
+        },
+        "thief": {
+          "color": "#b06a51",
+          "translit": "kleptēs",
+          "gloss": "thief",
+          "example": "in what watch of the night the thief was coming",
+          "echo": "Matt 6:19–20 — thieves dig through and steal; 1 Thess 5:2; 2 Pet 3:10; Rev 3:3; 16:15 carry the thief onward"
+        },
+        "slave": {
+          "color": "#0091a1",
+          "translit": "doulos",
+          "gloss": "slave",
+          "example": "the trustworthy and shrewd slave"
+        },
+        "take-time": {
+          "color": "#f82048",
+          "translit": "chronizō",
+          "gloss": "take time, delay",
+          "example": "My master is taking his time"
+        },
+        "stage-actor": {
+          "color": "#604828",
+          "translit": "hypokritēs",
+          "gloss": "stage-actor (the word behind ‘hypocrite’)",
+          "example": "his share with the stage-actors",
+          "echo": "Matt 23:13–29 — said six times in the temple court just before; now the word waits for the slave in charge of the house"
+        }
+      },
+      "contract": "0.39.0",
+      "descriptor": "the temple’s end, the Son of Man on the clouds, and a day no one knows"
     },
     {
       "n": 25,

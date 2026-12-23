@@ -71,6 +71,11 @@
           "note": "Given to a nation, singular, that produces its fruit."
         },
         {
+          "unit": 24,
+          "ref": "24:7, 9, 14",
+          "note": "They fight, they hate, and they hear the good-news."
+        },
+        {
           "unit": 28,
           "ref": "28:19"
         }
@@ -340,6 +345,11 @@
           "unit": 23,
           "ref": "23:13, 23, 38",
           "note": "They do not let others in, they let go of what is heavy, and their house is left to them."
+        },
+        {
+          "unit": 24,
+          "ref": "24:2, 40–41",
+          "note": "No stone left on a stone; one taken along and one left."
         }
       ],
       "note": "Same verb for letting go a debt, a fever, a boat, the dead. Unit 6 prayer -> Unit 8 healings -> Unit 9 forgiveness."
@@ -454,6 +464,11 @@
         "ref": "8:24"
       },
       "payoffs": [
+        {
+          "unit": 24,
+          "ref": "24:7",
+          "note": "Shakings in place after place; ahead, one at the cross and one at the tomb."
+        },
         {
           "unit": 27,
           "ref": "27:51-54"
@@ -714,6 +729,11 @@
           "note": "Who then can be saved? The rescue-and-heal word, now asked of the rich."
         },
         {
+          "unit": 24,
+          "ref": "24:13, 22",
+          "note": "The one who endures; no flesh, unless the days are cut short."
+        },
+        {
           "unit": 27,
           "ref": "27:42",
           "note": "'he saved others; he cannot save himself'"
@@ -863,6 +883,11 @@
           "unit": 23,
           "ref": "23:29",
           "note": "Building tombs for the prophets."
+        },
+        {
+          "unit": 24,
+          "ref": "24:1",
+          "note": "The buildings, about to be unbuilt."
         }
       ],
       "note": "The wise builder builds on rock (7:24) -> 'I will build my assembly' (16:18)."
@@ -932,6 +957,11 @@
           "unit": 23,
           "ref": "23:23",
           "note": "Trust, or faithfulness, the third of the heavier things."
+        },
+        {
+          "unit": 24,
+          "ref": "24:23, 26, 45",
+          "note": "Do not trust it, twice; then a trustworthy slave."
         }
       ],
       "note": "The centurion's pistis (8:10, 'not even in Israel') vs. the disciples' oligopistoi (see little-faith). Runs through the healings to 15:28 and the mountain-moving sayings."
@@ -972,6 +1002,11 @@
         {
           "unit": 20,
           "ref": "20:18-19"
+        },
+        {
+          "unit": 24,
+          "ref": "24:9–10",
+          "note": "Handed over by enemies, then by one another."
         },
         {
           "unit": 26,
@@ -1166,6 +1201,11 @@
           "note": "The Sermon's eye-and-hand sayings (5:29–30) come back aimed at whoever trips up the little ones."
         },
         {
+          "unit": 24,
+          "ref": "24:10",
+          "note": "Many tripped up."
+        },
+        {
           "unit": 26,
           "ref": "26:31-33",
           "note": "every disciple is tripped up over Jesus in one night"
@@ -1236,6 +1276,11 @@
           "unit": 23,
           "ref": "23:36",
           "note": "All of it comes upon this generation."
+        },
+        {
+          "unit": 24,
+          "ref": "24:34",
+          "note": "It will not pass away until all these things happen."
         }
       ],
       "note": "genea shifts from the literal genealogical generations of 1:17 to a moral class of people, opening its tracked sense at 11:16 ('this generation'). The 1:17 occurrence is tagged for lexical completeness, not claimed as the same sense."
@@ -1368,6 +1413,11 @@
           "unit": 20,
           "ref": "20:19",
           "note": "On the third day he will be raised: the last word of the prediction."
+        },
+        {
+          "unit": 24,
+          "ref": "24:7, 11, 24",
+          "note": "Nations rise, and so do sham-prophets."
         },
         {
           "unit": 28,
@@ -1520,6 +1570,11 @@
           "unit": 23,
           "ref": "23:9, 30, 32",
           "note": "One Father in the skies; then the fathers who killed the prophets."
+        },
+        {
+          "unit": 24,
+          "ref": "24:36",
+          "note": "He alone knows the day."
         }
       ],
       "note": "patēr — tagged at every occurrence including the ordinary human sense (2:22, Herod's father); the tracked thread proper opens at 5:16, 'your Father who is in the skies,' Matthew's characteristic address for God.",
@@ -1726,6 +1781,11 @@
           "unit": 23,
           "ref": "23:13",
           "note": "Shut in people’s faces."
+        },
+        {
+          "unit": 24,
+          "ref": "24:7, 14",
+          "note": "Kingdom against kingdom; and the good-news of another kingdom."
         }
       ],
       "note": "basileia — 'the kingdom of the skies has drawn near' (3:2, 4:17) governs the Sermon's beatitudes and the parables to come. Distinct from basileus 'king' (10:18, 17:25, 18:23, 22:2), a different word not tracked here.",
@@ -2112,6 +2172,11 @@
           "unit": 23,
           "ref": "23:1",
           "note": "The learners hear the warning beside the crowds."
+        },
+        {
+          "unit": 24,
+          "ref": "24:1, 3, 32",
+          "note": "Learners show him the buildings, ask when, and are told to learn from a fig tree."
         }
       ],
       "note": "mathētēs — 'learner,' from manthanō, 'to learn.' Rendered 'learner' rather than the loan-word 'disciple' throughout the running translation, to keep the ordinary sense of the word audible."
@@ -2143,6 +2208,11 @@
           "unit": 22,
           "ref": "22:29",
           "note": "Not knowing the power of God."
+        },
+        {
+          "unit": 24,
+          "ref": "24:29–30",
+          "note": "The powers of the skies shaken; the Son of Man comes with power."
         }
       ],
       "note": "dynamis — 'act of power, mighty work.' Kept literal rather than 'miracle' (which implies a modern category of the supernatural Matthew doesn't use) or 'power' alone (which loses the countable, event-shaped sense — these are things done, plural)."
@@ -2379,6 +2449,11 @@
           "unit": 16,
           "ref": "16:1",
           "note": "the sign demanded in 12:38 is demanded again and refused in the same words; the sign of Jonah stays the one exception"
+        },
+        {
+          "unit": 24,
+          "ref": "24:3, 24, 30",
+          "note": "They ask for one, sham-prophets offer plenty, and one appears in the sky."
         }
       ],
       "note": "Promoted at the unit-12 port (2026-09-20). The sign of Jonah; returns at 16:1–4, 24:3, 24:24, 24:30 and Judas's sign (26:48)."
@@ -2460,6 +2535,11 @@
           "unit": 23,
           "ref": "23:38",
           "note": "My house has become y’all’s house, and it is left."
+        },
+        {
+          "unit": 24,
+          "ref": "24:17, 43",
+          "note": "Nothing fetched out of it; a house that could be dug through."
         }
       ],
       "note": "Promoted at the unit-12 port (2026-09-20). oikia · oikos and oikiakos ('household'); oikodespotēs ('master of the house') is not tagged. Ahead: 'y'all's house is left desolate' (23:38)."
@@ -2682,6 +2762,11 @@
           "unit": 22,
           "ref": "22:37",
           "note": "With all your heart."
+        },
+        {
+          "unit": 24,
+          "ref": "24:48",
+          "note": "Where the bad slave does his reckoning."
         }
       ],
       "note": "Promoted at the unit-13 port (2026-09-26): kardia, every form. Ahead: 15:8–19 (heart vs lips; what defiles) and 22:37 (the Shema)."
@@ -2837,6 +2922,11 @@
           "unit": 23,
           "ref": "23:37",
           "note": "How often he wanted to gather."
+        },
+        {
+          "unit": 24,
+          "ref": "24:28, 31",
+          "note": "Vultures to a corpse; the chosen from the four winds."
         }
       ],
       "note": "Promoted at the unit-13 port (2026-09-26): synagō · episynagō; synagōgē (synagogue) is a separate word and not tagged. John's harvest (3:12) is reframed as delayed at 13:30. Ahead: 22:10–34; 24:28, 31; 25:24–26."
@@ -2915,6 +3005,11 @@
           "unit": 13,
           "ref": "13:40, 49",
           "note": "'so it will be in the completion of the age'"
+        },
+        {
+          "unit": 24,
+          "ref": "24:3",
+          "note": "The harvest of the weeds parable, now joined to his arrival."
         }
       ],
       "note": "Promoted at the unit-13 port (2026-09-26): fixed phrase synteleia tou aiōnos. Opens in a harvest parable, closes as the horizon of the Emmanuel promise. Ahead: 24:3; 28:20."
@@ -2941,6 +3036,11 @@
           "unit": 22,
           "ref": "22:13",
           "note": "The refrain sounds inside the wedding hall."
+        },
+        {
+          "unit": 24,
+          "ref": "24:51",
+          "note": "The refrain, now for a slave who beat his fellow slaves."
         }
       ],
       "note": "Promoted at the unit-13 port (2026-09-26): fixed phrase, Matthew's signature refrain. Ahead: 22:13; 24:51; 25:30."
@@ -2967,6 +3067,11 @@
           "unit": 23,
           "ref": "23:28",
           "note": "Said to experts in the Law."
+        },
+        {
+          "unit": 24,
+          "ref": "24:12",
+          "note": "Multiplied, and love cools."
         }
       ],
       "note": "Promoted at the unit-13 port (2026-09-26): anomia. Four occurrences, all at moments of judgment. Ahead: 23:28; 24:12."
@@ -2998,6 +3103,11 @@
           "unit": 21,
           "ref": "21:33",
           "note": "The master of the house again, now with a vineyard let out."
+        },
+        {
+          "unit": 24,
+          "ref": "24:43",
+          "note": "He would have stayed awake, had he known."
         }
       ],
       "note": "Promoted at the unit-13 port (2026-09-26): oikodespotēs. The learner becomes like his master (10:25 → 13:52). The `house` thread deliberately excludes it. Ahead: 20:1, 11; 21:33; 24:43."
@@ -3164,6 +3274,11 @@
           "unit": 23,
           "ref": "23:38",
           "note": "The house becomes a wilderness."
+        },
+        {
+          "unit": 24,
+          "ref": "24:26",
+          "note": "‘He is in the wilderness’: do not go out."
         }
       ],
       "note": "Promoted at the unit-14 port (2026-10-01): erēmos, erēmia; formerly a unit-3 local root. John, the temptation, the withdrawals to a desert place. Ahead: 15:33, 23:38, 24:26."
@@ -3766,6 +3881,11 @@
           "unit": 23,
           "ref": "23:29–37",
           "note": "Killed, entombed, sent again, killed again."
+        },
+        {
+          "unit": 24,
+          "ref": "24:11, 15, 24",
+          "note": "Sham-prophets on both sides of Daniel the prophet."
         }
       ],
       "note": "Runs from the formula quotations through John, the sham-prophets and the prophet without honour to the crowds’ verdict in Jerusalem.",
@@ -3793,6 +3913,11 @@
           "unit": 23,
           "ref": "23:16–21, 35",
           "note": "The temple makes the gold holy; blood was shed beside it."
+        },
+        {
+          "unit": 24,
+          "ref": "24:1",
+          "note": "He walks out of it, and does not go back in."
         }
       ],
       "note": "The temple courts (hieron) and the sanctuary itself (naos), from the testing to the torn veil.",
@@ -3815,6 +3940,11 @@
           "unit": 22,
           "note": "Love for God and love for neighbor: the two commands on which the Law and the Prophets hang.",
           "ref": "22:37"
+        },
+        {
+          "unit": 24,
+          "ref": "24:12",
+          "note": "The one use of the noun in Matthew, and it is growing cold."
         }
       ],
       "note": "From the enemy-love of the Sermon through the two masters and the great commandments to the love that cools (24:12).",
@@ -3841,6 +3971,49 @@
       ],
       "note": "From flesh and blood (16:17) to the prophets’ blood (23:30, 35), the cup poured out for many (26:28), and the blood money and ‘his blood on us’ of the trial (27:4–25). The bleeding woman’s verb (9:20) stays apart.",
       "color": "#5880a0"
+    },
+    {
+      "id": "wander",
+      "root": "wander",
+      "translit": "planaō",
+      "gloss": "wander, go astray; lead astray",
+      "status": "open",
+      "tagged": true,
+      "opens": {
+        "unit": 18,
+        "ref": "18:12",
+        "note": "One sheep of a hundred wanders off, and the shepherd goes to look."
+      },
+      "payoffs": [
+        {
+          "unit": 22,
+          "note": "The Sadducees are going astray, knowing neither the Scriptures nor God’s power.",
+          "ref": "22:29"
+        },
+        {
+          "unit": 24,
+          "note": "Four times: now someone is leading the flock astray.",
+          "ref": "24:4"
+        }
+      ],
+      "note": "The strayed sheep of 18:12–13 and the Sadducees of 22:29 become the many led astray in 24:4–24.",
+      "color": "#6868c8"
+    },
+    {
+      "id": "stay-awake",
+      "root": "stay-awake",
+      "translit": "grēgoreō",
+      "gloss": "stay awake, keep watch",
+      "status": "open",
+      "tagged": true,
+      "opens": {
+        "unit": 24,
+        "ref": "24:42",
+        "note": "Stay awake, for no one knows the day."
+      },
+      "payoffs": [],
+      "note": "From the unknown day (24:42–43) and the ten young women (25:13) to Gethsemane, where the learners fall asleep (26:38–41).",
+      "color": "#805028"
     }
   ]
 }

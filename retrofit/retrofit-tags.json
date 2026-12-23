@@ -228,6 +228,7 @@
     {"unit": "unit-06", "verse": 24, "root": "love", "text": "love", "w": "01062414", "why": "agapēsei 6:24"},
     {"unit": "unit-19", "verse": 19, "root": "love", "text": "love", "w": "01191908", "why": "Agapēseis 19:19"},
     {"unit": "unit-16", "verse": 17, "root": "blood", "text": "blood", "w": "01161714", "why": "haima 16:17"},
+    {"unit": "unit-22", "verse": 29, "root": "wander", "text": "going astray", "w": "01222907", "why": "planasthe 22:29"},
     {
       "_c": "Occurrences the audit found untagged once these roots existed (the 'learn' and 'clean' threads had no stem entry before, so were never audited). Coverage policy: every occurrence is tagged."
     },

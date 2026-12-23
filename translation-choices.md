@@ -88,6 +88,7 @@ Native script: `Matthew-words.tsv` and `MatthewSBLGNT.txt` carry Greek letters. 
 | son-of-david | huios Dauid | "Son of David" (phrase) | |
 | son-of-man | ho huios tou anthrōpou | "the Son of Man" (phrase) | |
 | spirit | pneuma | spirit / Spirit; Holy Spirit | |
+| stay-awake | grēgoreō | stay awake | 24:42, 43; 25:13; 26:38–41 |
 | take-heart | tharseō | take heart | |
 | test | peirazō · ekpeirazō | test; tester; test out | "tempt" isn't used |
 | thorn | akantha | thorns; thornbushes | |
@@ -97,6 +98,7 @@ Native script: `Matthew-words.tsv` and `MatthewSBLGNT.txt` carry Greek letters. 
 | understand | syniēmi · synetos · asynetos | understand; understanding; perceptive | |
 | urge | parakaleō | urge; comfort | |
 | wage | misthos | **wage** (not "reward") | |
+| wander | planaō | wander (off); go astray; lead astray | the lost sheep, then the flock misled |
 | waver | distazō | waver | |
 | weeping-grinding | ho klauthmos kai ho brygmos tōn odontōn | "the weeping and the grinding of the teeth" (phrase) | |
 | well-pleased | eudokeō · eudokia | delight; well-pleasing | |
@@ -189,3 +191,9 @@ Used consistently where they've appeared, not tracked book-wide.
 - **instructor** — kathēgētēs (23:10); Lane's choice, distinct from "teacher" (didaskalos).
 - **heavy / heavier** — barys (23:4, 23), one root kept audible; the gloss gives "weightier".
 - **Blessed** — eulogēmenos in the acclamation of 21:9 (and likely 23:39); the gloss marks that it is not makarios.
+- **arrival** — parousia (24:3, 27, 37, 39); Lane's choice, kept apart from erchomai, "come".
+- **the abomination that makes a wilderness** — to bdelygma tēs erēmōseōs (24:15); Lane's choice. The usual "abomination of desolation" stands in the compare box. erēmōsis is a local root: the `wilderness` thread's id set has only erēmos and erēmia.
+- **tribes of the land** — hai phylai tēs gēs (24:30); Lane's choice, with "earth" in the note.
+- **beat the chest** — koptō (11:17; 24:30), the gesture of mourning.
+- **sham-anointed ones** — pseudochristos (24:24), to match "sham-prophets".
+- **vultures** — aetoi (24:28); the note gives "eagles".

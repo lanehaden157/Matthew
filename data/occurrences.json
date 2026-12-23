@@ -17231,6 +17231,21 @@
       ],
       "total": 1
     },
+    "wander": {
+      "count": 1,
+      "verses": [
+        29
+      ],
+      "hits": [
+        {
+          "v": 29,
+          "pre": "…But Jesus answered and said to them, “Y’all are ",
+          "hit": "going astray",
+          "post": ", knowing neither the Scriptures nor the power of God.…"
+        }
+      ],
+      "total": 1
+    },
     "wedding": {
       "count": 11,
       "verses": [
@@ -18515,6 +18530,1214 @@
         }
       ],
       "total": 7
+    }
+  },
+  "unit-24": {
+    "abomination": {
+      "count": 1,
+      "verses": [
+        15
+      ],
+      "hits": [
+        {
+          "v": 15,
+          "pre": "…“So when y’all see the ",
+          "hit": "abomination",
+          "post": " that makes a wilderness, the one spoken of through Dan…"
+        }
+      ],
+      "total": 1
+    },
+    "acts-of-power": {
+      "count": 2,
+      "verses": [
+        29,
+        30
+      ],
+      "hits": [
+        {
+          "v": 29,
+          "pre": "…s light, and the stars will fall from the sky, and the ",
+          "hit": "powers",
+          "post": " of the skies will be shaken. (Isa 13:10; 34:4)…"
+        },
+        {
+          "v": 30,
+          "pre": "…ee the Son of Man coming on the clouds of the sky with ",
+          "hit": "power",
+          "post": " and great glory. (Dan 7:13–14)…"
+        }
+      ],
+      "total": 2
+    },
+    "affliction": {
+      "count": 3,
+      "verses": [
+        9,
+        21,
+        29
+      ],
+      "hits": [
+        {
+          "v": 9,
+          "pre": "…“Then they will hand y’all over to ",
+          "hit": "affliction",
+          "post": " and will kill y’all, and y’all will be hated by all th…"
+        },
+        {
+          "v": 21,
+          "pre": "…For then there will be great ",
+          "hit": "affliction",
+          "post": ", such as has not happened from the beginning of the wo…"
+        },
+        {
+          "v": 29,
+          "pre": "…“And immediately after the ",
+          "hit": "affliction",
+          "post": " of those days, the sun will be darkened, and the moon…"
+        }
+      ],
+      "total": 3
+    },
+    "anointed": {
+      "count": 2,
+      "verses": [
+        5,
+        23
+      ],
+      "hits": [
+        {
+          "v": 5,
+          "pre": "…For many will come in my name, saying, ‘I am the ",
+          "hit": "Anointed One",
+          "post": ",’ and they will lead many astray.…"
+        },
+        {
+          "v": 23,
+          "pre": "…“Then if anyone says to y’all, ‘Look, here is the ",
+          "hit": "Anointed One",
+          "post": ",’ or, ‘Here,’ do not trust it.…"
+        }
+      ],
+      "total": 2
+    },
+    "arrival": {
+      "count": 4,
+      "verses": [
+        3,
+        27,
+        37,
+        39
+      ],
+      "hits": [
+        {
+          "v": 3,
+          "pre": "…ill these things be, and what will be the sign of your ",
+          "hit": "arrival",
+          "post": " and of the completion of the age?”…"
+        },
+        {
+          "v": 27,
+          "pre": "…om the east and shines as far as the west, so will the ",
+          "hit": "arrival",
+          "post": " of the Son of Man be.…"
+        },
+        {
+          "v": 37,
+          "pre": "…For just as the days of Noah, so will the ",
+          "hit": "arrival",
+          "post": " of the Son of Man be.…"
+        },
+        {
+          "v": 39,
+          "pre": "…he flood came and took them all away, so also will the ",
+          "hit": "arrival",
+          "post": " of the Son of Man be.…"
+        }
+      ],
+      "total": 4
+    },
+    "beat-chest": {
+      "count": 1,
+      "verses": [
+        30
+      ],
+      "hits": [
+        {
+          "v": 30,
+          "pre": "…r in the sky, and then all the tribes of the land will ",
+          "hit": "beat their chests",
+          "post": ", and they will see the Son of Man coming on the clouds…"
+        }
+      ],
+      "total": 1
+    },
+    "birth-pangs": {
+      "count": 1,
+      "verses": [
+        8
+      ],
+      "hits": [
+        {
+          "v": 8,
+          "pre": "…But all these things are the beginning of ",
+          "hit": "birth pangs",
+          "post": ".…"
+        }
+      ],
+      "total": 1
+    },
+    "blessed": {
+      "count": 1,
+      "verses": [
+        46
+      ],
+      "hits": [
+        {
+          "v": 46,
+          "pre": "",
+          "hit": "Blessed",
+          "post": " is that slave whom his master, when he comes, will fin…"
+        }
+      ],
+      "total": 1
+    },
+    "build": {
+      "count": 1,
+      "verses": [
+        1
+      ],
+      "hits": [
+        {
+          "v": 1,
+          "pre": "…g on his way, and his learners came up to show him the ",
+          "hit": "buildings",
+          "post": " of the temple.…"
+        }
+      ],
+      "total": 1
+    },
+    "chosen": {
+      "count": 3,
+      "verses": [
+        22,
+        24,
+        31
+      ],
+      "hits": [
+        {
+          "v": 22,
+          "pre": "…short, no flesh would be saved; but on account of the ",
+          "hit": "chosen",
+          "post": " those days will be cut short.…"
+        },
+        {
+          "v": 24,
+          "pre": "…d wonders, so as to lead astray, if possible, even the ",
+          "hit": "chosen",
+          "post": ".…"
+        },
+        {
+          "v": 31,
+          "pre": "…angels with a great trumpet, and they will gather his ",
+          "hit": "chosen",
+          "post": " from the four winds, from the ends of the skies to the…"
+        }
+      ],
+      "total": 3
+    },
+    "clouds": {
+      "count": 1,
+      "verses": [
+        30
+      ],
+      "hits": [
+        {
+          "v": 30,
+          "pre": "…chests, and they will see the Son of Man coming on the ",
+          "hit": "clouds",
+          "post": " of the sky with power and great glory. (Dan 7:13–14)…"
+        }
+      ],
+      "total": 1
+    },
+    "completion-of-age": {
+      "count": 1,
+      "verses": [
+        3
+      ],
+      "hits": [
+        {
+          "v": 3,
+          "pre": "…, and what will be the sign of your arrival and of the ",
+          "hit": "completion of the age",
+          "post": "?”…"
+        }
+      ],
+      "total": 1
+    },
+    "cut-short": {
+      "count": 2,
+      "verses": [
+        22
+      ],
+      "hits": [
+        {
+          "v": 22,
+          "pre": "…And if those days had not been ",
+          "hit": "cut short",
+          "post": ", no flesh would be saved; but on account of the chosen…"
+        },
+        {
+          "v": 22,
+          "pre": "…And if those days had not been ",
+          "hit": "cut short",
+          "post": ", no flesh would be saved; but on account of the chosen…"
+        }
+      ],
+      "total": 2
+    },
+    "darkened": {
+      "count": 1,
+      "verses": [
+        29
+      ],
+      "hits": [
+        {
+          "v": 29,
+          "pre": "…ly after the affliction of those days, the sun will be ",
+          "hit": "darkened",
+          "post": ", and the moon will not give its light, and the stars w…"
+        }
+      ],
+      "total": 1
+    },
+    "end": {
+      "count": 3,
+      "verses": [
+        6,
+        13,
+        14
+      ],
+      "hits": [
+        {
+          "v": 6,
+          "pre": "…not alarmed; for it must happen, but it is not yet the ",
+          "hit": "end",
+          "post": ".…"
+        },
+        {
+          "v": 13,
+          "pre": "…But the one ",
+          "hit": "end",
+          "post": "uring to the end — this one will be saved.…"
+        },
+        {
+          "v": 14,
+          "pre": "…world, as a testimony to all the nations, and then the ",
+          "hit": "end",
+          "post": " will come.…"
+        }
+      ],
+      "total": 3
+    },
+    "ends": {
+      "count": 2,
+      "verses": [
+        31
+      ],
+      "hits": [
+        {
+          "v": 31,
+          "pre": "…y will gather his chosen from the four winds, from the ",
+          "hit": "ends",
+          "post": " of the skies to their ends.…"
+        },
+        {
+          "v": 31,
+          "pre": "…y will gather his chosen from the four winds, from the ",
+          "hit": "ends",
+          "post": " of the skies to their ends.…"
+        }
+      ],
+      "total": 2
+    },
+    "endure": {
+      "count": 1,
+      "verses": [
+        13
+      ],
+      "hits": [
+        {
+          "v": 13,
+          "pre": "…But the one ",
+          "hit": "enduring",
+          "post": " to the end — this one will be saved.…"
+        }
+      ],
+      "total": 1
+    },
+    "faith": {
+      "count": 3,
+      "verses": [
+        23,
+        26,
+        45
+      ],
+      "hits": [
+        {
+          "v": 23,
+          "pre": "…, ‘Look, here is the Anointed One,’ or, ‘Here,’ do not ",
+          "hit": "trust",
+          "post": " it.…"
+        },
+        {
+          "v": 26,
+          "pre": "…do not go out; ‘Look, he is in the storerooms,’ do not ",
+          "hit": "trust",
+          "post": " it.…"
+        },
+        {
+          "v": 45,
+          "pre": "…“Who then is the ",
+          "hit": "trustworthy",
+          "post": " and shrewd slave, whom the master set over his househo…"
+        }
+      ],
+      "total": 3
+    },
+    "father": {
+      "count": 1,
+      "verses": [
+        36
+      ],
+      "hits": [
+        {
+          "v": 36,
+          "pre": "…not even the angels of the skies, nor the Son, but the ",
+          "hit": "Father",
+          "post": " alone.…"
+        }
+      ],
+      "total": 1
+    },
+    "gather": {
+      "count": 2,
+      "verses": [
+        28,
+        31
+      ],
+      "hits": [
+        {
+          "v": 28,
+          "pre": "…Wherever the corpse is, there the vultures will be ",
+          "hit": "gathered",
+          "post": ".…"
+        },
+        {
+          "v": 31,
+          "pre": "…ll send his angels with a great trumpet, and they will ",
+          "hit": "gather",
+          "post": " his chosen from the four winds, from the ends of the s…"
+        }
+      ],
+      "total": 2
+    },
+    "generation": {
+      "count": 1,
+      "verses": [
+        34
+      ],
+      "hits": [
+        {
+          "v": 34,
+          "pre": "…Amen I say to y’all, this ",
+          "hit": "generation",
+          "post": " will by no means pass away until all these things happ…"
+        }
+      ],
+      "total": 1
+    },
+    "good-news": {
+      "count": 1,
+      "verses": [
+        14
+      ],
+      "hits": [
+        {
+          "v": 14,
+          "pre": "…And this ",
+          "hit": "good-news",
+          "post": " of the kingdom will be proclaimed in the whole inhabit…"
+        }
+      ],
+      "total": 1
+    },
+    "hand-over": {
+      "count": 2,
+      "verses": [
+        9,
+        10
+      ],
+      "hits": [
+        {
+          "v": 9,
+          "pre": "…“Then they will ",
+          "hit": "hand y’all over",
+          "post": " to affliction and will kill y’all, and y’all will be h…"
+        },
+        {
+          "v": 10,
+          "pre": "…And then many will be tripped up, and will ",
+          "hit": "hand one another over",
+          "post": ", and will hate one another.…"
+        }
+      ],
+      "total": 2
+    },
+    "heart": {
+      "count": 1,
+      "verses": [
+        48
+      ],
+      "hits": [
+        {
+          "v": 48,
+          "pre": "…But if that bad slave says in his ",
+          "hit": "heart",
+          "post": ", ‘My master is taking his time,’…"
+        }
+      ],
+      "total": 1
+    },
+    "house": {
+      "count": 2,
+      "verses": [
+        17,
+        43
+      ],
+      "hits": [
+        {
+          "v": 17,
+          "pre": "…n the roof not come down to take the things out of his ",
+          "hit": "house",
+          "post": ",…"
+        },
+        {
+          "v": 43,
+          "pre": "…“But know this: if the master of the ",
+          "hit": "house",
+          "post": " had known in what watch of the night the thief was com…"
+        }
+      ],
+      "total": 2
+    },
+    "householder": {
+      "count": 1,
+      "verses": [
+        43
+      ],
+      "hits": [
+        {
+          "v": 43,
+          "pre": "…“But know this: if the ",
+          "hit": "master of the house",
+          "post": " had known in what watch of the night the thief was com…"
+        }
+      ],
+      "total": 1
+    },
+    "kingdom": {
+      "count": 3,
+      "verses": [
+        7,
+        14
+      ],
+      "hits": [
+        {
+          "v": 7,
+          "pre": "…For nation will rise against nation, and ",
+          "hit": "kingdom",
+          "post": " against kingdom, and there will be famines and shaking…"
+        },
+        {
+          "v": 7,
+          "pre": "…For nation will rise against nation, and ",
+          "hit": "kingdom",
+          "post": " against kingdom, and there will be famines and shaking…"
+        },
+        {
+          "v": 14,
+          "pre": "…And this good-news of the ",
+          "hit": "kingdom",
+          "post": " will be proclaimed in the whole inhabited world, as a…"
+        }
+      ],
+      "total": 3
+    },
+    "lawlessness": {
+      "count": 1,
+      "verses": [
+        12
+      ],
+      "hits": [
+        {
+          "v": 12,
+          "pre": "…And because ",
+          "hit": "lawlessness",
+          "post": " is multiplied, the love of the many will grow cold.…"
+        }
+      ],
+      "total": 1
+    },
+    "learn": {
+      "count": 3,
+      "verses": [
+        1,
+        3,
+        32
+      ],
+      "hits": [
+        {
+          "v": 1,
+          "pre": "…out from the temple and was going on his way, and his ",
+          "hit": "learners",
+          "post": " came up to show him the buildings of the temple.…"
+        },
+        {
+          "v": 3,
+          "pre": "…And as he was sitting on the Mount of Olives, the ",
+          "hit": "learners",
+          "post": " came to him privately, saying, “Tell us, when will the…"
+        },
+        {
+          "v": 32,
+          "pre": "…“From the fig tree ",
+          "hit": "learn",
+          "post": " the parable: when its branch has already become tender…"
+        }
+      ],
+      "total": 3
+    },
+    "love": {
+      "count": 1,
+      "verses": [
+        12
+      ],
+      "hits": [
+        {
+          "v": 12,
+          "pre": "…And because lawlessness is multiplied, the ",
+          "hit": "love",
+          "post": " of the many will grow cold.…"
+        }
+      ],
+      "total": 1
+    },
+    "make-wilderness": {
+      "count": 1,
+      "verses": [
+        15
+      ],
+      "hits": [
+        {
+          "v": 15,
+          "pre": "…“So when y’all see the abomination that ",
+          "hit": "makes a wilderness",
+          "post": ", the one spoken of through Daniel the prophet, standin…"
+        }
+      ],
+      "total": 1
+    },
+    "nations": {
+      "count": 4,
+      "verses": [
+        7,
+        9,
+        14
+      ],
+      "hits": [
+        {
+          "v": 7,
+          "pre": "…For ",
+          "hit": "nation",
+          "post": " will rise against nation, and kingdom against kingdom,…"
+        },
+        {
+          "v": 7,
+          "pre": "…For ",
+          "hit": "nation",
+          "post": " will rise against nation, and kingdom against kingdom,…"
+        },
+        {
+          "v": 9,
+          "pre": "…nd will kill y’all, and y’all will be hated by all the ",
+          "hit": "nations",
+          "post": " on account of my name.…"
+        },
+        {
+          "v": 14,
+          "pre": "…n the whole inhabited world, as a testimony to all the ",
+          "hit": "nations",
+          "post": ", and then the end will come.…"
+        }
+      ],
+      "total": 4
+    },
+    "olives": {
+      "count": 1,
+      "verses": [
+        3
+      ],
+      "hits": [
+        {
+          "v": 3,
+          "pre": "…And as he was sitting on the ",
+          "hit": "Mount of Olives",
+          "post": ", the learners came to him privately, saying, “Tell us,…"
+        }
+      ],
+      "total": 1
+    },
+    "pass-away": {
+      "count": 2,
+      "verses": [
+        35
+      ],
+      "hits": [
+        {
+          "v": 35,
+          "pre": "…The sky and the earth will ",
+          "hit": "pass away",
+          "post": ", but my words will by no means pass away.…"
+        },
+        {
+          "v": 35,
+          "pre": "…The sky and the earth will ",
+          "hit": "pass away",
+          "post": ", but my words will by no means pass away.…"
+        }
+      ],
+      "total": 2
+    },
+    "prophet": {
+      "count": 3,
+      "verses": [
+        11,
+        15,
+        24
+      ],
+      "hits": [
+        {
+          "v": 11,
+          "pre": "…And many ",
+          "hit": "sham-prophets",
+          "post": " will rise and will lead many astray.…"
+        },
+        {
+          "v": 15,
+          "pre": "…kes a wilderness, the one spoken of through Daniel the ",
+          "hit": "prophet",
+          "post": ", standing in the holy place — let the one reading unde…"
+        },
+        {
+          "v": 24,
+          "pre": "…For sham-anointed ones and ",
+          "hit": "sham-prophets",
+          "post": " will rise, and they will give great signs and wonders,…"
+        }
+      ],
+      "total": 3
+    },
+    "raise": {
+      "count": 3,
+      "verses": [
+        7,
+        11,
+        24
+      ],
+      "hits": [
+        {
+          "v": 7,
+          "pre": "…For nation will ",
+          "hit": "rise",
+          "post": " against nation, and kingdom against kingdom, and there…"
+        },
+        {
+          "v": 11,
+          "pre": "…And many sham-prophets will ",
+          "hit": "rise",
+          "post": " and will lead many astray.…"
+        },
+        {
+          "v": 24,
+          "pre": "…For sham-anointed ones and sham-prophets will ",
+          "hit": "rise",
+          "post": ", and they will give great signs and wonders, so as to…"
+        }
+      ],
+      "total": 3
+    },
+    "release": {
+      "count": 3,
+      "verses": [
+        2,
+        40,
+        41
+      ],
+      "hits": [
+        {
+          "v": 2,
+          "pre": "…ings? Amen I say to y’all, by no means will a stone be ",
+          "hit": "left",
+          "post": " here on a stone that will not be torn down.”…"
+        },
+        {
+          "v": 40,
+          "pre": "…en will be in the field: one is taken along and one is ",
+          "hit": "left",
+          "post": ".…"
+        },
+        {
+          "v": 41,
+          "pre": "…be grinding at the mill: one is taken along and one is ",
+          "hit": "left",
+          "post": ".…"
+        }
+      ],
+      "total": 3
+    },
+    "save": {
+      "count": 2,
+      "verses": [
+        13,
+        22
+      ],
+      "hits": [
+        {
+          "v": 13,
+          "pre": "…But the one enduring to the end — this one will be ",
+          "hit": "saved",
+          "post": ".…"
+        },
+        {
+          "v": 22,
+          "pre": "…f those days had not been cut short, no flesh would be ",
+          "hit": "saved",
+          "post": "; but on account of the chosen those days will be cut s…"
+        }
+      ],
+      "total": 2
+    },
+    "shake": {
+      "count": 1,
+      "verses": [
+        7
+      ],
+      "hits": [
+        {
+          "v": 7,
+          "pre": "…kingdom against kingdom, and there will be famines and ",
+          "hit": "shakings",
+          "post": " in place after place.…"
+        }
+      ],
+      "total": 1
+    },
+    "sign": {
+      "count": 3,
+      "verses": [
+        3,
+        24,
+        30
+      ],
+      "hits": [
+        {
+          "v": 3,
+          "pre": "…ll us, when will these things be, and what will be the ",
+          "hit": "sign",
+          "post": " of your arrival and of the completion of the age?”…"
+        },
+        {
+          "v": 24,
+          "pre": "…and sham-prophets will rise, and they will give great ",
+          "hit": "signs",
+          "post": " and wonders, so as to lead astray, if possible, even t…"
+        },
+        {
+          "v": 30,
+          "pre": "…And then the ",
+          "hit": "sign",
+          "post": " of the Son of Man will appear in the sky, and then all…"
+        }
+      ],
+      "total": 3
+    },
+    "skandalon": {
+      "count": 1,
+      "verses": [
+        10
+      ],
+      "hits": [
+        {
+          "v": 10,
+          "pre": "…And then many will be ",
+          "hit": "tripped up",
+          "post": ", and will hand one another over, and will hate one ano…"
+        }
+      ],
+      "total": 1
+    },
+    "slave": {
+      "count": 4,
+      "verses": [
+        45,
+        46,
+        48,
+        50
+      ],
+      "hits": [
+        {
+          "v": 45,
+          "pre": "…“Who then is the trustworthy and shrewd ",
+          "hit": "slave",
+          "post": ", whom the master set over his household, to give them…"
+        },
+        {
+          "v": 46,
+          "pre": "…Blessed is that ",
+          "hit": "slave",
+          "post": " whom his master, when he comes, will find doing so.…"
+        },
+        {
+          "v": 48,
+          "pre": "…But if that bad ",
+          "hit": "slave",
+          "post": " says in his heart, ‘My master is taking his time,’…"
+        },
+        {
+          "v": 50,
+          "pre": "…the master of that ",
+          "hit": "slave",
+          "post": " will come on a day he does not expect and at an hour h…"
+        }
+      ],
+      "total": 4
+    },
+    "son-of-man": {
+      "count": 6,
+      "verses": [
+        27,
+        30,
+        37,
+        39,
+        44
+      ],
+      "hits": [
+        {
+          "v": 27,
+          "pre": "…and shines as far as the west, so will the arrival of ",
+          "hit": "the Son of Man",
+          "post": " be.…"
+        },
+        {
+          "v": 30,
+          "pre": "…And then the sign of ",
+          "hit": "the Son of Man",
+          "post": " will appear in the sky, and then all the tribes of the…"
+        },
+        {
+          "v": 30,
+          "pre": "…And then the sign of ",
+          "hit": "the Son of Man",
+          "post": " will appear in the sky, and then all the tribes of the…"
+        },
+        {
+          "v": 37,
+          "pre": "…For just as the days of Noah, so will the arrival of ",
+          "hit": "the Son of Man",
+          "post": " be.…"
+        },
+        {
+          "v": 39,
+          "pre": "…me and took them all away, so also will the arrival of ",
+          "hit": "the Son of Man",
+          "post": " be.…"
+        },
+        {
+          "v": 44,
+          "pre": "…too, be ready, because at an hour y’all do not think, ",
+          "hit": "the Son of Man",
+          "post": " is coming.…"
+        }
+      ],
+      "total": 6
+    },
+    "stage-actor": {
+      "count": 1,
+      "verses": [
+        51
+      ],
+      "hits": [
+        {
+          "v": 51,
+          "pre": "…and will cut him in two and put his share with the ",
+          "hit": "stage-actors",
+          "post": "; there will be the weeping and the grinding of the tee…"
+        }
+      ],
+      "total": 1
+    },
+    "stay-awake": {
+      "count": 2,
+      "verses": [
+        42,
+        43
+      ],
+      "hits": [
+        {
+          "v": 42,
+          "pre": "…So ",
+          "hit": "stay awake",
+          "post": ", because y’all do not know on what day y’all’s Master…"
+        },
+        {
+          "v": 43,
+          "pre": "…watch of the night the thief was coming, he would have ",
+          "hit": "stayed awake",
+          "post": " and would not have allowed his house to be dug through…"
+        }
+      ],
+      "total": 2
+    },
+    "storeroom": {
+      "count": 1,
+      "verses": [
+        26
+      ],
+      "hits": [
+        {
+          "v": 26,
+          "pre": "…in the wilderness,’ do not go out; ‘Look, he is in the ",
+          "hit": "storerooms",
+          "post": ",’ do not trust it.…"
+        }
+      ],
+      "total": 1
+    },
+    "take-along": {
+      "count": 2,
+      "verses": [
+        40,
+        41
+      ],
+      "hits": [
+        {
+          "v": 40,
+          "pre": "…Then two men will be in the field: one is ",
+          "hit": "taken along",
+          "post": " and one is left.…"
+        },
+        {
+          "v": 41,
+          "pre": "…Two women will be grinding at the mill: one is ",
+          "hit": "taken along",
+          "post": " and one is left.…"
+        }
+      ],
+      "total": 2
+    },
+    "take-time": {
+      "count": 1,
+      "verses": [
+        48
+      ],
+      "hits": [
+        {
+          "v": 48,
+          "pre": "…But if that bad slave says in his heart, ‘My master is ",
+          "hit": "taking his time",
+          "post": ",’…"
+        }
+      ],
+      "total": 1
+    },
+    "temple": {
+      "count": 2,
+      "verses": [
+        1
+      ],
+      "hits": [
+        {
+          "v": 1,
+          "pre": "…And Jesus went out from the ",
+          "hit": "temple",
+          "post": " and was going on his way, and his learners came up to…"
+        },
+        {
+          "v": 1,
+          "pre": "…And Jesus went out from the ",
+          "hit": "temple",
+          "post": " and was going on his way, and his learners came up to…"
+        }
+      ],
+      "total": 2
+    },
+    "thief": {
+      "count": 1,
+      "verses": [
+        43
+      ],
+      "hits": [
+        {
+          "v": 43,
+          "pre": "…of the house had known in what watch of the night the ",
+          "hit": "thief",
+          "post": " was coming, he would have stayed awake and would not h…"
+        }
+      ],
+      "total": 1
+    },
+    "torn-down": {
+      "count": 1,
+      "verses": [
+        2
+      ],
+      "hits": [
+        {
+          "v": 2,
+          "pre": "…will a stone be left here on a stone that will not be ",
+          "hit": "torn down",
+          "post": ".”…"
+        }
+      ],
+      "total": 1
+    },
+    "trumpet": {
+      "count": 1,
+      "verses": [
+        31
+      ],
+      "hits": [
+        {
+          "v": 31,
+          "pre": "…And he will send his angels with a great ",
+          "hit": "trumpet",
+          "post": ", and they will gather his chosen from the four winds,…"
+        }
+      ],
+      "total": 1
+    },
+    "vulture": {
+      "count": 1,
+      "verses": [
+        28
+      ],
+      "hits": [
+        {
+          "v": 28,
+          "pre": "…Wherever the corpse is, there the ",
+          "hit": "vultures",
+          "post": " will be gathered.…"
+        }
+      ],
+      "total": 1
+    },
+    "wander": {
+      "count": 4,
+      "verses": [
+        4,
+        5,
+        11,
+        24
+      ],
+      "hits": [
+        {
+          "v": 4,
+          "pre": "…esus answered and said to them, “Watch out that no one ",
+          "hit": "leads y’all astray",
+          "post": ".…"
+        },
+        {
+          "v": 5,
+          "pre": "…y name, saying, ‘I am the Anointed One,’ and they will ",
+          "hit": "lead many astray",
+          "post": ".…"
+        },
+        {
+          "v": 11,
+          "pre": "…And many sham-prophets will rise and will ",
+          "hit": "lead many astray",
+          "post": ".…"
+        },
+        {
+          "v": 24,
+          "pre": "…, and they will give great signs and wonders, so as to ",
+          "hit": "lead astray",
+          "post": ", if possible, even the chosen.…"
+        }
+      ],
+      "total": 4
+    },
+    "weeping-grinding": {
+      "count": 1,
+      "verses": [
+        51
+      ],
+      "hits": [
+        {
+          "v": 51,
+          "pre": "…and put his share with the stage-actors; there will be ",
+          "hit": "the weeping and the grinding of the teeth",
+          "post": ".”…"
+        }
+      ],
+      "total": 1
+    },
+    "wilderness": {
+      "count": 1,
+      "verses": [
+        26
+      ],
+      "hits": [
+        {
+          "v": 26,
+          "pre": "…So if they say to y’all, ‘Look, he is in the ",
+          "hit": "wilderness",
+          "post": ",’ do not go out; ‘Look, he is in the storerooms,’ do n…"
+        }
+      ],
+      "total": 1
+    },
+    "wise": {
+      "count": 1,
+      "verses": [
+        45
+      ],
+      "hits": [
+        {
+          "v": 45,
+          "pre": "…“Who then is the trustworthy and ",
+          "hit": "shrewd",
+          "post": " slave, whom the master set over his household, to give…"
+        }
+      ],
+      "total": 1
+    },
+    "wonders": {
+      "count": 1,
+      "verses": [
+        24
+      ],
+      "hits": [
+        {
+          "v": 24,
+          "pre": "…prophets will rise, and they will give great signs and ",
+          "hit": "wonders",
+          "post": ", so as to lead astray, if possible, even the chosen.…"
+        }
+      ],
+      "total": 1
     }
   }
 }
