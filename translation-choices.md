@@ -20,6 +20,7 @@ Native script: `Matthew-words.tsv` and `MatthewSBLGNT.txt` carry Greek letters. 
 | astonish | ekplēssomai | knocked / struck clean out of themselves | bodily, not "amazed" |
 | authority | exousia | authority | |
 | blessed | makarios | blessed | see "spoke the blessing" for eulogeō |
+| bridegroom | nymphios | bridegroom | 9:15; 25:1–10 |
 | bread | artos | loaves; loaves of bread; bread | "loaves of bread" through unit 15 |
 | build | oikodomeō | build | |
 | call | kaleō | call; be called | prefixed compounds (parakaleō, proskaleomai, ekklēsia) are separate words |
@@ -62,6 +63,7 @@ Native script: `Matthew-words.tsv` and `MatthewSBLGNT.txt` carry Greek letters. 
 | law-prophets | ho nomos kai hoi prophētai | "the Law and the Prophets" (phrase) | follows the Greek word order |
 | lawlessness | anomia | lawlessness | |
 | learn | mathētēs · manthanō | **learner** (not "disciple"); learn | |
+| least | elachistos | least | 2:6; 5:19; 25:40, 45 |
 | light | phōs | light | |
 | little-faith | oligopistoi | "little-faiths" (phrase) | the one place "faith" survives |
 | lose | apollymi · apōleia | lose; destroy; perish; lost; ruin | |
@@ -71,6 +73,7 @@ Native script: `Matthew-words.tsv` and `MatthewSBLGNT.txt` carry Greek letters. 
 | peace | eirēnē | peace | |
 | permitted | exestin · exon | "it is permitted" | |
 | raise | egeirō | raise; get up; rise; rouse | mundane and resurrection senses together |
+| ready | hetoimazō · hetoimos | prepare (verb); ready (adjective) | 3:3; 20:23; 22:4, 8; 24:44; 25:10, 34, 41 |
 | release | aphiēmi | **release**; leave; let; permit (not "forgive") | same verb for sins, debts, a fever, nets. opheilēma "debts" is a different root |
 | rest | anapausis · anapauō | rest; give rest | |
 | righteous | dikaios · dikaiosynē · dikaioō | righteous(ness); just; right-doing; upright; in the right | deliberate drift by context (Lane) |
@@ -80,6 +83,7 @@ Native script: `Matthew-words.tsv` and `MatthewSBLGNT.txt` carry Greek letters. 
 | sea | thalassa | sea | |
 | seek | zēteō · epizēteō | seek; seek after | |
 | send-away | apolyō | send away; divorce; release | |
+| shepherd | probaton · poimēn · poimainō | sheep; shepherd; to shepherd | one thread, sheep and shepherd together (Lane) |
 | shake | seismos | shaking | same word as the cross and tomb earthquakes |
 | sign | sēmeion | sign | |
 | sin | hamartia · hamartōlos | sins; sinners | paraptōma is "false steps", untracked |
@@ -90,6 +94,7 @@ Native script: `Matthew-words.tsv` and `MatthewSBLGNT.txt` carry Greek letters. 
 | spirit | pneuma | spirit / Spirit; Holy Spirit | |
 | stay-awake | grēgoreō | stay awake | 24:42, 43; 25:13; 26:38–41 |
 | take-heart | tharseō | take heart | |
+| talent | talanton | talent(s) | a weight of silver, not an ability |
 | test | peirazō · ekpeirazō | test; tester; test out | "tempt" isn't used |
 | thorn | akantha | thorns; thornbushes | |
 | throw | ballō (+ compounds) | throw (out/down); cast out; pour; put; wrap | broad and contextual |
@@ -197,3 +202,11 @@ Used consistently where they've appeared, not tracked book-wide.
 - **beat the chest** — koptō (11:17; 24:30), the gesture of mourning.
 - **sham-anointed ones** — pseudochristos (24:24), to match "sham-prophets".
 - **vultures** — aetoi (24:28); the note gives "eagles".
+- **lamps** — lampas (25:1–8); Lane's choice over "torches", which the note gives. Matthew's usual lamp is lychnos (5:15; 6:22).
+- **virgins** — parthenos (1:23; 25:1, 7, 11).
+- **of the age / age-long** — aiōnios: "the fire of the age" (18:8; 25:41), "the punishment of the age" and "age-long life" (19:16, 29; 25:46). Local root `age-long`.
+- **lazy** — oknēros (25:26), the sluggard of Prov 6; the note gives "timid".
+- **goats / young goats** — eriphos / eriphion (25:32–33).
+- **gathered me in** — synagō of taking in a stranger (25:35, 38, 43), kept under `gather`.
+- **looked in on** — episkeptomai (25:36, 43), not "visited".
+- **Master, Master** — kyrie kyrie at 25:11 matches 7:21; "Master" also at 25:37, 44 (no "Lord" in verse text).

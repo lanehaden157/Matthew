@@ -1762,11 +1762,194 @@
     {
       "n": 25,
       "slug": "unit-25",
-      "passage": "Matthew 25:1-46",
+      "passage": "Matthew 25:1–46",
       "title": "The Olivet Discourse (II): Three Parables of the End",
       "movement": 3,
-      "built": false,
-      "discourse": 5
+      "built": true,
+      "discourse": true,
+      "roots": {
+        "lamps": {
+          "color": "#b1481f",
+          "translit": "lampas",
+          "gloss": "lamp; also torch",
+          "example": "taking their own lamps"
+        },
+        "virgins": {
+          "color": "#8c6d1f",
+          "translit": "parthenos",
+          "gloss": "virgin, unmarried girl",
+          "example": "likened to ten virgins",
+          "echo": "Matt 1:23 — Isaiah’s ‘the virgin will conceive’ (Isa 7:14): the only other place the word stands in Matthew"
+        },
+        "oil": {
+          "color": "#7a3f5c",
+          "translit": "elaion",
+          "gloss": "olive oil",
+          "example": "did not take oil with them"
+        },
+        "take-time": {
+          "color": "#1f6e7a",
+          "translit": "chronizō",
+          "gloss": "take time, delay",
+          "example": "while the bridegroom was taking his time",
+          "echo": "Matt 24:48 — the bad slave’s ‘my master is taking his time’: there the delay made a slave careless; here it finds out who planned for it"
+        },
+        "nod-off": {
+          "color": "#8a2f3a",
+          "translit": "nystazō",
+          "gloss": "nod, grow drowsy",
+          "example": "they all nodded off"
+        },
+        "wedding": {
+          "color": "#2f4f7a",
+          "translit": "gamos",
+          "gloss": "wedding; wedding feast",
+          "example": "went in with him to the wedding feast"
+        },
+        "enter": {
+          "color": "#a67c1e",
+          "translit": "eiserchomai",
+          "gloss": "go in, come in",
+          "example": "Enter into the joy of your master"
+        },
+        "slave": {
+          "color": "#1e7a5c",
+          "translit": "doulos",
+          "gloss": "slave",
+          "example": "called his own slaves"
+        },
+        "hard": {
+          "color": "#5c3f7a",
+          "translit": "sklēros",
+          "gloss": "hard, harsh",
+          "example": "you are a hard man"
+        },
+        "lazy": {
+          "color": "#006494",
+          "translit": "oknēros",
+          "gloss": "hesitant, holding back; lazy",
+          "example": "Evil and lazy slave",
+          "echo": "Prov 6:6–11 — ‘Go to the ant, you sluggard’: in the Greek of Proverbs the sluggard is this word, and he is asked when he will rise from his sleep"
+        },
+        "interest": {
+          "color": "#5a5a9c",
+          "translit": "tokos",
+          "gloss": "interest on a loan; literally ‘offspring’",
+          "example": "what is mine with interest"
+        },
+        "useless": {
+          "color": "#945042",
+          "translit": "achreios",
+          "gloss": "useless, of no use",
+          "example": "the useless slave",
+          "echo": "Luke 17:10 — ‘we are useless slaves’: there good slaves say it of themselves; here the master says it of the one who did nothing"
+        },
+        "dark": {
+          "color": "#a24860",
+          "translit": "skotos",
+          "gloss": "darkness",
+          "example": "into the outer darkness",
+          "echo": "Matt 8:12; 22:13 — the outer darkness, each time with the weeping and the grinding of the teeth"
+        },
+        "throne": {
+          "color": "#00807c",
+          "translit": "thronos",
+          "gloss": "throne, seat of a king or judge",
+          "example": "he will sit on the throne of his glory",
+          "echo": "Dan 7:9–14 — thrones are set and the Ancient of Days sits; one like a son of man comes and is given glory and a kingdom, that all the nations should serve him. In Daniel God sits; here the Son of Man does (compare Matt 19:28)"
+        },
+        "separate": {
+          "color": "#007da2",
+          "translit": "aphorizō",
+          "gloss": "mark off, separate",
+          "example": "he will separate them from one another",
+          "echo": "Matt 13:49 — at the completion of the age the angels will separate the evil from among the righteous, like good fish from bad"
+        },
+        "goats": {
+          "color": "#557f44",
+          "translit": "eriphos · eriphion",
+          "gloss": "goat; young goat",
+          "example": "the sheep from the goats"
+        },
+        "right": {
+          "color": "#a66566",
+          "translit": "dexios",
+          "gloss": "right, the right hand",
+          "example": "the sheep at his right"
+        },
+        "left": {
+          "color": "#827b4a",
+          "translit": "euōnymos",
+          "gloss": "left; a polite word, literally ‘well-named’",
+          "example": "the young goats at his left",
+          "echo": "Matt 20:21–23; 27:38 — a mother asks for her sons to sit at his right and left; two bandits will be crucified there"
+        },
+        "spoke-blessing": {
+          "color": "#8b6cae",
+          "translit": "eulogeō",
+          "gloss": "speak well of; bless (not makarios)",
+          "example": "y’all blessed of my Father",
+          "echo": "Matt 21:9 — ‘Blessed is the one who comes in the name of Yahweh’ (Ps 118:26): the crowds blessed him; now he names the blessed"
+        },
+        "foundation": {
+          "color": "#9c744c",
+          "translit": "katabolē",
+          "gloss": "a laying down; foundation",
+          "example": "since the foundation of the world",
+          "echo": "Matt 13:35 — things hidden since the foundation; Eph 1:4 and 1 Pet 1:20 carry the phrase on"
+        },
+        "hunger": {
+          "color": "#747da6",
+          "translit": "peinaō",
+          "gloss": "be hungry",
+          "example": "I was hungry"
+        },
+        "stranger": {
+          "color": "#0091a1",
+          "translit": "xenos",
+          "gloss": "stranger, foreigner; a guest",
+          "example": "I was a stranger"
+        },
+        "naked": {
+          "color": "#27947c",
+          "translit": "gymnos",
+          "gloss": "naked, without proper clothes",
+          "example": "naked, and y’all clothed me"
+        },
+        "look-in": {
+          "color": "#f82048",
+          "translit": "episkeptomai",
+          "gloss": "look in on, visit",
+          "example": "y’all looked in on me"
+        },
+        "cursed": {
+          "color": "#604828",
+          "translit": "kataraomai",
+          "gloss": "curse",
+          "example": "y’all who are cursed"
+        },
+        "slanderer": {
+          "color": "#a000a8",
+          "translit": "diabolos",
+          "gloss": "the slanderer (the devil)",
+          "example": "prepared for the slanderer and his angels"
+        },
+        "age-long": {
+          "color": "#f80880",
+          "translit": "aiōnios",
+          "gloss": "of the age; age-long",
+          "example": "the punishment of the age",
+          "echo": "Matt 18:8; 19:16, 29 — the fire of the age, and the age-long life a rich man asked about"
+        },
+        "punishment": {
+          "color": "#789000",
+          "translit": "kolasis",
+          "gloss": "punishment; a checking, pruning",
+          "example": "into the punishment of the age"
+        }
+      },
+      "contract": "0.39.0",
+      "descriptor": "ten virgins, three slaves, and the Son of Man on his throne"
     },
     {
       "n": 26,

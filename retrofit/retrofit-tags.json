@@ -218,7 +218,10 @@
       "unit": "unit-01",
       "from": "Joseph, son of <span class=\"r\" data-root=\"david\">David</span>",
       "to": "Joseph, <span class=\"r\" data-root=\"son-of-david\" data-w=\"01012015\">son of David</span>"
-    }
+    },
+    {"unit": "unit-09", "from": "as long as the bridegroom is with them, can they? But days will come when the bridegroom is torn away", "to": "as long as the <span class=\"r\" data-root=\"bridegroom\" data-w=\"01091519\">bridegroom</span> is with them, can they? But days will come when the <span class=\"r\" data-root=\"bridegroom\" data-w=\"01091528\">bridegroom</span> is torn away"},
+    {"unit": "unit-05", "from": "one of the least of these <span class=\"r\" data-root=\"command\"", "to": "one of the <span class=\"r\" data-root=\"least\" data-w=\"01051910\">least</span> of these <span class=\"r\" data-root=\"command\""},
+    {"unit": "unit-05", "from": "data-w=\"01051917\">called</span> least in the", "to": "data-w=\"01051917\">called</span> <span class=\"r\" data-root=\"least\" data-w=\"01051916\">least</span> in the"}
   ],
   "add": [
     {"unit": "unit-05", "verse": 43, "root": "love", "text": "love", "w": "01054304", "why": "Agapēseis 5:43"},
@@ -229,6 +232,24 @@
     {"unit": "unit-19", "verse": 19, "root": "love", "text": "love", "w": "01191908", "why": "Agapēseis 19:19"},
     {"unit": "unit-16", "verse": 17, "root": "blood", "text": "blood", "w": "01161714", "why": "haima 16:17"},
     {"unit": "unit-22", "verse": 29, "root": "wander", "text": "going astray", "w": "01222907", "why": "planasthe 22:29"},
+    {"unit": "unit-18", "verse": 24, "root": "talent", "text": "talents", "w": "01182410", "why": "talanta 18:24"},
+    {"unit": "unit-02", "verse": 6, "root": "least", "text": "least", "w": "01020607", "why": "elachistē 2:6"},
+    {"unit": "unit-02", "verse": 6, "root": "shepherd", "text": "shepherd", "w": "01020619", "why": "poimanei 2:6"},
+    {"unit": "unit-03", "verse": "3:3", "root": "ready", "text": "prepare", "w": "01030316", "why": "hetoimasate 3:3"},
+    {"unit": "unit-20", "verse": 23, "root": "ready", "text": "prepared", "w": "01202323", "why": "hētoimastai 20:23"},
+    {"unit": "unit-22", "verse": 4, "root": "ready", "text": "prepared", "w": "01220413", "why": "hētoimaka 22:4"},
+    {"unit": "unit-22", "verse": 4, "root": "ready", "text": "ready", "w": "01220423", "why": "hetoima 22:4"},
+    {"unit": "unit-22", "verse": 8, "root": "ready", "text": "ready", "w": "01220809", "why": "hetoimos 22:8"},
+    {"unit": "unit-24", "verse": 44, "root": "ready", "text": "ready", "w": "01244406", "why": "hetoimoi 24:44"},
+    {"unit": "unit-07", "verse": 15, "root": "shepherd", "text": "sheep's", "w": "01071511", "why": "probatōn 7:15"},
+    {"unit": "unit-10", "verse": "9:36", "root": "shepherd", "text": "sheep", "w": "01093614", "why": "probata 9:36"},
+    {"unit": "unit-10", "verse": "9:36", "root": "shepherd", "text": "shepherd", "w": "01093617", "why": "poimena 9:36"},
+    {"unit": "unit-10", "verse": "10:6", "root": "shepherd", "text": "sheep", "w": "01100606", "why": "probata 10:6"},
+    {"unit": "unit-10", "verse": "10:16", "root": "shepherd", "text": "sheep", "w": "01101606", "why": "probata 10:16"},
+    {"unit": "unit-12", "verse": 11, "root": "shepherd", "text": "sheep", "w": "01121112", "why": "probaton 12:11"},
+    {"unit": "unit-12", "verse": 12, "root": "shepherd", "text": "sheep", "w": "01121205", "why": "probatou 12:12"},
+    {"unit": "unit-15", "verse": 24, "root": "shepherd", "text": "sheep", "w": "01152411", "why": "probata 15:24"},
+    {"unit": "unit-18", "verse": 12, "root": "shepherd", "text": "sheep", "w": "01181209", "why": "probata 18:12"},
     {
       "_c": "Occurrences the audit found untagged once these roots existed (the 'learn' and 'clean' threads had no stem entry before, so were never audited). Coverage policy: every occurrence is tagged."
     },

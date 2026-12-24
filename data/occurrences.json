@@ -958,6 +958,21 @@
       ],
       "total": 4
     },
+    "least": {
+      "count": 1,
+      "verses": [
+        6
+      ],
+      "hits": [
+        {
+          "v": 6,
+          "pre": "…'And you, Bethlehem, land of Judah, are by no means ",
+          "hit": "least",
+          "post": " among the rulers of Judah; for out of you will come fo…"
+        }
+      ],
+      "total": 1
+    },
     "lose": {
       "count": 1,
       "verses": [
@@ -1066,6 +1081,21 @@
         }
       ],
       "total": 2
+    },
+    "shepherd": {
+      "count": 1,
+      "verses": [
+        6
+      ],
+      "hits": [
+        {
+          "v": 6,
+          "pre": "…udah; for out of you will come forth a ruler, who will ",
+          "hit": "shepherd",
+          "post": " my people Israel.'\" (Mic 5:2)…"
+        }
+      ],
+      "total": 1
     },
     "treasure": {
       "count": 1,
@@ -1423,6 +1453,21 @@
           "pre": "…For I tell y'all that God is able from these stones to ",
           "hit": "raise",
           "post": " up children for Abraham.…"
+        }
+      ],
+      "total": 1
+    },
+    "ready": {
+      "count": 1,
+      "verses": [
+        3
+      ],
+      "hits": [
+        {
+          "v": 3,
+          "pre": "…saying: \"A voice of one crying-out in the wilderness — ",
+          "hit": "prepare",
+          "post": " the way of Yahweh, make straight his paths.\" (Isa 40:3…"
         }
       ],
       "total": 1
@@ -2736,6 +2781,27 @@
         }
       ],
       "total": 1
+    },
+    "least": {
+      "count": 2,
+      "verses": [
+        19
+      ],
+      "hits": [
+        {
+          "v": 19,
+          "pre": "…Whoever therefore relaxes one of the ",
+          "hit": "least",
+          "post": " of these commandments and so teaches men shall be call…"
+        },
+        {
+          "v": 19,
+          "pre": "…Whoever therefore relaxes one of the ",
+          "hit": "least",
+          "post": " of these commandments and so teaches men shall be call…"
+        }
+      ],
+      "total": 2
     },
     "light": {
       "count": 2,
@@ -4442,6 +4508,21 @@
       ],
       "total": 2
     },
+    "shepherd": {
+      "count": 1,
+      "verses": [
+        15
+      ],
+      "hits": [
+        {
+          "v": 15,
+          "pre": "…ear of the sham-prophets, who come at y'all dressed in ",
+          "hit": "sheep's",
+          "post": " wool but underneath are wolves — wolves out to prey.…"
+        }
+      ],
+      "total": 1
+    },
     "thorn": {
       "count": 1,
       "verses": [
@@ -5159,6 +5240,27 @@
           "pre": "…And when he had come into the house, the ",
           "hit": "blind",
           "post": " men came up to him, and Jesus says to them: \"Do y'all…"
+        }
+      ],
+      "total": 2
+    },
+    "bridegroom": {
+      "count": 2,
+      "verses": [
+        15
+      ],
+      "hits": [
+        {
+          "v": 15,
+          "pre": "…he sons of the wedding-hall can't mourn as long as the ",
+          "hit": "bridegroom",
+          "post": " is with them, can they? But days will come when the br…"
+        },
+        {
+          "v": 15,
+          "pre": "…he sons of the wedding-hall can't mourn as long as the ",
+          "hit": "bridegroom",
+          "post": " is with them, can they? But days will come when the br…"
         }
       ],
       "total": 2
@@ -6575,6 +6677,41 @@
         }
       ],
       "total": 2
+    },
+    "shepherd": {
+      "count": 4,
+      "verses": [
+        6,
+        16,
+        36
+      ],
+      "hits": [
+        {
+          "v": 36,
+          "pre": "…r them, because they were harassed and flung down like ",
+          "hit": "sheep",
+          "post": " that have no shepherd.…"
+        },
+        {
+          "v": 36,
+          "pre": "…y were harassed and flung down like sheep that have no ",
+          "hit": "shepherd",
+          "post": ".…"
+        },
+        {
+          "v": 6,
+          "pre": "…go rather to the lost ",
+          "hit": "sheep",
+          "post": " of the house of Israel.…"
+        },
+        {
+          "v": 16,
+          "pre": "…\"Look — I myself am sending y'all out as ",
+          "hit": "sheep",
+          "post": " in the middle of wolves. So become shrewd as the snake…"
+        }
+      ],
+      "total": 4
     },
     "son-of-man": {
       "count": 1,
@@ -8348,6 +8485,28 @@
         }
       ],
       "total": 4
+    },
+    "shepherd": {
+      "count": 2,
+      "verses": [
+        11,
+        12
+      ],
+      "hits": [
+        {
+          "v": 11,
+          "pre": "…hat person will there be among y'all who will have one ",
+          "hit": "sheep",
+          "post": ", and if it falls on the Sabbaths into a pit, will he n…"
+        },
+        {
+          "v": 12,
+          "pre": "…How much, then, a person differs from a ",
+          "hit": "sheep",
+          "post": "! So it is permitted on the Sabbaths to do well.\"…"
+        }
+      ],
+      "total": 2
     },
     "sign": {
       "count": 4,
@@ -11710,6 +11869,21 @@
       ],
       "total": 5
     },
+    "shepherd": {
+      "count": 1,
+      "verses": [
+        24
+      ],
+      "hits": [
+        {
+          "v": 24,
+          "pre": "…e, answering, said, \"I was not sent except to the lost ",
+          "hit": "sheep",
+          "post": " of the house of Israel.\"…"
+        }
+      ],
+      "total": 1
+    },
     "skandalon": {
       "count": 1,
       "verses": [
@@ -13751,6 +13925,21 @@
       ],
       "total": 1
     },
+    "shepherd": {
+      "count": 1,
+      "verses": [
+        12
+      ],
+      "hits": [
+        {
+          "v": 12,
+          "pre": "…eem to y'all? If a certain man comes to have a hundred ",
+          "hit": "sheep",
+          "post": " and one of them wanders off, will he not leave the nin…"
+        }
+      ],
+      "total": 1
+    },
     "sin": {
       "count": 2,
       "verses": [
@@ -13820,6 +14009,21 @@
         }
       ],
       "total": 6
+    },
+    "talent": {
+      "count": 1,
+      "verses": [
+        24
+      ],
+      "hits": [
+        {
+          "v": 24,
+          "pre": "…en he began to settle them, one debtor of ten thousand ",
+          "hit": "talents",
+          "post": " was brought to him.…"
+        }
+      ],
+      "total": 1
     },
     "throw": {
       "count": 5,
@@ -15271,6 +15475,21 @@
           "pre": "…e to be served but to serve, and to give his life as a ",
           "hit": "ransom",
           "post": " in place of many.”…"
+        }
+      ],
+      "total": 1
+    },
+    "ready": {
+      "count": 1,
+      "verses": [
+        23
+      ],
+      "hits": [
+        {
+          "v": 23,
+          "pre": "…mine to give, but it is for those for whom it has been ",
+          "hit": "prepared",
+          "post": " by my Father.”…"
         }
       ],
       "total": 1
@@ -17046,6 +17265,34 @@
       ],
       "hits": [],
       "total": 1
+    },
+    "ready": {
+      "count": 3,
+      "verses": [
+        4,
+        8
+      ],
+      "hits": [
+        {
+          "v": 4,
+          "pre": "…aying, ‘Tell those who have been called, “Look, I have ",
+          "hit": "prepared",
+          "post": " my dinner; my bulls and fattened animals are slaughter…"
+        },
+        {
+          "v": 4,
+          "pre": "…nd fattened animals are slaughtered, and everything is ",
+          "hit": "ready",
+          "post": ". Come here to the wedding feast!”’…"
+        },
+        {
+          "v": 8,
+          "pre": "…Then he says to his slaves, ‘The wedding feast is ",
+          "hit": "ready",
+          "post": ", but those who had been called were not worthy.…"
+        }
+      ],
+      "total": 3
     },
     "release": {
       "count": 2,
@@ -19278,6 +19525,21 @@
       ],
       "total": 3
     },
+    "ready": {
+      "count": 1,
+      "verses": [
+        44
+      ],
+      "hits": [
+        {
+          "v": 44,
+          "pre": "…Because of this, y’all too, be ",
+          "hit": "ready",
+          "post": ", because at an hour y’all do not think, the Son of Man…"
+        }
+      ],
+      "total": 1
+    },
     "release": {
       "count": 3,
       "verses": [
@@ -19738,6 +20000,1472 @@
         }
       ],
       "total": 1
+    }
+  },
+  "unit-25": {
+    "acts-of-power": {
+      "count": 1,
+      "verses": [
+        15
+      ],
+      "hits": [
+        {
+          "v": 15,
+          "pre": "…ther two, to another one, to each according to his own ",
+          "hit": "ability",
+          "post": "; and he went abroad.…"
+        }
+      ],
+      "total": 1
+    },
+    "age-long": {
+      "count": 3,
+      "verses": [
+        41,
+        46
+      ],
+      "hits": [
+        {
+          "v": 41,
+          "pre": "…ay from me, y’all who are cursed, into the fire of the ",
+          "hit": "age",
+          "post": " that has been prepared for the slanderer and his angel…"
+        },
+        {
+          "v": 46,
+          "pre": "…And these will go away into the punishment of the ",
+          "hit": "age",
+          "post": ", but the righteous into age-long life.”…"
+        },
+        {
+          "v": 46,
+          "pre": "…into the punishment of the age, but the righteous into ",
+          "hit": "age-long",
+          "post": " life.”…"
+        }
+      ],
+      "total": 3
+    },
+    "bridegroom": {
+      "count": 4,
+      "verses": [
+        1,
+        5,
+        6,
+        10
+      ],
+      "hits": [
+        {
+          "v": 1,
+          "pre": "…ins, who, taking their own lamps, went out to meet the ",
+          "hit": "bridegroom",
+          "post": ".…"
+        },
+        {
+          "v": 5,
+          "pre": "…And while the ",
+          "hit": "bridegroom",
+          "post": " was taking his time, they all nodded off and were slee…"
+        },
+        {
+          "v": 6,
+          "pre": "…in the middle of the night there was a cry: ‘Look, the ",
+          "hit": "bridegroom",
+          "post": "! Come out to meet him.’…"
+        },
+        {
+          "v": 10,
+          "pre": "…And while they were going off to buy, the ",
+          "hit": "bridegroom",
+          "post": " came, and the ready ones went in with him to the weddi…"
+        }
+      ],
+      "total": 4
+    },
+    "call": {
+      "count": 1,
+      "verses": [
+        14
+      ],
+      "hits": [
+        {
+          "v": 14,
+          "pre": "…“For it is just like a man going abroad, who ",
+          "hit": "called",
+          "post": " his own slaves and handed over to them his possessions…"
+        }
+      ],
+      "total": 1
+    },
+    "come-here": {
+      "count": 1,
+      "verses": [
+        34
+      ],
+      "hits": [
+        {
+          "v": 34,
+          "pre": "…Then the king will say to those at his right, ‘",
+          "hit": "Come here",
+          "post": ", y’all blessed of my Father; inherit the kingdom prepa…"
+        }
+      ],
+      "total": 1
+    },
+    "cursed": {
+      "count": 1,
+      "verses": [
+        41
+      ],
+      "hits": [
+        {
+          "v": 41,
+          "pre": "…to those at his left, ‘Go away from me, y’all who are ",
+          "hit": "cursed",
+          "post": ", into the fire of the age that has been prepared for t…"
+        }
+      ],
+      "total": 1
+    },
+    "dark": {
+      "count": 1,
+      "verses": [
+        30
+      ],
+      "hits": [
+        {
+          "v": 30,
+          "pre": "…And the useless slave — throw him out into the outer ",
+          "hit": "darkness",
+          "post": ". There will be the weeping and the grinding of the tee…"
+        }
+      ],
+      "total": 1
+    },
+    "enter": {
+      "count": 3,
+      "verses": [
+        10,
+        21,
+        23
+      ],
+      "hits": [
+        {
+          "v": 10,
+          "pre": "…ng off to buy, the bridegroom came, and the ready ones ",
+          "hit": "went in",
+          "post": " with him to the wedding feast, and the door was shut.…"
+        },
+        {
+          "v": 21,
+          "pre": "…you were trustworthy; over many things I will set you. ",
+          "hit": "Enter",
+          "post": " into the joy of your master.’…"
+        },
+        {
+          "v": 23,
+          "pre": "…you were trustworthy; over many things I will set you. ",
+          "hit": "Enter",
+          "post": " into the joy of your master.’…"
+        }
+      ],
+      "total": 3
+    },
+    "evil": {
+      "count": 1,
+      "verses": [
+        26
+      ],
+      "hits": [
+        {
+          "v": 26,
+          "pre": "…But his master answered and said to him, ‘",
+          "hit": "Evil",
+          "post": " and lazy slave! You knew that I reap where I did not s…"
+        }
+      ],
+      "total": 1
+    },
+    "faith": {
+      "count": 4,
+      "verses": [
+        21,
+        23
+      ],
+      "hits": [
+        {
+          "v": 21,
+          "pre": "…His master said to him, ‘Well done, good and ",
+          "hit": "trustworthy",
+          "post": " slave! Over a few things you were trustworthy; over ma…"
+        },
+        {
+          "v": 21,
+          "pre": "…His master said to him, ‘Well done, good and ",
+          "hit": "trustworthy",
+          "post": " slave! Over a few things you were trustworthy; over ma…"
+        },
+        {
+          "v": 23,
+          "pre": "…His master said to him, ‘Well done, good and ",
+          "hit": "trustworthy",
+          "post": " slave! Over a few things you were trustworthy; over ma…"
+        },
+        {
+          "v": 23,
+          "pre": "…His master said to him, ‘Well done, good and ",
+          "hit": "trustworthy",
+          "post": " slave! Over a few things you were trustworthy; over ma…"
+        }
+      ],
+      "total": 4
+    },
+    "father": {
+      "count": 1,
+      "verses": [
+        34
+      ],
+      "hits": [
+        {
+          "v": 34,
+          "pre": "…to those at his right, ‘Come here, y’all blessed of my ",
+          "hit": "Father",
+          "post": "; inherit the kingdom prepared for y’all since the foun…"
+        }
+      ],
+      "total": 1
+    },
+    "fear": {
+      "count": 1,
+      "verses": [
+        25
+      ],
+      "hits": [
+        {
+          "v": 25,
+          "pre": "…and being ",
+          "hit": "afraid",
+          "post": ", I went off and hid your talent in the ground. Look, y…"
+        }
+      ],
+      "total": 1
+    },
+    "foolish": {
+      "count": 3,
+      "verses": [
+        2,
+        3,
+        8
+      ],
+      "hits": [
+        {
+          "v": 2,
+          "pre": "…And five of them were ",
+          "hit": "stupid",
+          "post": ", and five shrewd.…"
+        },
+        {
+          "v": 3,
+          "pre": "…For the ",
+          "hit": "stupid",
+          "post": " ones, taking their lamps, did not take oil with them.…"
+        },
+        {
+          "v": 8,
+          "pre": "…And the ",
+          "hit": "stupid",
+          "post": " ones said to the shrewd ones, ‘Give us some of y’all’s…"
+        }
+      ],
+      "total": 3
+    },
+    "foundation": {
+      "count": 1,
+      "verses": [
+        34
+      ],
+      "hits": [
+        {
+          "v": 34,
+          "pre": "…ther; inherit the kingdom prepared for y’all since the ",
+          "hit": "foundation",
+          "post": " of the world.…"
+        }
+      ],
+      "total": 1
+    },
+    "gain": {
+      "count": 4,
+      "verses": [
+        16,
+        17,
+        20,
+        22
+      ],
+      "hits": [
+        {
+          "v": 16,
+          "pre": "…eceived the five talents went and worked with them and ",
+          "hit": "gained",
+          "post": " another five.…"
+        },
+        {
+          "v": 17,
+          "pre": "…In the same way the one with the two ",
+          "hit": "gained",
+          "post": " another two.…"
+        },
+        {
+          "v": 20,
+          "pre": "…ster, you handed over five talents to me; look, I have ",
+          "hit": "gained",
+          "post": " another five talents.’…"
+        },
+        {
+          "v": 22,
+          "pre": "…aster, you handed over two talents to me; look, I have ",
+          "hit": "gained",
+          "post": " another two talents.’…"
+        }
+      ],
+      "total": 4
+    },
+    "gather": {
+      "count": 6,
+      "verses": [
+        24,
+        26,
+        32,
+        35,
+        38,
+        43
+      ],
+      "hits": [
+        {
+          "v": 24,
+          "pre": "…you are a hard man, reaping where you did not sow, and ",
+          "hit": "gathering",
+          "post": " from where you did not scatter;…"
+        },
+        {
+          "v": 26,
+          "pre": "…zy slave! You knew that I reap where I did not sow and ",
+          "hit": "gather",
+          "post": " from where I did not scatter?…"
+        },
+        {
+          "v": 32,
+          "pre": "…And all the nations will be ",
+          "hit": "gathered",
+          "post": " before him, and he will separate them from one another…"
+        },
+        {
+          "v": 35,
+          "pre": "…ty and y’all gave me drink; I was a stranger and y’all ",
+          "hit": "gathered",
+          "post": " me in;…"
+        },
+        {
+          "v": 38,
+          "pre": "…And when did we see you a stranger and ",
+          "hit": "gather",
+          "post": " you in, or naked and clothe you?…"
+        },
+        {
+          "v": 43,
+          "pre": "…I was a stranger and y’all did not ",
+          "hit": "gather",
+          "post": " me in; naked, and y’all did not clothe me; sick and in…"
+        }
+      ],
+      "total": 6
+    },
+    "goats": {
+      "count": 2,
+      "verses": [
+        32,
+        33
+      ],
+      "hits": [
+        {
+          "v": 32,
+          "pre": "…her, just as the shepherd separates the sheep from the ",
+          "hit": "goats",
+          "post": ",…"
+        },
+        {
+          "v": 33,
+          "pre": "…nd he will stand the sheep at his right, but the young ",
+          "hit": "goats",
+          "post": " at his left.…"
+        }
+      ],
+      "total": 2
+    },
+    "good": {
+      "count": 2,
+      "verses": [
+        21,
+        23
+      ],
+      "hits": [
+        {
+          "v": 21,
+          "pre": "…His master said to him, ‘Well done, ",
+          "hit": "good",
+          "post": " and trustworthy slave! Over a few things you were trus…"
+        },
+        {
+          "v": 23,
+          "pre": "…His master said to him, ‘Well done, ",
+          "hit": "good",
+          "post": " and trustworthy slave! Over a few things you were trus…"
+        }
+      ],
+      "total": 2
+    },
+    "hand-over": {
+      "count": 3,
+      "verses": [
+        14,
+        20,
+        22
+      ],
+      "hits": [
+        {
+          "v": 14,
+          "pre": "…like a man going abroad, who called his own slaves and ",
+          "hit": "handed over",
+          "post": " to them his possessions,…"
+        },
+        {
+          "v": 20,
+          "pre": "…nts brought another five talents, saying, ‘Master, you ",
+          "hit": "handed over",
+          "post": " five talents to me; look, I have gained another five t…"
+        },
+        {
+          "v": 22,
+          "pre": "…th the two talents also came up and said, ‘Master, you ",
+          "hit": "handed over",
+          "post": " two talents to me; look, I have gained another two tal…"
+        }
+      ],
+      "total": 3
+    },
+    "hard": {
+      "count": 1,
+      "verses": [
+        24
+      ],
+      "hits": [
+        {
+          "v": 24,
+          "pre": "…came up and said, ‘Master, I knew you, that you are a ",
+          "hit": "hard",
+          "post": " man, reaping where you did not sow, and gathering from…"
+        }
+      ],
+      "total": 1
+    },
+    "harvest": {
+      "count": 2,
+      "verses": [
+        24,
+        26
+      ],
+      "hits": [
+        {
+          "v": 24,
+          "pre": "…nd said, ‘Master, I knew you, that you are a hard man, ",
+          "hit": "reaping",
+          "post": " where you did not sow, and gathering from where you di…"
+        },
+        {
+          "v": 26,
+          "pre": "…and said to him, ‘Evil and lazy slave! You knew that I ",
+          "hit": "reap",
+          "post": " where I did not sow and gather from where I did not sc…"
+        }
+      ],
+      "total": 2
+    },
+    "hide": {
+      "count": 2,
+      "verses": [
+        18,
+        25
+      ],
+      "hits": [
+        {
+          "v": 18,
+          "pre": "…ad received the one went off and dug in the ground and ",
+          "hit": "hid",
+          "post": " his master’s silver.…"
+        },
+        {
+          "v": 25,
+          "pre": "…and being afraid, I went off and ",
+          "hit": "hid",
+          "post": " your talent in the ground. Look, you have what is your…"
+        }
+      ],
+      "total": 2
+    },
+    "hunger": {
+      "count": 4,
+      "verses": [
+        35,
+        37,
+        42,
+        44
+      ],
+      "hits": [
+        {
+          "v": 35,
+          "pre": "…For I was ",
+          "hit": "hungry",
+          "post": " and y’all gave me something to eat; I was thirsty and…"
+        },
+        {
+          "v": 37,
+          "pre": "…will answer him, saying, ‘Master, when did we see you ",
+          "hit": "hungry",
+          "post": " and feed you, or thirsty and give you drink?…"
+        },
+        {
+          "v": 42,
+          "pre": "…For I was ",
+          "hit": "hungry",
+          "post": " and y’all did not give me something to eat; I was thir…"
+        },
+        {
+          "v": 44,
+          "pre": "…too will answer, saying, ‘Master, when did we see you ",
+          "hit": "hungry",
+          "post": " or thirsty or a stranger or naked or sick or in prison…"
+        }
+      ],
+      "total": 4
+    },
+    "inherit": {
+      "count": 1,
+      "verses": [
+        34
+      ],
+      "hits": [
+        {
+          "v": 34,
+          "pre": "…at his right, ‘Come here, y’all blessed of my Father; ",
+          "hit": "inherit",
+          "post": " the kingdom prepared for y’all since the foundation of…"
+        }
+      ],
+      "total": 1
+    },
+    "interest": {
+      "count": 1,
+      "verses": [
+        27
+      ],
+      "hits": [
+        {
+          "v": 27,
+          "pre": "…s, and coming, I would have got back what is mine with ",
+          "hit": "interest",
+          "post": ".…"
+        }
+      ],
+      "total": 1
+    },
+    "joy": {
+      "count": 2,
+      "verses": [
+        21,
+        23
+      ],
+      "hits": [
+        {
+          "v": 21,
+          "pre": "…orthy; over many things I will set you. Enter into the ",
+          "hit": "joy",
+          "post": " of your master.’…"
+        },
+        {
+          "v": 23,
+          "pre": "…orthy; over many things I will set you. Enter into the ",
+          "hit": "joy",
+          "post": " of your master.’…"
+        }
+      ],
+      "total": 2
+    },
+    "king": {
+      "count": 2,
+      "verses": [
+        34,
+        40
+      ],
+      "hits": [
+        {
+          "v": 34,
+          "pre": "…Then the ",
+          "hit": "king",
+          "post": " will say to those at his right, ‘Come here, y’all bles…"
+        },
+        {
+          "v": 40,
+          "pre": "…And the ",
+          "hit": "king",
+          "post": " will answer and say to them, ‘Amen I say to y’all, as…"
+        }
+      ],
+      "total": 2
+    },
+    "kingdom": {
+      "count": 2,
+      "verses": [
+        1,
+        34
+      ],
+      "hits": [
+        {
+          "v": 1,
+          "pre": "…“Then the ",
+          "hit": "kingdom",
+          "post": " of the skies will be likened to ten virgins, who, taki…"
+        },
+        {
+          "v": 34,
+          "pre": "…t, ‘Come here, y’all blessed of my Father; inherit the ",
+          "hit": "kingdom",
+          "post": " prepared for y’all since the foundation of the world.…"
+        }
+      ],
+      "total": 2
+    },
+    "lamps": {
+      "count": 5,
+      "verses": [
+        1,
+        3,
+        4,
+        7,
+        8
+      ],
+      "hits": [
+        {
+          "v": 1,
+          "pre": "…will be likened to ten virgins, who, taking their own ",
+          "hit": "lamps",
+          "post": ", went out to meet the bridegroom.…"
+        },
+        {
+          "v": 3,
+          "pre": "…For the stupid ones, taking their ",
+          "hit": "lamps",
+          "post": ", did not take oil with them.…"
+        },
+        {
+          "v": 4,
+          "pre": "…rewd ones took oil in the vessels along with their own ",
+          "hit": "lamps",
+          "post": ".…"
+        },
+        {
+          "v": 7,
+          "pre": "…Then all those virgins got up and trimmed their own ",
+          "hit": "lamps",
+          "post": ".…"
+        },
+        {
+          "v": 8,
+          "pre": "…shrewd ones, ‘Give us some of y’all’s oil, because our ",
+          "hit": "lamps",
+          "post": " are going out.’…"
+        }
+      ],
+      "total": 5
+    },
+    "lazy": {
+      "count": 1,
+      "verses": [
+        26
+      ],
+      "hits": [
+        {
+          "v": 26,
+          "pre": "…But his master answered and said to him, ‘Evil and ",
+          "hit": "lazy",
+          "post": " slave! You knew that I reap where I did not sow and ga…"
+        }
+      ],
+      "total": 1
+    },
+    "least": {
+      "count": 2,
+      "verses": [
+        40,
+        45
+      ],
+      "hits": [
+        {
+          "v": 40,
+          "pre": "…much as y’all did it to one of these my brothers, the ",
+          "hit": "least",
+          "post": ", y’all did it to me.’…"
+        },
+        {
+          "v": 45,
+          "pre": "…l, as much as y’all did not do it to one of these, the ",
+          "hit": "least",
+          "post": ", neither did y’all do it to me.’…"
+        }
+      ],
+      "total": 2
+    },
+    "left": {
+      "count": 2,
+      "verses": [
+        33,
+        41
+      ],
+      "hits": [
+        {
+          "v": 33,
+          "pre": "…and the sheep at his right, but the young goats at his ",
+          "hit": "left",
+          "post": ".…"
+        },
+        {
+          "v": 41,
+          "pre": "…Then he will say also to those at his ",
+          "hit": "left",
+          "post": ", ‘Go away from me, y’all who are cursed, into the fire…"
+        }
+      ],
+      "total": 2
+    },
+    "life": {
+      "count": 1,
+      "verses": [
+        46
+      ],
+      "hits": [
+        {
+          "v": 46,
+          "pre": "…punishment of the age, but the righteous into age-long ",
+          "hit": "life",
+          "post": ".”…"
+        }
+      ],
+      "total": 1
+    },
+    "look-in": {
+      "count": 2,
+      "verses": [
+        36,
+        43
+      ],
+      "hits": [
+        {
+          "v": 36,
+          "pre": "…naked, and y’all clothed me; I was sick and y’all ",
+          "hit": "looked in on",
+          "post": " me; I was in prison and y’all came to me.’…"
+        },
+        {
+          "v": 43,
+          "pre": "…d not clothe me; sick and in prison, and y’all did not ",
+          "hit": "look in on",
+          "post": " me.’…"
+        }
+      ],
+      "total": 2
+    },
+    "naked": {
+      "count": 4,
+      "verses": [
+        36,
+        38,
+        43,
+        44
+      ],
+      "hits": [
+        {
+          "v": 36,
+          "pre": "",
+          "hit": "naked",
+          "post": ", and y’all clothed me; I was sick and y’all looked in…"
+        },
+        {
+          "v": 38,
+          "pre": "…d when did we see you a stranger and gather you in, or ",
+          "hit": "naked",
+          "post": " and clothe you?…"
+        },
+        {
+          "v": 43,
+          "pre": "…I was a stranger and y’all did not gather me in; ",
+          "hit": "naked",
+          "post": ", and y’all did not clothe me; sick and in prison, and…"
+        },
+        {
+          "v": 44,
+          "pre": "…when did we see you hungry or thirsty or a stranger or ",
+          "hit": "naked",
+          "post": " or sick or in prison, and did not serve you?’…"
+        }
+      ],
+      "total": 4
+    },
+    "nations": {
+      "count": 1,
+      "verses": [
+        32
+      ],
+      "hits": [
+        {
+          "v": 32,
+          "pre": "…And all the ",
+          "hit": "nations",
+          "post": " will be gathered before him, and he will separate them…"
+        }
+      ],
+      "total": 1
+    },
+    "nod-off": {
+      "count": 1,
+      "verses": [
+        5
+      ],
+      "hits": [
+        {
+          "v": 5,
+          "pre": "…And while the bridegroom was taking his time, they all ",
+          "hit": "nodded off",
+          "post": " and were sleeping.…"
+        }
+      ],
+      "total": 1
+    },
+    "oil": {
+      "count": 3,
+      "verses": [
+        3,
+        4,
+        8
+      ],
+      "hits": [
+        {
+          "v": 3,
+          "pre": "…For the stupid ones, taking their lamps, did not take ",
+          "hit": "oil",
+          "post": " with them.…"
+        },
+        {
+          "v": 4,
+          "pre": "…But the shrewd ones took ",
+          "hit": "oil",
+          "post": " in the vessels along with their own lamps.…"
+        },
+        {
+          "v": 8,
+          "pre": "…ones said to the shrewd ones, ‘Give us some of y’all’s ",
+          "hit": "oil",
+          "post": ", because our lamps are going out.’…"
+        }
+      ],
+      "total": 3
+    },
+    "punishment": {
+      "count": 1,
+      "verses": [
+        46
+      ],
+      "hits": [
+        {
+          "v": 46,
+          "pre": "…And these will go away into the ",
+          "hit": "punishment",
+          "post": " of the age, but the righteous into age-long life.”…"
+        }
+      ],
+      "total": 1
+    },
+    "raise": {
+      "count": 1,
+      "verses": [
+        7
+      ],
+      "hits": [
+        {
+          "v": 7,
+          "pre": "…Then all those virgins ",
+          "hit": "got up",
+          "post": " and trimmed their own lamps.…"
+        }
+      ],
+      "total": 1
+    },
+    "ready": {
+      "count": 3,
+      "verses": [
+        10,
+        34,
+        41
+      ],
+      "hits": [
+        {
+          "v": 10,
+          "pre": "…ey were going off to buy, the bridegroom came, and the ",
+          "hit": "ready",
+          "post": " ones went in with him to the wedding feast, and the do…"
+        },
+        {
+          "v": 34,
+          "pre": "…here, y’all blessed of my Father; inherit the kingdom ",
+          "hit": "prepared",
+          "post": " for y’all since the foundation of the world.…"
+        },
+        {
+          "v": 41,
+          "pre": "…who are cursed, into the fire of the age that has been ",
+          "hit": "prepared",
+          "post": " for the slanderer and his angels.…"
+        }
+      ],
+      "total": 3
+    },
+    "right": {
+      "count": 2,
+      "verses": [
+        33,
+        34
+      ],
+      "hits": [
+        {
+          "v": 33,
+          "pre": "…and he will stand the sheep at his ",
+          "hit": "right",
+          "post": ", but the young goats at his left.…"
+        },
+        {
+          "v": 34,
+          "pre": "…Then the king will say to those at his ",
+          "hit": "right",
+          "post": ", ‘Come here, y’all blessed of my Father; inherit the k…"
+        }
+      ],
+      "total": 2
+    },
+    "righteous": {
+      "count": 2,
+      "verses": [
+        37,
+        46
+      ],
+      "hits": [
+        {
+          "v": 37,
+          "pre": "…Then the ",
+          "hit": "righteous",
+          "post": " will answer him, saying, ‘Master, when did we see you…"
+        },
+        {
+          "v": 46,
+          "pre": "…e will go away into the punishment of the age, but the ",
+          "hit": "righteous",
+          "post": " into age-long life.”…"
+        }
+      ],
+      "total": 2
+    },
+    "separate": {
+      "count": 2,
+      "verses": [
+        32
+      ],
+      "hits": [
+        {
+          "v": 32,
+          "pre": "…l the nations will be gathered before him, and he will ",
+          "hit": "separate",
+          "post": " them from one another, just as the shepherd separates…"
+        },
+        {
+          "v": 32,
+          "pre": "…l separate them from one another, just as the shepherd ",
+          "hit": "separates",
+          "post": " the sheep from the goats,…"
+        }
+      ],
+      "total": 2
+    },
+    "serve": {
+      "count": 1,
+      "verses": [
+        44
+      ],
+      "hits": [
+        {
+          "v": 44,
+          "pre": "…a stranger or naked or sick or in prison, and did not ",
+          "hit": "serve",
+          "post": " you?’…"
+        }
+      ],
+      "total": 1
+    },
+    "shepherd": {
+      "count": 3,
+      "verses": [
+        32,
+        33
+      ],
+      "hits": [
+        {
+          "v": 32,
+          "pre": "…nd he will separate them from one another, just as the ",
+          "hit": "shepherd",
+          "post": " separates the sheep from the goats,…"
+        },
+        {
+          "v": 32,
+          "pre": "…m from one another, just as the shepherd separates the ",
+          "hit": "sheep",
+          "post": " from the goats,…"
+        },
+        {
+          "v": 33,
+          "pre": "…and he will stand the ",
+          "hit": "sheep",
+          "post": " at his right, but the young goats at his left.…"
+        }
+      ],
+      "total": 3
+    },
+    "slanderer": {
+      "count": 1,
+      "verses": [
+        41
+      ],
+      "hits": [
+        {
+          "v": 41,
+          "pre": "…nto the fire of the age that has been prepared for the ",
+          "hit": "slanderer",
+          "post": " and his angels.…"
+        }
+      ],
+      "total": 1
+    },
+    "slave": {
+      "count": 6,
+      "verses": [
+        14,
+        19,
+        21,
+        23,
+        26,
+        30
+      ],
+      "hits": [
+        {
+          "v": 14,
+          "pre": "…it is just like a man going abroad, who called his own ",
+          "hit": "slaves",
+          "post": " and handed over to them his possessions,…"
+        },
+        {
+          "v": 19,
+          "pre": "…And after a long time the master of those ",
+          "hit": "slaves",
+          "post": " comes and settles accounts with them.…"
+        },
+        {
+          "v": 21,
+          "pre": "…s master said to him, ‘Well done, good and trustworthy ",
+          "hit": "slave",
+          "post": "! Over a few things you were trustworthy; over many thi…"
+        },
+        {
+          "v": 23,
+          "pre": "…s master said to him, ‘Well done, good and trustworthy ",
+          "hit": "slave",
+          "post": "! Over a few things you were trustworthy; over many thi…"
+        },
+        {
+          "v": 26,
+          "pre": "…ut his master answered and said to him, ‘Evil and lazy ",
+          "hit": "slave",
+          "post": "! You knew that I reap where I did not sow and gather f…"
+        },
+        {
+          "v": 30,
+          "pre": "…And the useless ",
+          "hit": "slave",
+          "post": " — throw him out into the outer darkness. There will be…"
+        }
+      ],
+      "total": 6
+    },
+    "son-of-man": {
+      "count": 1,
+      "verses": [
+        31
+      ],
+      "hits": [
+        {
+          "v": 31,
+          "pre": "…“And when ",
+          "hit": "the Son of Man",
+          "post": " comes in his glory, and all the angels with him, then…"
+        }
+      ],
+      "total": 1
+    },
+    "spoke-blessing": {
+      "count": 1,
+      "verses": [
+        34
+      ],
+      "hits": [
+        {
+          "v": 34,
+          "pre": "…king will say to those at his right, ‘Come here, y’all ",
+          "hit": "blessed",
+          "post": " of my Father; inherit the kingdom prepared for y’all s…"
+        }
+      ],
+      "total": 1
+    },
+    "stay-awake": {
+      "count": 1,
+      "verses": [
+        13
+      ],
+      "hits": [
+        {
+          "v": 13,
+          "pre": "…So ",
+          "hit": "stay awake",
+          "post": ", because y’all do not know the day or the hour.…"
+        }
+      ],
+      "total": 1
+    },
+    "stranger": {
+      "count": 4,
+      "verses": [
+        35,
+        38,
+        43,
+        44
+      ],
+      "hits": [
+        {
+          "v": 35,
+          "pre": "…to eat; I was thirsty and y’all gave me drink; I was a ",
+          "hit": "stranger",
+          "post": " and y’all gathered me in;…"
+        },
+        {
+          "v": 38,
+          "pre": "…And when did we see you a ",
+          "hit": "stranger",
+          "post": " and gather you in, or naked and clothe you?…"
+        },
+        {
+          "v": 43,
+          "pre": "…I was a ",
+          "hit": "stranger",
+          "post": " and y’all did not gather me in; naked, and y’all did n…"
+        },
+        {
+          "v": 44,
+          "pre": "…g, ‘Master, when did we see you hungry or thirsty or a ",
+          "hit": "stranger",
+          "post": " or naked or sick or in prison, and did not serve you?’…"
+        }
+      ],
+      "total": 4
+    },
+    "take-time": {
+      "count": 1,
+      "verses": [
+        5
+      ],
+      "hits": [
+        {
+          "v": 5,
+          "pre": "…And while the bridegroom was ",
+          "hit": "taking his time",
+          "post": ", they all nodded off and were sleeping.…"
+        }
+      ],
+      "total": 1
+    },
+    "talent": {
+      "count": 13,
+      "verses": [
+        15,
+        16,
+        20,
+        22,
+        24,
+        25,
+        28
+      ],
+      "hits": [
+        {
+          "v": 15,
+          "pre": "…and to one he gave five ",
+          "hit": "talents",
+          "post": ", to another two, to another one, to each according to…"
+        },
+        {
+          "v": 16,
+          "pre": "…At once the one who had received the five ",
+          "hit": "talents",
+          "post": " went and worked with them and gained another five.…"
+        },
+        {
+          "v": 20,
+          "pre": "…And coming up, the one who had received the five ",
+          "hit": "talents",
+          "post": " brought another five talents, saying, ‘Master, you han…"
+        },
+        {
+          "v": 20,
+          "pre": "…And coming up, the one who had received the five ",
+          "hit": "talents",
+          "post": " brought another five talents, saying, ‘Master, you han…"
+        },
+        {
+          "v": 20,
+          "pre": "…And coming up, the one who had received the five ",
+          "hit": "talents",
+          "post": " brought another five talents, saying, ‘Master, you han…"
+        },
+        {
+          "v": 20,
+          "pre": "…And coming up, the one who had received the five ",
+          "hit": "talents",
+          "post": " brought another five talents, saying, ‘Master, you han…"
+        },
+        {
+          "v": 22,
+          "pre": "…And the one with the two ",
+          "hit": "talents",
+          "post": " also came up and said, ‘Master, you handed over two ta…"
+        },
+        {
+          "v": 22,
+          "pre": "…And the one with the two ",
+          "hit": "talents",
+          "post": " also came up and said, ‘Master, you handed over two ta…"
+        },
+        {
+          "v": 22,
+          "pre": "…And the one with the two ",
+          "hit": "talents",
+          "post": " also came up and said, ‘Master, you handed over two ta…"
+        },
+        {
+          "v": 24,
+          "pre": "…And the one who had received the one ",
+          "hit": "talent",
+          "post": " also came up and said, ‘Master, I knew you, that you a…"
+        },
+        {
+          "v": 25,
+          "pre": "…and being afraid, I went off and hid your ",
+          "hit": "talent",
+          "post": " in the ground. Look, you have what is yours.’…"
+        },
+        {
+          "v": 28,
+          "pre": "…So take the ",
+          "hit": "talent",
+          "post": " from him and give it to the one who has the ten talent…"
+        },
+        {
+          "v": 28,
+          "pre": "…talent from him and give it to the one who has the ten ",
+          "hit": "talents",
+          "post": ".…"
+        }
+      ],
+      "total": 13
+    },
+    "throne": {
+      "count": 1,
+      "verses": [
+        31
+      ],
+      "hits": [
+        {
+          "v": 31,
+          "pre": "…, and all the angels with him, then he will sit on the ",
+          "hit": "throne",
+          "post": " of his glory.…"
+        }
+      ],
+      "total": 1
+    },
+    "throw": {
+      "count": 5,
+      "verses": [
+        27,
+        30,
+        36,
+        38,
+        43
+      ],
+      "hits": [
+        {
+          "v": 27,
+          "pre": "…Then you ought to have ",
+          "hit": "put",
+          "post": " my silver with the bankers, and coming, I would have g…"
+        },
+        {
+          "v": 30,
+          "pre": "…And the useless slave — ",
+          "hit": "throw him out",
+          "post": " into the outer darkness. There will be the weeping and…"
+        },
+        {
+          "v": 36,
+          "pre": "…naked, and y’all ",
+          "hit": "clothed",
+          "post": " me; I was sick and y’all looked in on me; I was in pri…"
+        },
+        {
+          "v": 38,
+          "pre": "…we see you a stranger and gather you in, or naked and ",
+          "hit": "clothe",
+          "post": " you?…"
+        },
+        {
+          "v": 43,
+          "pre": "…d y’all did not gather me in; naked, and y’all did not ",
+          "hit": "clothe",
+          "post": " me; sick and in prison, and y’all did not look in on m…"
+        }
+      ],
+      "total": 5
+    },
+    "useless": {
+      "count": 1,
+      "verses": [
+        30
+      ],
+      "hits": [
+        {
+          "v": 30,
+          "pre": "…And the ",
+          "hit": "useless",
+          "post": " slave — throw him out into the outer darkness. There w…"
+        }
+      ],
+      "total": 1
+    },
+    "virgins": {
+      "count": 3,
+      "verses": [
+        1,
+        7,
+        11
+      ],
+      "hits": [
+        {
+          "v": 1,
+          "pre": "…“Then the kingdom of the skies will be likened to ten ",
+          "hit": "virgins",
+          "post": ", who, taking their own lamps, went out to meet the bri…"
+        },
+        {
+          "v": 7,
+          "pre": "…Then all those ",
+          "hit": "virgins",
+          "post": " got up and trimmed their own lamps.…"
+        },
+        {
+          "v": 11,
+          "pre": "…And afterwards the rest of the ",
+          "hit": "virgins",
+          "post": " come too, saying, ‘Master, Master, open to us!’…"
+        }
+      ],
+      "total": 3
+    },
+    "wedding": {
+      "count": 1,
+      "verses": [
+        10
+      ],
+      "hits": [
+        {
+          "v": 10,
+          "pre": "…groom came, and the ready ones went in with him to the ",
+          "hit": "wedding feast",
+          "post": ", and the door was shut.…"
+        }
+      ],
+      "total": 1
+    },
+    "weeping-grinding": {
+      "count": 1,
+      "verses": [
+        30
+      ],
+      "hits": [
+        {
+          "v": 30,
+          "pre": "…— throw him out into the outer darkness. There will be ",
+          "hit": "the weeping and the grinding of the teeth",
+          "post": ".’…"
+        }
+      ],
+      "total": 1
+    },
+    "wise": {
+      "count": 4,
+      "verses": [
+        2,
+        4,
+        8,
+        9
+      ],
+      "hits": [
+        {
+          "v": 2,
+          "pre": "…And five of them were stupid, and five ",
+          "hit": "shrewd",
+          "post": ".…"
+        },
+        {
+          "v": 4,
+          "pre": "…But the ",
+          "hit": "shrewd",
+          "post": " ones took oil in the vessels along with their own lamp…"
+        },
+        {
+          "v": 8,
+          "pre": "…And the stupid ones said to the ",
+          "hit": "shrewd",
+          "post": " ones, ‘Give us some of y’all’s oil, because our lamps…"
+        },
+        {
+          "v": 9,
+          "pre": "…But the ",
+          "hit": "shrewd",
+          "post": " ones answered, saying, ‘There may never be enough for…"
+        }
+      ],
+      "total": 4
     }
   }
 }

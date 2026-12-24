@@ -3048,6 +3048,446 @@
       "unit": 24,
       "note": "the verb for cutting up the ram",
       "source": "meta"
+    },
+    {
+      "from": "Matt 25:1",
+      "to": "Isa 62:5",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:1",
+      "to": "Isa 7:14",
+      "kind": "echo",
+      "unit": 25,
+      "note": "root virgins",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:1",
+      "to": "Matt 1:23",
+      "kind": "echo",
+      "unit": 25,
+      "note": "root virgins",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:1",
+      "to": "1 Thess 4:17",
+      "kind": "reuse",
+      "unit": 25,
+      "note": "a meeting with the Lord, a close form of the welcome noun",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 25:2",
+      "to": "Matt 7:24–27",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:5",
+      "to": "Matt 24:48",
+      "kind": "echo",
+      "unit": 25,
+      "note": "root take-time",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:5",
+      "to": "2 Sam 4:6",
+      "kind": "echo",
+      "unit": 25,
+      "note": "possible: in the Greek only, a doorkeeper who nodded off and slept",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 25:6",
+      "to": "Exod 11:4",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:6",
+      "to": "Exod 12:29–30",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:10",
+      "to": "Gen 7:16",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:10",
+      "to": "Matt 22:1–14",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:12",
+      "to": "Matt 7:21–23",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:18",
+      "to": "Matt 13:44",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:19",
+      "to": "Matt 18:23–24",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:26",
+      "to": "Prov 6:6–11",
+      "kind": "echo",
+      "unit": 25,
+      "note": "root lazy",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:26",
+      "to": "1 Sam 25:2–42",
+      "kind": "story",
+      "unit": 25,
+      "note": "Nabal, the hard man",
+      "source": "story"
+    },
+    {
+      "from": "Matt 25:27",
+      "to": "Deut 23:20",
+      "kind": "law",
+      "unit": 25,
+      "note": "interest allowed from a foreigner only",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 25:27",
+      "to": "Lev 25:37",
+      "kind": "law",
+      "unit": 25,
+      "note": "no interest from a brother",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 25:29",
+      "to": "Luke 19:26",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:29",
+      "to": "Mark 4:25",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:29",
+      "to": "Matt 13:12",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:29",
+      "to": "Prov 9:9",
+      "kind": "echo",
+      "unit": 25,
+      "note": "give to the wise and he will be wiser",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 25:30",
+      "to": "Luke 17:10",
+      "kind": "echo",
+      "unit": 25,
+      "note": "root useless",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:30",
+      "to": "Matt 22:13",
+      "kind": "echo",
+      "unit": 25,
+      "note": "root dark",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:30",
+      "to": "Matt 8:12",
+      "kind": "echo",
+      "unit": 25,
+      "note": "root dark",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:31",
+      "to": "Dan 7:9–14",
+      "kind": "echo",
+      "unit": 25,
+      "note": "root throne",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:31",
+      "to": "Matt 19:28",
+      "kind": "echo",
+      "unit": 25,
+      "note": "root throne",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:31",
+      "to": "Zech 14:5",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:32",
+      "to": "Ezek 34:17–23",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:32",
+      "to": "Isa 66:18",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:32",
+      "to": "Joel 3:12",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:32",
+      "to": "Joel 3:2",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:32",
+      "to": "Matt 13:49",
+      "kind": "echo",
+      "unit": 25,
+      "note": "root separate",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:33",
+      "to": "Matt 20:21–23",
+      "kind": "echo",
+      "unit": 25,
+      "note": "root left",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:33",
+      "to": "Matt 27:38",
+      "kind": "echo",
+      "unit": 25,
+      "note": "root left",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:34",
+      "to": "1 Pet 1:20",
+      "kind": "echo",
+      "unit": 25,
+      "note": "root foundation",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:34",
+      "to": "Eph 1:4",
+      "kind": "echo",
+      "unit": 25,
+      "note": "root foundation",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:34",
+      "to": "Matt 13:35",
+      "kind": "echo",
+      "unit": 25,
+      "note": "root foundation",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:34",
+      "to": "Matt 21:9",
+      "kind": "echo",
+      "unit": 25,
+      "note": "root spoke-blessing",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:34",
+      "to": "Ps 118:26",
+      "kind": "echo",
+      "unit": 25,
+      "note": "root spoke-blessing",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:35",
+      "to": "Gen 18:1–8",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:35",
+      "to": "Heb 13:2–3",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:35",
+      "to": "Ezek 18:7",
+      "kind": "echo",
+      "unit": 25,
+      "note": "the righteous man gives bread to the hungry and clothes the naked",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 25:35",
+      "to": "Job 31:32",
+      "kind": "echo",
+      "unit": 25,
+      "note": "no stranger lodged outside; the door open to the traveller",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 25:36",
+      "to": "Isa 58:6–10",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:36",
+      "to": "Gen 3:21",
+      "kind": "echo",
+      "unit": 25,
+      "note": "God clothes the man and the woman",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 25:36",
+      "to": "Isa 58:7",
+      "kind": "story",
+      "unit": 25,
+      "note": "Tobit’s ten talents",
+      "source": "story"
+    },
+    {
+      "from": "Matt 25:40",
+      "to": "Matt 10:40–42",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:40",
+      "to": "Prov 19:17",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:41",
+      "to": "Matt 18:8",
+      "kind": "echo",
+      "unit": 25,
+      "note": "root age-long",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:41",
+      "to": "Matt 19:16",
+      "kind": "echo",
+      "unit": 25,
+      "note": "root age-long",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:41",
+      "to": "Matt 19:29",
+      "kind": "echo",
+      "unit": 25,
+      "note": "root age-long",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:41",
+      "to": "Ps 6:8",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 25:41",
+      "to": "Isa 30:33",
+      "kind": "echo",
+      "unit": 25,
+      "note": "possible: a pit prepared, with fire and much wood",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 25:46",
+      "to": "Dan 12:2",
+      "kind": "echo",
+      "unit": 25,
+      "note": "",
+      "source": "echo"
     }
   ],
   "typescenes": [
