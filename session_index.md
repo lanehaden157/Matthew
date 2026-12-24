@@ -8,6 +8,6 @@ Read this first. Standing state, then the last three sessions, one line each. Ol
 - v2 (this folder, from 2026-11-24): units built entirely in Claude Code (`/finish`, `/unit N`); Claude.ai project, sync and chat cards retired. Old folder `../Matthew` is frozen.
 
 ## Recent
-- 2026-12-08: Unit 22 ported; love promoted (retrofit units 5, 6, 19: tags and opener only); audit 0 gaps, test 12 ok. Pushed.
 - 2026-12-21: Unit 23 ported; blood promoted (retrofit unit 16: one tag and opener); krisis "justice" at 23:23 only; audit 0 gaps, test 12 ok. Pushed.
 - 2026-12-23: Unit 24 ported; wander, stay-awake promoted (retrofit units 18, 22: tags and thread rows); parousia "arrival", 24:15 "makes a wilderness"; audit 0 gaps, test 12 ok. Pushed.
+- 2026-12-23: Unit 25 ported; bridegroom, talent, least, ready, shepherd promoted (retrofit units 2, 3, 5, 7, 9, 10, 12, 15, 18, 20, 22, 24: tags and thread rows); lampas "lamps", kyrios "Master" throughout; audit 0 gaps, test 12 ok. Pushed.
