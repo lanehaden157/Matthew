@@ -19,7 +19,7 @@ if ROOT.parent.name == "worktrees" and ROOT.parent.parent.name == ".claude":
 
 STAGES = ["not started", "researched", "briefed", "verse by verse", "fact-checked",
           "awaiting calls", "calls answered", "built", "shipped"]
-# files per stage: notes.md, briefing.md, verse-by-verse.md, factcheck.md, calls.md
+# files per stage: notes.md, briefing.md, verse-by-verse.md (units 1-25 only), factcheck.md, calls.md
 
 
 def shipped(n):
@@ -51,7 +51,7 @@ def calls(root, n):
 
 
 def main(only):
-    planned = range(1, 29)
+    planned = range(1, 30)
     roots = [MAIN] + sorted((MAIN / ".claude" / "worktrees").glob("*/"))
     for n in planned:
         if only and n not in only:

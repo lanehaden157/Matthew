@@ -43,10 +43,9 @@ def main():
     for n in units:
         nn = f"{n:02d}"
         b, v = ROOT / "readings" / f"{nn}-briefing.md", ROOT / "readings" / f"{nn}-verse-by-verse.md"
-        if not v.exists():
-            continue
         body = (f'<p><a href="index.html">All units</a></p><h1>Matthew, unit {n}</h1>\n'
-                + section("Briefing", paras(b)) + "\n" + section("Verse by verse", paras(v)))
+                + section("Briefing", paras(b))
+                + ("\n" + section("Verse by verse", paras(v)) if v.exists() else ""))
         (OUT / f"unit-{nn}.html").write_text(page(f"Matthew unit {n}: listen", body), "utf-8")
         links.append(f'<li><a href="unit-{nn}.html">Unit {n}</a></li>')
     idx = '<h1>Matthew: listen</h1>\n<ul>\n' + "\n".join(links) + "\n</ul>"

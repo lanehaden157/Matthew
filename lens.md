@@ -1,27 +1,23 @@
 # Lens
 
-## Reader
+How to look: `C:/Users/enalh/Work/Projects/Bible/patterns/how-to-read.md`. This page adds what is particular to Matthew and to Lane.
 
-Lane, English. Little Greek/Hebrew: translit + gloss every Greek/Hebrew word, again at first use per unit. Never native script, any file. Grammar that matters (aorist, participle, middle) → plain words. No argument needs parsing.
+## Lane
 
-## Look for, by weight
+Reads English, little Greek or Hebrew. Transliterate and gloss each Greek or Hebrew word; never native script, in any file. Explain grammar in plain words, and only where it changes the sense.
 
-1. Intertext: Israel's Scriptures behind a line (quote, allusion, echo; usually LXX; name the Hebrew when it matters); later NT return; what echo does.
-2. Narrative structure, keywords, type-scenes, creation-covenant-exile-presence arc (Bible Project style).
-3. Matthew's markers: five discourse formulas, two *apo tote* hinges, formula quotations.
-4. Chiasm only if real and checkable. Weigh hard.
+## Matthew
 
-## Do
+- Quotes Israel's Scriptures out loud and quietly, usually in Greek; check the Hebrew too.
+- Plants a word early and pays it off late: hold each scene beside chapters 1-4.
+- Five long speeches, each closed by "when Jesus had finished."
+- Mark, Luke or John tell it differently → say so only where the difference changes the scene.
+- "His blood be on us" and the leaders: these lines have been used to hurt Jews. Say what the text does and doesn't say.
 
-- Constable = baseline, in dialogue with France, Wright, D&A, Bible Project, Jewish (Second Temple, rabbinic), Fathers (esp. Chrysostom). Say where they split and why.
-- Check every scene Mark/Luke/John tell. Box telling changes: ~3-6 a unit.
-- Thin but plausible → keep, tentative, say why. Drop only what text won't bear.
-- Grammar and any one tradition: in proportion.
-
-## Don't
+## Avoid
 
 - Quote marks on wording not read this unit.
-- Recall ids, rulings, renderings: copy from `work/NN/pack.md`.
-- Long quotes from D&A, France: paraphrase.
-- Deep into Sermon on the Mount or Olivet without flagging.
-- Open whole-book files in `sources/`: use `python tools/kit.py`.
+- Ids, settled wording or renderings from memory: copy from `work/NN/pack.md`.
+- Long quotes from commentaries: own words.
+- Whole-book files in `sources/`: use `python tools/kit.py`.
+- Chiasms, unless the paired parts really share words.

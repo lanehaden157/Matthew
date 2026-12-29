@@ -7,6 +7,8 @@ Read this first. Standing state, then the last three sessions, one line each. Ol
 - Pre-core state: tag `pre-revert-2026-09-29`; old pipeline in `archive/pipeline/`.
 - v2 (this folder, from 2026-11-24): units built entirely in Claude Code (`/finish`, `/unit N`); Claude.ai project, sync and chat cards retired. Old folder `../Matthew` is frozen.
 
+- New study steps from unit 26 (2026-12-28, Lane): short units, own reading first, then the pattern library and `../research/matt-26-28/`. Old steps: `history/study-steps_2026-12-28/`. Chapter 26 is split at 26:46, so the book ends at unit 29 (26:1-46, 26:47-75, 27, 28). `canon-leads` and `work/26-28/parts` from before then follow the old numbers.
+
 ## Recent
 - 2026-12-21: Unit 23 ported; blood promoted (retrofit unit 16: one tag and opener); krisis "justice" at 23:23 only; audit 0 gaps, test 12 ok. Pushed.
 - 2026-12-23: Unit 24 ported; wander, stay-awake promoted (retrofit units 18, 22: tags and thread rows); parousia "arrival", 24:15 "makes a wilderness"; audit 0 gaps, test 12 ok. Pushed.

@@ -9,7 +9,7 @@
   "core": "0.39.0",
   "hub": "https://lanehaden157.github.io/bible/",
   "overlay": "discourse",
-  "unit_count": 28,
+  "unit_count": 29,
   "units_built": 25,
   "files": {
     "units.json": {

@@ -104,8 +104,8 @@ pointer.
   quotation. At 11:29, "y'all will find rest for y'all's beings" sounds Jer
   6:16.
 - **`aside.story`**: read the target text before writing the box; quote
-  Matthew in the verse text's own wording. Roughly three to six a unit; no
-  floor, no cap.
+  Matthew in the verse text's own wording. Two or three a unit from unit 26
+  on: the finds Lane kept.
 - **`aside.synoptic`**: the take says what Matthew did with the parallel and
   why it matters, two or three sentences, not a summary of it.
 - **Compare box**: only at genuinely contested verses. Include NASB, and Hart

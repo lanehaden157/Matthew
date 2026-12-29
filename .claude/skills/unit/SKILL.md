@@ -1,63 +1,48 @@
 ---
 name: unit
-description: Do one Matthew unit: study it here (research, notes, briefing, verse by verse), fact-check, Lane's calls, then hand the build to the builder agent. Use for "do unit N", "/unit N", or from the finish conductor. Resumes where the unit stands.
+description: Do one Matthew unit: read it, find its connections, write Lane's short reading, check it, show Lane the finds, then hand the build to the builder agent. Use for "do unit N", "/unit N", or from the finish conductor. Resumes where the unit stands.
 ---
 
 # Unit N
 
-You study. `fact-checker` checks. `builder` builds. NN = zero-pad. Files in
-`work/NN/`. Where it stands: `python tools/unit_status.py N`; resume at
-first missing file.
+A unit gives Lane: the translation, the best two or three finds, their threads, and a short note only where a reader would go wrong without it. Short enough to take in at one sitting.
 
-## 1. Read
+NN = zero-pad. Files in `work/NN/`. Resume at the first missing one: `python tools/unit_status.py N`. Library and research sit outside this repo, in `C:/Users/enalh/Work/Projects/Bible/` (below: BIBLE).
 
-- `python -m biblecore unit-pack N --out work/NN/pack.md`. Read. Ids, rulings, threads, leads: copy, never recall.
-- `lens.md`. Unit's map entry (`matthew-literary-unit-map.md`).
-- `python tools/kit.py greek <range>`.
-- `python tools/kit.py parts N`, Read all `work/NN/parts/` (Constable, France, D&A whole).
-- Per scene: `kit.py range <scene> --source synoptic`; `kit.py range <scene> --source chrysostom,catena,ellicott --out work/NN/extra/<scene>.md`, Read.
-- Targets: `kit.py bible <BOOK> <range> [--lxx]`, `python -m biblecore lxx <Book> <C:V>`.
-- Web: voices sources lack (Wright, Bible Project, Jewish). Sites: `resources.md`.
-- Output long → `| tail -40`. Scope doubt → call, not stop.
+## 1. Read the passage
 
-## 2. notes.md
+Read `BIBLE/patterns/how-to-read.md` and `lens.md`. Then the Greek, and nothing else yet: `python tools/kit.py greek <range>`. Write your own connections at the top of `work/NN/notes.md`, before opening anything below.
 
-Per scene: people, places, objects, earlier appearances; story shape + nearest earlier same-shape story (read target); same / different / does; later NT reuse; Matthew vs parallels; pack leads. One row per link, dropped too.
+## 2. Test and extend
 
-| verse | target | kind | evidence | wording read | status | strength | verdict |
-|---|---|---|---|---|---|---|---|
+- Library: `py BIBLE/patterns/tools/find.py <passage>`, then the words, people and places you marked. Same folder: `verse.py`, `together.py`.
+- Research page: `BIBLE/research/` holds the commentaries, already condensed. Open one (`kit.py range <verses> --source <name>`) only for a verse the page leaves unclear. No page for this passage → tell Lane first; don't read them all here.
+- `python -m biblecore unit-pack N --out work/NN/pack.md`: settled wording, ids, threads. Copy, never recall. Read down to `## Leads`; the word sweeps below it only if you are short of finds.
+- Read each older scene you mean to use, in its own words: `kit.py bible <BOOK> <range> [--lxx]`.
 
-- kind: echo, story, parallel, intertext, type-scene, wordplay, other.
-- evidence: shared words translit + pack lemma ids.
-- status: VERIFIED (read this unit), SHEET (pack), SECONDHAND, RECALLED.
-- strength: strong, possible, weak.
-- verdict: ship (root echo / aside.echo / footnote / story box / synoptic box), tentative, drop + why.
+`notes.md`, one row a link, dropped ones too: verse, target, shared words, what changes, how sure (solid / possible / thin), whose (ours / library / commentary), use (find / line / drop).
 
-End: **Source status** (read / secondhand / unavailable).
+## 3. Write `briefing.md`
 
-## 3. briefing.md, verse-by-verse.md
+700-1,000 words, made to be heard: flowing, no bullets, bold, references or verse numbers.
 
-Read aloud by app. Flowing prose. Scene headings ok. No bullets, bold, tables, verse numbers, refs. Names spoken ("the book of Genesis"). Quotes only VERIFIED.
+1. Where we are in the book, and the famous background, in a few lines.
+2. The two or three finds, each told as the guide says.
+3. What the threads do here.
+4. Short notes, only for a likely misreading, a real split between readers, or something a find depends on. None is fine.
 
-- Briefing 600-900 words: placement, background, genre, words to watch, tensions, earlier stories leaned on (name, don't tell). Orient, don't resolve.
-- Verse by verse: depth. Scripture roots + canon trajectories first; then wordplay, real structures, background, commentary dialogue. Verse reaches earlier story → tell it there: background, match, differ, what Matthew does. Telling parallel difference → say in place. Tensions open. Devotion light.
+## 4. Check
 
-## 4. Fact-check
+`fact-checker` agent, unit N. Wait for it, and see that `work/NN/factcheck.md` exists.
 
-`fact-checker` agent, unit N. Unsettled → calls. Its token use → `work/NN/cost.md`.
+## 5. Show Lane
 
-## 5. calls.md
+`calls.md`: `## Calls for Lane (N)`, `## Decided without Lane` (one line each), `## Answers` (empty).
 
-Decide all you can: pack-ruled renderings, strong boxes, promotions (book-wide bias, retrofit cost).
+Decide all you can. Popups, four at most each: the finds first, story then connection (loved it / good, not special / obvious / a stretch), then the few wording choices that are truly Lane's, recommended first. Lane away → `PushNotification`, end turn.
 
-- `## Calls for Lane (N)`: numbered. Verse, 2-3 options, recommended first, one-line reason each. Only: provisional renderings, scope doubts, close-call promotions, unsettled fact-checks, tentative boxes (yes/no). Odd-looking ruling ≠ call.
-- `## Decided without Lane`: one line each, why. Lane audits.
-- `## Answers`: empty till 6.
+A stretch is dropped, and "good" or "obvious" shrinks to a line. Fix `briefing.md` to match.
 
-## 6. Ask
+## 6. Build and keep
 
-Lane absent: `PushNotification` "Unit N: K calls ready". End turn. Lane here (or Remote Control): AskUserQuestion, four per popup, recommended first, marked. Answers → `## Answers`.
-
-## 7. Build
-
-Unit N-1 not shipped (`unit_status`) → say so, end turn; conductor resumes. Else `builder` agent, unit N. Relay its result.
+Unit N-1 not shipped → say so, end turn. Else `builder` agent, unit N; relay its result. Then put the finds and Lane's answers in the library as scenes (`BIBLE/patterns/plan.md` says how), and run `find.py check`.

@@ -30,7 +30,7 @@ record for the study.
 every scale; and the **Emmanuel inclusio**, *meth' hēmōn ho theos* "God with us" (1:23)
 answered by *egō meth' hymōn eimi* "I am with y'all" (28:20).
 
-## 2. The twenty-eight units
+## 2. The twenty-nine units
 
 Format: **Unit — passage — title.**
 
@@ -118,11 +118,12 @@ Format: **Unit — passage — title.**
 
 *Part C — Conclusion (26:1–28:20).*
 
-- **Unit 26 — 26:1–75 — The Night of Betrayal.** Plot, the anointing, Judas's bargain, the
-  Last Supper, Gethsemane, the arrest, the Sanhedrin trial, Peter's denial. **Long (75 vv)**
-  — candidate to split (26:1–46 / 26:47–75); confirm with Lane.
-- **Unit 27 — 27:1–66 — The Crucifixion.** Pilate, the death of Judas, Barabbas, the mockery,
+- **Unit 26 — 26:1–46 — The Cup.** The plot, the anointing, Judas's bargain, the Last
+  Supper, Gethsemane. Split from the arrest by Lane, 2026-12-28.
+- **Unit 27 — 26:47–75 — The Night of Betrayal.** The arrest, the trial before the council,
+  Peter's denial.
+- **Unit 28 — 27:1–66 — The Crucifixion.** Pilate, the death of Judas, Barabbas, the mockery,
   the crucifixion, the death with its signs, the burial, the guard.
-- **Unit 28 — 28:1–20 — The Mountain of Commission.** The empty tomb and the women, the
+- **Unit 29 — 28:1–20 — The Mountain of Commission.** The empty tomb and the women, the
   cover-up, the Great Commission. **Watch across the whole book:** closes the Emmanuel
   inclusio (28:20 ↔ 1:23) and the mountain frame (4 / 5 / 28).

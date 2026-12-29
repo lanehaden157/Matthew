@@ -1,7 +1,7 @@
 {
   "_note": "Unit manifest for the whole gospel. built units carry a roots map name -> {color, translit, gloss}. A root also listed in threads.json takes that thread's colour instead (global tier); the local color here is the fallback. Hand-maintained. (pipeline/extract_legends.py was a one-time backfill of translit/gloss out of the fragments' hand legends; it is retired and no longer part of build.py — do not re-run it.) Roots here that a thread also covers, and roots not (yet) tagged in the fragment, are both kept on purpose: the local entry is the fallback if a thread is ever demoted back to local.",
   "book": "Matthew",
-  "unit_count": 28,
+  "unit_count": 29,
   "groupings": [
     {
       "kind": "movement",
@@ -52,7 +52,8 @@
         25,
         26,
         27,
-        28
+        28,
+        29
       ]
     },
     {
@@ -1954,23 +1955,31 @@
     {
       "n": 26,
       "slug": "unit-26",
-      "passage": "Matthew 26:1-75",
-      "title": "The Night of Betrayal",
+      "passage": "Matthew 26:1–46",
+      "title": "The Cup",
       "movement": 3,
       "built": false
     },
     {
       "n": 27,
       "slug": "unit-27",
-      "passage": "Matthew 27:1-66",
-      "title": "The Crucifixion",
+      "passage": "Matthew 26:47–75",
+      "title": "The Night of Betrayal",
       "movement": 3,
       "built": false
     },
     {
       "n": 28,
       "slug": "unit-28",
-      "passage": "Matthew 28:1-20",
+      "passage": "Matthew 27:1–66",
+      "title": "The Crucifixion",
+      "movement": 3,
+      "built": false
+    },
+    {
+      "n": 29,
+      "slug": "unit-29",
+      "passage": "Matthew 28:1–20",
       "title": "The Mountain of Commission",
       "movement": 3,
       "built": false

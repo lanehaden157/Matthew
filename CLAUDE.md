@@ -1,9 +1,9 @@
 # Matthew (v2)
 
-28-unit study, live https://lanehaden157.github.io/Matthew/ . All in Claude Code. Lane only answers calls.
+29-unit study, live https://lanehaden157.github.io/Matthew/ . All in Claude Code. Lane only answers calls.
 
 - Units: `/finish` (many) or `/unit N` (one). Study = unit session; check = `fact-checker`; build = `builder`.
-- Lens: `lens.md`. Page rules (builder only): `fragment-contract.md`, `matthew_study_style_reference.md` (wins), `components-reference.md`, `translation-choices.md`.
+- How to read: `../patterns/how-to-read.md`, then `lens.md`. Page rules (builder only): `fragment-contract.md`, `matthew_study_style_reference.md` (wins), `components-reference.md`, `translation-choices.md`.
 - Sources: `sources/` (gitignored), via `python tools/kit.py`. New source → `python tools/split_sources.py`.
 
 ## Commands
