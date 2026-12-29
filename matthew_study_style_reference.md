@@ -106,9 +106,8 @@ pointer.
 - **`aside.story`**: read the target text before writing the box; quote
   Matthew in the verse text's own wording. Two or three a unit from unit 26
   on: the finds Lane kept.
-- **`aside.synoptic`**: from unit 26 on, a box only when it is a find Lane
-  kept; a smaller change by Matthew gets a one-line echo or a note. (This
-  replaces "No cap" in `components-reference.md`.) The take says what Matthew did with the parallel and
+- **`aside.synoptic`**: from unit 26, only for a find Lane kept (whatever
+  `components-reference.md` says); smaller changes get an echo or note. The take says what Matthew did with the parallel and
   why it matters, two or three sentences, not a summary of it.
 - **Compare box**: only at genuinely contested verses. Include NASB, and Hart
   or Lattimore where their rendering is provocative.
