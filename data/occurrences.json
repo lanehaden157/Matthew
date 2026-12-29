@@ -21467,5 +21467,1181 @@
       ],
       "total": 4
     }
+  },
+  "unit-26": {
+    "all": {
+      "count": 5,
+      "verses": [
+        1,
+        27,
+        31,
+        33,
+        35
+      ],
+      "hits": [
+        {
+          "v": 1,
+          "pre": "…And it happened, when Jesus finished ",
+          "hit": "all",
+          "post": " these words, he said to his learners,…"
+        },
+        {
+          "v": 27,
+          "pre": "…ng thanks, he gave it to them, saying, “Drink from it, ",
+          "hit": "all",
+          "post": " of y’all,…"
+        },
+        {
+          "v": 31,
+          "pre": "…Then Jesus says to them, “",
+          "hit": "All",
+          "post": " of y’all will be tripped up in me this night, for it s…"
+        },
+        {
+          "v": 33,
+          "pre": "…But Peter answered and said to him, “If ",
+          "hit": "all",
+          "post": " will be tripped up in you, I will never be tripped up.…"
+        },
+        {
+          "v": 35,
+          "pre": "…ie with you, I will certainly not disown you.” So said ",
+          "hit": "all",
+          "post": " the learners too.…"
+        }
+      ],
+      "total": 5
+    },
+    "apo-tote": {
+      "count": 1,
+      "verses": [
+        16
+      ],
+      "hits": [
+        {
+          "v": 16,
+          "pre": "…And ",
+          "hit": "from then",
+          "post": " he was seeking a good time to hand him over.…"
+        }
+      ],
+      "total": 1
+    },
+    "blood": {
+      "count": 1,
+      "verses": [
+        28
+      ],
+      "hits": [
+        {
+          "v": 28,
+          "pre": "…for this is my ",
+          "hit": "blood",
+          "post": " of the covenant, which is being poured out for many fo…"
+        }
+      ],
+      "total": 1
+    },
+    "bread": {
+      "count": 1,
+      "verses": [
+        26
+      ],
+      "hits": [
+        {
+          "v": 26,
+          "pre": "…And as they were eating, Jesus, taking ",
+          "hit": "bread",
+          "post": " and speaking the blessing, broke it, and giving it to…"
+        }
+      ],
+      "total": 1
+    },
+    "covenant": {
+      "count": 1,
+      "verses": [
+        28
+      ],
+      "hits": [
+        {
+          "v": 28,
+          "pre": "…for this is my blood of the ",
+          "hit": "covenant",
+          "post": ", which is being poured out for many for the release of…"
+        }
+      ],
+      "total": 1
+    },
+    "cross": {
+      "count": 1,
+      "verses": [
+        2
+      ],
+      "hits": [
+        {
+          "v": 2,
+          "pre": "…assover comes, and the Son of Man is handed over to be ",
+          "hit": "crucified",
+          "post": ".”…"
+        }
+      ],
+      "total": 1
+    },
+    "cup": {
+      "count": 2,
+      "verses": [
+        27,
+        39
+      ],
+      "hits": [
+        {
+          "v": 27,
+          "pre": "…And taking a ",
+          "hit": "cup",
+          "post": " and giving thanks, he gave it to them, saying, “Drink…"
+        },
+        {
+          "v": 39,
+          "pre": "…ng and saying, “My Father, if it is possible, let this ",
+          "hit": "cup",
+          "post": " pass from me. Yet not as I will, but as you.”…"
+        }
+      ],
+      "total": 2
+    },
+    "deeds": {
+      "count": 2,
+      "verses": [
+        10
+      ],
+      "hits": [
+        {
+          "v": 10,
+          "pre": "…hy are y’all making trouble for the woman? For she has ",
+          "hit": "worked",
+          "post": " a good deed on me.…"
+        },
+        {
+          "v": 10,
+          "pre": "…aking trouble for the woman? For she has worked a good ",
+          "hit": "deed",
+          "post": " on me.…"
+        }
+      ],
+      "total": 2
+    },
+    "disown": {
+      "count": 2,
+      "verses": [
+        34,
+        35
+      ],
+      "hits": [
+        {
+          "v": 34,
+          "pre": "…you that this night, before a rooster crows, you will ",
+          "hit": "disown",
+          "post": " me three times.”…"
+        },
+        {
+          "v": 35,
+          "pre": "…im, “Even if I must die with you, I will certainly not ",
+          "hit": "disown",
+          "post": " you.” So said all the learners too.…"
+        }
+      ],
+      "total": 2
+    },
+    "draw-near": {
+      "count": 3,
+      "verses": [
+        18,
+        45,
+        46
+      ],
+      "hits": [
+        {
+          "v": 18,
+          "pre": "…o-and-so and say to him, ‘The teacher says: My time is ",
+          "hit": "near",
+          "post": "; at your place I am doing the Passover with my learner…"
+        },
+        {
+          "v": 45,
+          "pre": "…Sleep on now and take y’all’s rest. Look, the hour has ",
+          "hit": "drawn near",
+          "post": ", and the Son of Man is handed over into the hands of s…"
+        },
+        {
+          "v": 46,
+          "pre": "…Get up, let’s go. Look, the one handing me over has ",
+          "hit": "drawn near",
+          "post": ".”…"
+        }
+      ],
+      "total": 3
+    },
+    "eye": {
+      "count": 1,
+      "verses": [
+        43
+      ],
+      "hits": [
+        {
+          "v": 43,
+          "pre": "…And coming again, he found them sleeping, for their ",
+          "hit": "eyes",
+          "post": " were heavy.…"
+        }
+      ],
+      "total": 1
+    },
+    "father": {
+      "count": 3,
+      "verses": [
+        29,
+        39,
+        42
+      ],
+      "hits": [
+        {
+          "v": 29,
+          "pre": "…ay when I drink it with y’all new in the kingdom of my ",
+          "hit": "Father",
+          "post": ".”…"
+        },
+        {
+          "v": 39,
+          "pre": "…a little, he fell on his face, praying and saying, “My ",
+          "hit": "Father",
+          "post": ", if it is possible, let this cup pass from me. Yet not…"
+        },
+        {
+          "v": 42,
+          "pre": "…in, a second time, he went off and prayed, saying, “My ",
+          "hit": "Father",
+          "post": ", if this cannot pass unless I drink it, let your will…"
+        }
+      ],
+      "total": 3
+    },
+    "finished": {
+      "count": 1,
+      "verses": [
+        1
+      ],
+      "hits": [
+        {
+          "v": 1,
+          "pre": "…And it happened, when Jesus ",
+          "hit": "finished",
+          "post": " all these words, he said to his learners,…"
+        }
+      ],
+      "total": 1
+    },
+    "flesh": {
+      "count": 1,
+      "verses": [
+        41
+      ],
+      "hits": [
+        {
+          "v": 41,
+          "pre": "…do not come into testing. The spirit is eager, but the ",
+          "hit": "flesh",
+          "post": " is weak.”…"
+        }
+      ],
+      "total": 1
+    },
+    "gather": {
+      "count": 1,
+      "verses": [
+        3
+      ],
+      "hits": [
+        {
+          "v": 3,
+          "pre": "…en the chief priests and the elders of the people were ",
+          "hit": "gathered",
+          "post": " into the courtyard of the chief priest, the one called…"
+        }
+      ],
+      "total": 1
+    },
+    "good-news": {
+      "count": 1,
+      "verses": [
+        13
+      ],
+      "hits": [
+        {
+          "v": 13,
+          "pre": "…Amen I tell y’all, wherever this ",
+          "hit": "good-news",
+          "post": " is proclaimed in the whole world, what this woman did…"
+        }
+      ],
+      "total": 1
+    },
+    "grieve": {
+      "count": 2,
+      "verses": [
+        22,
+        37
+      ],
+      "hits": [
+        {
+          "v": 22,
+          "pre": "…And intensely ",
+          "hit": "grieved",
+          "post": ", they began, each one, to say to him, “It isn’t I, is…"
+        },
+        {
+          "v": 37,
+          "pre": "…long Peter and the two sons of Zebedee, he began to be ",
+          "hit": "grieved",
+          "post": " and distressed.…"
+        }
+      ],
+      "total": 2
+    },
+    "grieved-round": {
+      "count": 1,
+      "verses": [
+        38
+      ],
+      "hits": [
+        {
+          "v": 38,
+          "pre": "…Then he says to them, “My life is ",
+          "hit": "grieved all round",
+          "post": ", to the point of death; stay here and stay awake with…"
+        }
+      ],
+      "total": 1
+    },
+    "hand-over": {
+      "count": 9,
+      "verses": [
+        2,
+        15,
+        16,
+        21,
+        23,
+        24,
+        25,
+        45,
+        46
+      ],
+      "hits": [
+        {
+          "v": 2,
+          "pre": "…ter two days the Passover comes, and the Son of Man is ",
+          "hit": "handed over",
+          "post": " to be crucified.”…"
+        },
+        {
+          "v": 15,
+          "pre": "…said, “What are y’all willing to give me, and I will ",
+          "hit": "hand him over",
+          "post": " to y’all?” And they weighed out for him thirty pieces…"
+        },
+        {
+          "v": 16,
+          "pre": "…And from then he was seeking a good time to ",
+          "hit": "hand him over",
+          "post": ".…"
+        },
+        {
+          "v": 21,
+          "pre": "…ng, he said, “Amen I tell y’all that one of y’all will ",
+          "hit": "hand me over",
+          "post": ".”…"
+        },
+        {
+          "v": 23,
+          "pre": "…who dipped his hand with me in the dish, this one will ",
+          "hit": "hand me over",
+          "post": ".…"
+        },
+        {
+          "v": 24,
+          "pre": "…im, but woe to that man through whom the Son of Man is ",
+          "hit": "handed over",
+          "post": "! It would have been good for him if that man had not b…"
+        },
+        {
+          "v": 25,
+          "pre": "…And Judas, the one ",
+          "hit": "handing him over",
+          "post": ", answered and said, “It isn’t I, is it, Rabbi?” He say…"
+        },
+        {
+          "v": 45,
+          "pre": "…. Look, the hour has drawn near, and the Son of Man is ",
+          "hit": "handed over",
+          "post": " into the hands of sinners.…"
+        },
+        {
+          "v": 46,
+          "pre": "…Get up, let’s go. Look, the one ",
+          "hit": "handing me over",
+          "post": " has drawn near.”…"
+        }
+      ],
+      "total": 9
+    },
+    "heavy": {
+      "count": 2,
+      "verses": [
+        7,
+        43
+      ],
+      "hits": [
+        {
+          "v": 7,
+          "pre": "…a woman came up to him having an alabaster jar of ",
+          "hit": "heavy-priced",
+          "post": " ointment, and she poured it down over his head as he w…"
+        },
+        {
+          "v": 43,
+          "pre": "…ing again, he found them sleeping, for their eyes were ",
+          "hit": "heavy",
+          "post": ".…"
+        }
+      ],
+      "total": 2
+    },
+    "hour": {
+      "count": 2,
+      "verses": [
+        40,
+        45
+      ],
+      "hits": [
+        {
+          "v": 40,
+          "pre": "…y’all were not strong enough to stay awake with me one ",
+          "hit": "hour",
+          "post": "?…"
+        },
+        {
+          "v": 45,
+          "pre": "…o them, “Sleep on now and take y’all’s rest. Look, the ",
+          "hit": "hour",
+          "post": " has drawn near, and the Son of Man is handed over into…"
+        }
+      ],
+      "total": 2
+    },
+    "house": {
+      "count": 1,
+      "verses": [
+        6
+      ],
+      "hits": [
+        {
+          "v": 6,
+          "pre": "…And while Jesus was in Bethany, in the ",
+          "hit": "house",
+          "post": " of Simon the leprous,…"
+        }
+      ],
+      "total": 1
+    },
+    "kingdom": {
+      "count": 1,
+      "verses": [
+        29
+      ],
+      "hits": [
+        {
+          "v": 29,
+          "pre": "…e until that day when I drink it with y’all new in the ",
+          "hit": "kingdom",
+          "post": " of my Father.”…"
+        }
+      ],
+      "total": 1
+    },
+    "learn": {
+      "count": 11,
+      "verses": [
+        1,
+        8,
+        17,
+        18,
+        19,
+        20,
+        26,
+        35,
+        36,
+        40,
+        45
+      ],
+      "hits": [
+        {
+          "v": 1,
+          "pre": "…d, when Jesus finished all these words, he said to his ",
+          "hit": "learners",
+          "post": ",…"
+        },
+        {
+          "v": 8,
+          "pre": "…But seeing it, the ",
+          "hit": "learners",
+          "post": " were indignant, saying, “What is this loss for?…"
+        },
+        {
+          "v": 17,
+          "pre": "…On the first day of the Unleavened Loaves the ",
+          "hit": "learners",
+          "post": " came to Jesus, saying, “Where do you want us to prepar…"
+        },
+        {
+          "v": 18,
+          "pre": "…is near; at your place I am doing the Passover with my ",
+          "hit": "learners",
+          "post": ".’”…"
+        },
+        {
+          "v": 19,
+          "pre": "…And the ",
+          "hit": "learners",
+          "post": " did as Jesus directed them, and they prepared the Pass…"
+        },
+        {
+          "v": 20,
+          "pre": "…When evening came, he was reclining with the twelve ",
+          "hit": "learners",
+          "post": ".…"
+        },
+        {
+          "v": 26,
+          "pre": "…speaking the blessing, broke it, and giving it to the ",
+          "hit": "learners",
+          "post": " said, “Take, eat; this is my body.”…"
+        },
+        {
+          "v": 35,
+          "pre": "…you, I will certainly not disown you.” So said all the ",
+          "hit": "learners",
+          "post": " too.…"
+        },
+        {
+          "v": 36,
+          "pre": "…a piece of land called Gethsemane, and he says to the ",
+          "hit": "learners",
+          "post": ", “Sit here while I go off over there and pray.”…"
+        },
+        {
+          "v": 40,
+          "pre": "…And he comes to the ",
+          "hit": "learners",
+          "post": " and finds them sleeping, and he says to Peter, “So y’a…"
+        },
+        {
+          "v": 45,
+          "pre": "…Then he comes to the ",
+          "hit": "learners",
+          "post": " and says to them, “Sleep on now and take y’all’s rest.…"
+        }
+      ],
+      "total": 11
+    },
+    "lose": {
+      "count": 1,
+      "verses": [
+        8
+      ],
+      "hits": [
+        {
+          "v": 8,
+          "pre": "…it, the learners were indignant, saying, “What is this ",
+          "hit": "loss",
+          "post": " for?…"
+        }
+      ],
+      "total": 1
+    },
+    "master": {
+      "count": 1,
+      "verses": [
+        22
+      ],
+      "hits": [
+        {
+          "v": 22,
+          "pre": "…ey began, each one, to say to him, “It isn’t I, is it, ",
+          "hit": "Master",
+          "post": "?”…"
+        }
+      ],
+      "total": 1
+    },
+    "memorial": {
+      "count": 1,
+      "verses": [
+        13
+      ],
+      "hits": [
+        {
+          "v": 13,
+          "pre": "…e world, what this woman did will also be spoken, as a ",
+          "hit": "memorial",
+          "post": " of her.”…"
+        }
+      ],
+      "total": 1
+    },
+    "night": {
+      "count": 2,
+      "verses": [
+        31,
+        34
+      ],
+      "hits": [
+        {
+          "v": 31,
+          "pre": "…s to them, “All of y’all will be tripped up in me this ",
+          "hit": "night",
+          "post": ", for it stands written: ‘I will strike the shepherd, a…"
+        },
+        {
+          "v": 34,
+          "pre": "…Jesus said to him, “Amen I tell you that this ",
+          "hit": "night",
+          "post": ", before a rooster crows, you will disown me three time…"
+        }
+      ],
+      "total": 2
+    },
+    "passover": {
+      "count": 4,
+      "verses": [
+        2,
+        17,
+        18,
+        19
+      ],
+      "hits": [
+        {
+          "v": 2,
+          "pre": "…“Y’all know that after two days the ",
+          "hit": "Passover",
+          "post": " comes, and the Son of Man is handed over to be crucifi…"
+        },
+        {
+          "v": 17,
+          "pre": "…g, “Where do you want us to prepare for you to eat the ",
+          "hit": "Passover",
+          "post": "?”…"
+        },
+        {
+          "v": 18,
+          "pre": "…er says: My time is near; at your place I am doing the ",
+          "hit": "Passover",
+          "post": " with my learners.’”…"
+        },
+        {
+          "v": 19,
+          "pre": "…ners did as Jesus directed them, and they prepared the ",
+          "hit": "Passover",
+          "post": ".…"
+        }
+      ],
+      "total": 4
+    },
+    "poor": {
+      "count": 2,
+      "verses": [
+        9,
+        11
+      ],
+      "hits": [
+        {
+          "v": 9,
+          "pre": "…or this could have been sold for much and given to the ",
+          "hit": "poor",
+          "post": ".”…"
+        },
+        {
+          "v": 11,
+          "pre": "…For y’all always have the ",
+          "hit": "poor",
+          "post": " with y’all, but y’all do not always have me.…"
+        }
+      ],
+      "total": 2
+    },
+    "pray": {
+      "count": 5,
+      "verses": [
+        36,
+        39,
+        41,
+        42,
+        44
+      ],
+      "hits": [
+        {
+          "v": 36,
+          "pre": "…the learners, “Sit here while I go off over there and ",
+          "hit": "pray",
+          "post": ".”…"
+        },
+        {
+          "v": 39,
+          "pre": "…And going forward a little, he fell on his face, ",
+          "hit": "praying",
+          "post": " and saying, “My Father, if it is possible, let this cu…"
+        },
+        {
+          "v": 41,
+          "pre": "…Stay awake and ",
+          "hit": "pray",
+          "post": ", so that y’all do not come into testing. The spirit is…"
+        },
+        {
+          "v": 42,
+          "pre": "…Again, a second time, he went off and ",
+          "hit": "prayed",
+          "post": ", saying, “My Father, if this cannot pass unless I drin…"
+        },
+        {
+          "v": 44,
+          "pre": "…And leaving them, he went off again and ",
+          "hit": "prayed",
+          "post": " a third time, saying the same word again.…"
+        }
+      ],
+      "total": 5
+    },
+    "proclaim": {
+      "count": 1,
+      "verses": [
+        13
+      ],
+      "hits": [
+        {
+          "v": 13,
+          "pre": "…Amen I tell y’all, wherever this good-news is ",
+          "hit": "proclaimed",
+          "post": " in the whole world, what this woman did will also be s…"
+        }
+      ],
+      "total": 1
+    },
+    "rabbi": {
+      "count": 1,
+      "verses": [
+        25
+      ],
+      "hits": [
+        {
+          "v": 25,
+          "pre": "…nding him over, answered and said, “It isn’t I, is it, ",
+          "hit": "Rabbi",
+          "post": "?” He says to him, “You said it.”…"
+        }
+      ],
+      "total": 1
+    },
+    "raise": {
+      "count": 2,
+      "verses": [
+        32,
+        46
+      ],
+      "hits": [
+        {
+          "v": 32,
+          "pre": "…But after I am ",
+          "hit": "raised",
+          "post": ", I will go ahead of y’all into the Galilee.”…"
+        },
+        {
+          "v": 46,
+          "pre": "",
+          "hit": "Get up",
+          "post": ", let’s go. Look, the one handing me over has drawn nea…"
+        }
+      ],
+      "total": 2
+    },
+    "ready": {
+      "count": 2,
+      "verses": [
+        17,
+        19
+      ],
+      "hits": [
+        {
+          "v": 17,
+          "pre": "…arners came to Jesus, saying, “Where do you want us to ",
+          "hit": "prepare",
+          "post": " for you to eat the Passover?”…"
+        },
+        {
+          "v": 19,
+          "pre": "…And the learners did as Jesus directed them, and they ",
+          "hit": "prepared",
+          "post": " the Passover.…"
+        }
+      ],
+      "total": 2
+    },
+    "release": {
+      "count": 2,
+      "verses": [
+        28,
+        44
+      ],
+      "hits": [
+        {
+          "v": 28,
+          "pre": "…e covenant, which is being poured out for many for the ",
+          "hit": "release",
+          "post": " of sins.…"
+        },
+        {
+          "v": 44,
+          "pre": "…And ",
+          "hit": "leaving",
+          "post": " them, he went off again and prayed a third time, sayin…"
+        }
+      ],
+      "total": 2
+    },
+    "rest": {
+      "count": 1,
+      "verses": [
+        45
+      ],
+      "hits": [
+        {
+          "v": 45,
+          "pre": "…rners and says to them, “Sleep on now and take y’all’s ",
+          "hit": "rest",
+          "post": ". Look, the hour has drawn near, and the Son of Man is…"
+        }
+      ],
+      "total": 1
+    },
+    "seek": {
+      "count": 1,
+      "verses": [
+        16
+      ],
+      "hits": [
+        {
+          "v": 16,
+          "pre": "…And from then he was ",
+          "hit": "seeking",
+          "post": " a good time to hand him over.…"
+        }
+      ],
+      "total": 1
+    },
+    "shepherd": {
+      "count": 2,
+      "verses": [
+        31
+      ],
+      "hits": [
+        {
+          "v": 31,
+          "pre": "…this night, for it stands written: ‘I will strike the ",
+          "hit": "shepherd",
+          "post": ", and the sheep of the flock will be scattered.’ (Zech…"
+        },
+        {
+          "v": 31,
+          "pre": "…t stands written: ‘I will strike the shepherd, and the ",
+          "hit": "sheep",
+          "post": " of the flock will be scattered.’ (Zech 13:7)…"
+        }
+      ],
+      "total": 2
+    },
+    "sin": {
+      "count": 2,
+      "verses": [
+        28,
+        45
+      ],
+      "hits": [
+        {
+          "v": 28,
+          "pre": "…which is being poured out for many for the release of ",
+          "hit": "sins",
+          "post": ".…"
+        },
+        {
+          "v": 45,
+          "pre": "…r, and the Son of Man is handed over into the hands of ",
+          "hit": "sinners",
+          "post": ".…"
+        }
+      ],
+      "total": 2
+    },
+    "skandalon": {
+      "count": 3,
+      "verses": [
+        31,
+        33
+      ],
+      "hits": [
+        {
+          "v": 31,
+          "pre": "…Then Jesus says to them, “All of y’all will be ",
+          "hit": "tripped up",
+          "post": " in me this night, for it stands written: ‘I will strik…"
+        },
+        {
+          "v": 33,
+          "pre": "…But Peter answered and said to him, “If all will be ",
+          "hit": "tripped up",
+          "post": " in you, I will never be tripped up.”…"
+        },
+        {
+          "v": 33,
+          "pre": "…But Peter answered and said to him, “If all will be ",
+          "hit": "tripped up",
+          "post": " in you, I will never be tripped up.”…"
+        }
+      ],
+      "total": 3
+    },
+    "sleep": {
+      "count": 3,
+      "verses": [
+        40,
+        43,
+        45
+      ],
+      "hits": [
+        {
+          "v": 40,
+          "pre": "…And he comes to the learners and finds them ",
+          "hit": "sleeping",
+          "post": ", and he says to Peter, “So y’all were not strong enoug…"
+        },
+        {
+          "v": 43,
+          "pre": "…And coming again, he found them ",
+          "hit": "sleeping",
+          "post": ", for their eyes were heavy.…"
+        },
+        {
+          "v": 45,
+          "pre": "…Then he comes to the learners and says to them, “",
+          "hit": "Sleep",
+          "post": " on now and take y’all’s rest. Look, the hour has drawn…"
+        }
+      ],
+      "total": 3
+    },
+    "son-of-man": {
+      "count": 4,
+      "verses": [
+        2,
+        24,
+        45
+      ],
+      "hits": [
+        {
+          "v": 2,
+          "pre": "…Y’all know that after two days the Passover comes, and ",
+          "hit": "the Son of Man",
+          "post": " is handed over to be crucified.”…"
+        },
+        {
+          "v": 24,
+          "pre": "",
+          "hit": "The Son of Man",
+          "post": " is going away just as it stands written about him, but…"
+        },
+        {
+          "v": 24,
+          "pre": "…ds written about him, but woe to that man through whom ",
+          "hit": "the Son of Man",
+          "post": " is handed over! It would have been good for him if tha…"
+        },
+        {
+          "v": 45,
+          "pre": "…take y’all’s rest. Look, the hour has drawn near, and ",
+          "hit": "the Son of Man",
+          "post": " is handed over into the hands of sinners.…"
+        }
+      ],
+      "total": 4
+    },
+    "spirit": {
+      "count": 1,
+      "verses": [
+        41
+      ],
+      "hits": [
+        {
+          "v": 41,
+          "pre": "…and pray, so that y’all do not come into testing. The ",
+          "hit": "spirit",
+          "post": " is eager, but the flesh is weak.”…"
+        }
+      ],
+      "total": 1
+    },
+    "stay-awake": {
+      "count": 3,
+      "verses": [
+        38,
+        40,
+        41
+      ],
+      "hits": [
+        {
+          "v": 38,
+          "pre": "…rieved all round, to the point of death; stay here and ",
+          "hit": "stay awake",
+          "post": " with me.”…"
+        },
+        {
+          "v": 40,
+          "pre": "…he says to Peter, “So y’all were not strong enough to ",
+          "hit": "stay awake",
+          "post": " with me one hour?…"
+        },
+        {
+          "v": 41,
+          "pre": "",
+          "hit": "Stay awake",
+          "post": " and pray, so that y’all do not come into testing. The…"
+        }
+      ],
+      "total": 3
+    },
+    "strike": {
+      "count": 1,
+      "verses": [
+        31
+      ],
+      "hits": [
+        {
+          "v": 31,
+          "pre": "…ed up in me this night, for it stands written: ‘I will ",
+          "hit": "strike",
+          "post": " the shepherd, and the sheep of the flock will be scatt…"
+        }
+      ],
+      "total": 1
+    },
+    "take-hold": {
+      "count": 1,
+      "verses": [
+        4
+      ],
+      "hits": [
+        {
+          "v": 4,
+          "pre": "…and they plotted together so that they might ",
+          "hit": "take hold of",
+          "post": " Jesus by cunning and kill him.…"
+        }
+      ],
+      "total": 1
+    },
+    "test": {
+      "count": 1,
+      "verses": [
+        41
+      ],
+      "hits": [
+        {
+          "v": 41,
+          "pre": "…Stay awake and pray, so that y’all do not come into ",
+          "hit": "testing",
+          "post": ". The spirit is eager, but the flesh is weak.”…"
+        }
+      ],
+      "total": 1
+    },
+    "throw": {
+      "count": 1,
+      "verses": [
+        12
+      ],
+      "hits": [
+        {
+          "v": 12,
+          "pre": "…For in ",
+          "hit": "putting",
+          "post": " this ointment on my body, she has done it to dress me…"
+        }
+      ],
+      "total": 1
+    },
+    "time": {
+      "count": 2,
+      "verses": [
+        16,
+        18
+      ],
+      "hits": [
+        {
+          "v": 16,
+          "pre": "…And from then he was seeking a good ",
+          "hit": "time",
+          "post": " to hand him over.…"
+        },
+        {
+          "v": 18,
+          "pre": "…ity to so-and-so and say to him, ‘The teacher says: My ",
+          "hit": "time",
+          "post": " is near; at your place I am doing the Passover with my…"
+        }
+      ],
+      "total": 2
+    },
+    "will": {
+      "count": 4,
+      "verses": [
+        15,
+        17,
+        39,
+        42
+      ],
+      "hits": [
+        {
+          "v": 15,
+          "pre": "…said, “What are y’all ",
+          "hit": "willing",
+          "post": " to give me, and I will hand him over to y’all?” And th…"
+        },
+        {
+          "v": 17,
+          "pre": "…aves the learners came to Jesus, saying, “Where do you ",
+          "hit": "want",
+          "post": " us to prepare for you to eat the Passover?”…"
+        },
+        {
+          "v": 39,
+          "pre": "…t is possible, let this cup pass from me. Yet not as I ",
+          "hit": "will",
+          "post": ", but as you.”…"
+        },
+        {
+          "v": 42,
+          "pre": "…ather, if this cannot pass unless I drink it, let your ",
+          "hit": "will",
+          "post": " come to be.”…"
+        }
+      ],
+      "total": 4
+    }
   }
 }

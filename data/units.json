@@ -1958,7 +1958,155 @@
       "passage": "Matthew 26:1–46",
       "title": "The Cup",
       "movement": 3,
-      "built": false
+      "built": true,
+      "roots": {
+        "finished": {
+          "color": "#b1481f",
+          "translit": "teleō",
+          "gloss": "finish, complete",
+          "example": "when Jesus finished all these words",
+          "echo": "Matt 7:28; 11:1; 13:53; 19:1 — the line that closes each long speech; this fifth and last time the word ‘all’ is added"
+        },
+        "all": {
+          "color": "#3d6b4a",
+          "translit": "pas",
+          "gloss": "all, every",
+          "example": "Drink from it, all of y’all"
+        },
+        "passover": {
+          "color": "#1f6e7a",
+          "translit": "pascha",
+          "gloss": "Passover, the feast and the lamb eaten at it",
+          "example": "after two days the Passover comes",
+          "echo": "Exod 12:1–14 — the night Israel got out of Egypt: a lamb, unleavened bread, blood on the door, a meal eaten ready to leave"
+        },
+        "take-hold": {
+          "color": "#9c5a1e",
+          "translit": "krateō",
+          "gloss": "take hold of, seize",
+          "example": "take hold of Jesus by cunning",
+          "echo": "Matt 14:3 — Herod took hold of John; the word comes back at the arrest (26:48, 50)"
+        },
+        "heavy": {
+          "color": "#2f4f7a",
+          "translit": "barytimos · bareō",
+          "gloss": "heavy; heavy in price, weighed down",
+          "example": "heavy-priced ointment"
+        },
+        "poor": {
+          "color": "#a67c1e",
+          "translit": "ptōchos",
+          "gloss": "poor",
+          "example": "you always have the poor"
+        },
+        "deeds": {
+          "color": "#1e7a5c",
+          "translit": "ergon · ergazomai",
+          "gloss": "deed, work; to work",
+          "example": "she has worked a good deed on me"
+        },
+        "proclaim": {
+          "color": "#005847",
+          "translit": "kēryssō",
+          "gloss": "proclaim, announce",
+          "example": "wherever this good-news is proclaimed"
+        },
+        "memorial": {
+          "color": "#006494",
+          "translit": "mnēmosynon",
+          "gloss": "memorial, something that keeps a person remembered",
+          "example": "as a memorial of her"
+        },
+        "will": {
+          "color": "#5a5a9c",
+          "translit": "thelō · thelēma",
+          "gloss": "want, will",
+          "example": "let your will come to be"
+        },
+        "time": {
+          "color": "#a24860",
+          "translit": "kairos · eukairia",
+          "gloss": "time, the right moment",
+          "example": "My time is near"
+        },
+        "draw-near": {
+          "color": "#00807c",
+          "translit": "engys · engizō",
+          "gloss": "near; draw near",
+          "example": "the hour has drawn near"
+        },
+        "master": {
+          "color": "#007da2",
+          "translit": "kyrios",
+          "gloss": "master, lord",
+          "example": "It isn’t I, is it, Master?"
+        },
+        "rabbi": {
+          "color": "#557f44",
+          "translit": "rhabbi",
+          "gloss": "rabbi, a title of honour for a teacher",
+          "example": "It isn’t I, is it, Rabbi?"
+        },
+        "covenant": {
+          "color": "#aa5a88",
+          "translit": "diathēkē",
+          "gloss": "covenant, a binding agreement",
+          "example": "my blood of the covenant"
+        },
+        "night": {
+          "color": "#a66566",
+          "translit": "nyx",
+          "gloss": "night",
+          "example": "in me this night"
+        },
+        "strike": {
+          "color": "#827b4a",
+          "translit": "patassō",
+          "gloss": "strike, strike down",
+          "example": "I will strike the shepherd"
+        },
+        "disown": {
+          "color": "#8b6cae",
+          "translit": "aparneomai",
+          "gloss": "disown, deny any tie with",
+          "example": "you will disown me three times",
+          "echo": "Matt 10:33; 16:24 — whoever disowns Jesus before people; a follower is to disown himself. Peter disowns the other one"
+        },
+        "pray": {
+          "color": "#b06a51",
+          "translit": "proseuchomai",
+          "gloss": "pray",
+          "example": "while I go off over there and pray"
+        },
+        "grieved-round": {
+          "color": "#0091a1",
+          "translit": "perilypos",
+          "gloss": "grieved on every side, deeply grieved",
+          "example": "My life is grieved all round"
+        },
+        "sleep": {
+          "color": "#f82048",
+          "translit": "katheudō",
+          "gloss": "sleep",
+          "example": "finds them sleeping",
+          "echo": "Matt 25:5, 13 — all ten young women nodded off and slept, and the lesson was ‘stay awake’"
+        },
+        "hour": {
+          "color": "#604828",
+          "translit": "hōra",
+          "gloss": "hour",
+          "example": "stay awake with me one hour"
+        },
+        "flesh": {
+          "color": "#a000a8",
+          "translit": "sarx",
+          "gloss": "flesh, the body in its frailty",
+          "example": "the flesh is weak"
+        }
+      },
+      "contract": "0.39.0",
+      "discourse": false,
+      "descriptor": "a plot, a jar of ointment, a supper and a night of prayer"
     },
     {
       "n": 27,
