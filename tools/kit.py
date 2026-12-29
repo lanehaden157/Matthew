@@ -4,6 +4,7 @@
     python tools/kit.py range 20:1-16 [--source chrysostom,catena] [--cap 28] [--out FILE]
     python tools/kit.py bible MAR 10:17-31        # WEB text; --lxx for Brenton's LXX English
     python tools/kit.py greek 20:1-16             # SBLGNT per verse + lemma(morph) list
+    python tools/kit.py greek 20:1-16 --text      # the verses only, no lemma(morph) lines
     python tools/kit.py calls NN                  # the Calls for Lane section of work/NN/calls.md
 
 Verse ranges: C:V, C:V-V, C:V-C:V. Book codes are the WEB's (GEN EXO ... ISA JER
@@ -28,6 +29,7 @@ if not SEC.exists():   # inside a worktree without the copy: use the main checko
             break
 CAP_KB = 28          # range output (shell output stops near 30k characters)
 PARTS_KB = 80        # comfortably opened with Read
+FLAGS = ("--lxx", "--text")   # options that take no value
 COMMENTARIES = ["constable", "france", "davies-allison", "chrysostom", "catena", "ellicott"]
 CORE = ["constable", "france", "davies-allison"]   # read whole; the rest by range
 
@@ -137,7 +139,7 @@ def cmd_calls(n):
     print(m.group(0).strip() if m else "no Calls for Lane section")
 
 
-def cmd_greek(r):
+def cmd_greek(r, text_only=False):
     words = {}
     for line in (ROOT / "Matthew-words.tsv").read_text("utf-8").splitlines()[1:]:
         f = line.split("\t")
@@ -148,13 +150,14 @@ def cmd_greek(r):
         m = re.match(r"Matt (\d+):(\d+)\t", line)
         if m and r[0] <= v(int(m.group(1)), int(m.group(2))) <= r[1]:
             print(line)
-            print("   " + " ".join(words.get(f"Matt.{m.group(1)}.{m.group(2)}", [])))
+            if not text_only:
+                print("   " + " ".join(words.get(f"Matt.{m.group(1)}.{m.group(2)}", [])))
 
 
 def main(a):
     if not a:
         sys.exit(__doc__)
-    opt = {a[i]: a[i + 1] for i in range(len(a) - 1) if a[i].startswith("--") and a[i] != "--lxx"}
+    opt = {a[i]: a[i + 1] for i in range(len(a) - 1) if a[i].startswith("--") and a[i] not in FLAGS}
     pos = [x for i, x in enumerate(a) if not x.startswith("--") and not (i and a[i - 1] in opt)]
     cap = int(opt.get("--cap", PARTS_KB if a[0] == "parts" else CAP_KB))
     c = pos[0]
@@ -166,7 +169,7 @@ def main(a):
     elif c == "bible":
         cmd_bible(pos[1], rng(pos[2]), "--lxx" in a)
     elif c == "greek":
-        cmd_greek(rng(pos[1]))
+        cmd_greek(rng(pos[1]), "--text" in a)
     elif c == "calls":
         cmd_calls(int(pos[1]))
     else:

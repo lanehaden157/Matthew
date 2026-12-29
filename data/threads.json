@@ -3280,7 +3280,7 @@
     {
       "id": "grieve",
       "root": "grieve",
-      "translit": "lypeō",
+      "translit": "lypeō · perilypos",
       "gloss": "grieve, be sorrowful",
       "color": "#385000",
       "status": "open",
@@ -3293,7 +3293,7 @@
         {
           "unit": 14,
           "ref": "14:9",
-          "note": "the king was grieved: Herod’s sorrow, the first of six"
+          "note": "the king was grieved: Herod’s sorrow, the first of seven"
         },
         {
           "unit": 17,
@@ -3312,8 +3312,8 @@
         },
         {
           "unit": 26,
-          "ref": "26:22, 37",
-          "note": "First the twelve are grieved, then Jesus."
+          "ref": "26:22, 37, 38",
+          "note": "First the twelve are grieved, then Jesus, whose life is grieved all round."
         }
       ],
       "note": "Promoted at the unit-14 port (2026-10-01): lypeō. Herod is grieved at 14:9; the last is Jesus in Gethsemane (26:37). Ahead: 17:23, 18:31, 19:22, 26:22, 26:37."

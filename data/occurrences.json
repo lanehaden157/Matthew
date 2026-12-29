@@ -21786,10 +21786,11 @@
       "total": 1
     },
     "grieve": {
-      "count": 2,
+      "count": 3,
       "verses": [
         22,
-        37
+        37,
+        38
       ],
       "hits": [
         {
@@ -21803,16 +21804,7 @@
           "pre": "…long Peter and the two sons of Zebedee, he began to be ",
           "hit": "grieved",
           "post": " and distressed.…"
-        }
-      ],
-      "total": 2
-    },
-    "grieved-round": {
-      "count": 1,
-      "verses": [
-        38
-      ],
-      "hits": [
+        },
         {
           "v": 38,
           "pre": "…Then he says to them, “My life is ",
@@ -21820,7 +21812,7 @@
           "post": ", to the point of death; stay here and stay awake with…"
         }
       ],
-      "total": 1
+      "total": 3
     },
     "hand-over": {
       "count": 9,

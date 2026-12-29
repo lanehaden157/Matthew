@@ -115,7 +115,7 @@ Generated from `data/threads.json` (version 1). 117 threads, 117 open.
 | `completion-of-age` | synteleia tou aiōnos | "the completion of the age" | 13 (13:39) | 13 (13:40, 49) · 24 (24:3) |
 | `rich` | ploutos · plousios | riches; rich | 13 (13:22) | 19 (19:23) |
 | `understand` | syniēmi · synetos · asynetos | understand — literally 'throw together' | 13 (13:13) | 13 (13:13–15, 19, 23, 51) · 16 (16:12) · 17 (17:13) |
-| `grieve` | lypeō | grieve, be sorrowful | 14 (14:9) | 14 (14:9) · 17 (17:23) · 18 (18:31) · 19 (19:22) · 26 (26:22, 37) |
+| `grieve` | lypeō · perilypos | grieve, be sorrowful | 14 (14:9) | 14 (14:9) · 17 (17:23) · 18 (18:31) · 19 (19:22) · 26 (26:22, 37, 38) |
 | `send-away` | apolyō | send away, release, divorce | 14 (14:15) | 14 (14:15, 22–23) · 15 (15:23, 32, 39) · 18 (18:27) · 19 (19:3–9) |
 | `waver` | distazō | waver, doubt | 14 (14:31) | 14 (14:31) |
 | `blood` | haima | blood | 16 (16:17) | 23 (23:30) · 26 (26:28) |

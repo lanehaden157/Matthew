@@ -48,7 +48,7 @@ Native script: `Matthew-words.tsv` and `MatthewSBLGNT.txt` carry Greek letters. 
 | generation | genea | generation | one colour, two senses: 1:17 count, 11:16 moral |
 | gentle | praus | **gentle** (not "meek") | may drift by context (Lane) |
 | good-news | euangelion | **good-news**, hyphenated | one Greek word; "gospel" isn't used |
-| grieve | lypeō | grieved | |
+| grieve | lypeō · perilypos | grieved | perilypos (26:38): "grieved all round" |
 | hand-over | paradidōmi | hand over | |
 | harvest | therismos · theristēs · therizō | harvest; reapers; reap | |
 | heart | kardia | heart | |

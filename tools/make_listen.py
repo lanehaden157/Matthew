@@ -46,10 +46,10 @@ def main():
         body = (f'<p><a href="index.html">All units</a></p><h1>Matthew, unit {n}</h1>\n'
                 + section("Briefing", paras(b))
                 + ("\n" + section("Verse by verse", paras(v)) if v.exists() else ""))
-        (OUT / f"unit-{nn}.html").write_text(page(f"Matthew unit {n}: listen", body), "utf-8")
+        (OUT / f"unit-{nn}.html").write_text(page(f"Matthew unit {n}: listen", body), "utf-8", newline="\n")
         links.append(f'<li><a href="unit-{nn}.html">Unit {n}</a></li>')
     idx = '<h1>Matthew: listen</h1>\n<ul>\n' + "\n".join(links) + "\n</ul>"
-    (OUT / "index.html").write_text(page("Matthew: listen", idx), "utf-8")
+    (OUT / "index.html").write_text(page("Matthew: listen", idx), "utf-8", newline="\n")
     print(f"listen/: {len(links)} unit page(s)")
 
 
