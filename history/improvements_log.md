@@ -999,3 +999,5 @@
 - 2026-12-23 (unit 25): `corpus/lxx/word.tf` went missing (gitignored), so every `biblecore lxx` call failed. Restored by copying it from `../Leviticus v2/corpus/lxx/` (same dataset, other .tf sizes identical). Check it first if LXX lookups break.
 - 2026-12-23 (unit 25): the retrofit `add` op nests a second span when the same word appears twice in one verse (9:15, 5:19). Use a `text` op for such verses.
 - 2026-12-23 (unit 25): Tobit is unknown to the core's reference parser; a box citing only Tobit fails, so the Tobit box carries an Isa 58:7 ref too. Kyrios in verse text stays "Master" (translation-choices rules out "Lord"), even where a call says "Lord".
+- 2026-12-28 (unit 26): audit shows 1 gap, `mikros` at 26:39. The thread note says the adverb there stays untagged, and audit has no waiver, so either tag it or teach core an exception.
+- 2026-12-28 (unit 26): the LXX corpus files the adverb `autou` ("here", Gen 22:5) under `autos`, so a check can't expect `autou`; check the verb instead.
