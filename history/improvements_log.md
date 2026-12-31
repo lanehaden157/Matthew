@@ -1001,3 +1001,5 @@
 - 2026-12-23 (unit 25): Tobit is unknown to the core's reference parser; a box citing only Tobit fails, so the Tobit box carries an Isa 58:7 ref too. Kyrios in verse text stays "Master" (translation-choices rules out "Lord"), even where a call says "Lord".
 - 2026-12-28 (unit 26): audit shows 1 gap, `mikros` at 26:39. The thread note says the adverb there stays untagged, and audit has no waiver, so either tag it or teach core an exception.
 - 2026-12-28 (unit 26): the LXX corpus files the adverb `autou` ("here", Gen 22:5) under `autos`, so a check can't expect `autou`; check the verb instead.
+- 2026-12-30 (unit 27): `data/threads.json` still had rows under the old chapter-per-unit numbering; they leaked onto the page and made `apply-delta` skip new rows ("already has a payoff"). Chapter 27 rows are now unit 28, chapter 28 rows unit 29.
+- 2026-12-30 (unit 27): unit 27's source still carries the `disown` entry in `promote[]`; move it to `payoffs` before any re-port ("already a thread").
