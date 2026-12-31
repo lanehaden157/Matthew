@@ -2108,7 +2108,105 @@
       "passage": "Matthew 26:47–75",
       "title": "The Night of Betrayal",
       "movement": 3,
-      "built": false
+      "built": true,
+      "roots": {
+        "with": {
+          "color": "#b1481f",
+          "translit": "meta",
+          "gloss": "with",
+          "example": "You too were with Jesus the Galilean",
+          "echo": "Matt 1:23; 26:38, 40; 28:20 — God with us; stay awake with me; I am with you. Here a man who was asked to be with him says he never was"
+        },
+        "sword": {
+          "color": "#8c6d1f",
+          "translit": "machaira",
+          "gloss": "sword, long knife",
+          "example": "Return your sword into its place"
+        },
+        "take-hold": {
+          "color": "#55642f",
+          "translit": "krateō",
+          "gloss": "take hold of, seize",
+          "example": "Whomever I kiss, that is him; take hold of him"
+        },
+        "kiss": {
+          "color": "#3d6b4a",
+          "translit": "phileō · kataphileō",
+          "gloss": "kiss, show affection",
+          "example": "and kissed him"
+        },
+        "friend": {
+          "color": "#7a3f5c",
+          "translit": "hetairos",
+          "gloss": "companion; a cool ‘friend’",
+          "example": "Friend, do what you came for",
+          "echo": "Matt 20:13; 22:12 — in Matthew it is said only to people in the wrong"
+        },
+        "strike": {
+          "color": "#9c5a1e",
+          "translit": "patassō",
+          "gloss": "strike, strike down",
+          "example": "striking the slave of the chief priest"
+        },
+        "bandit": {
+          "color": "#2f4f7a",
+          "translit": "lēstēs",
+          "gloss": "bandit, violent robber",
+          "example": "As against a bandit"
+        },
+        "sit": {
+          "color": "#a67c1e",
+          "translit": "kathēmai",
+          "gloss": "sit",
+          "example": "Now Peter was sitting outside"
+        },
+        "end": {
+          "color": "#1e7a5c",
+          "translit": "telos",
+          "gloss": "end, outcome",
+          "example": "to see the end",
+          "echo": "Matt 10:22; 24:13 — the one who endures to the end will be saved"
+        },
+        "witness": {
+          "color": "#5c3f7a",
+          "translit": "martys · pseudomartys",
+          "gloss": "witness; one who testifies",
+          "example": "many false witnesses came forward"
+        },
+        "torn-down": {
+          "color": "#006494",
+          "translit": "katalyō",
+          "gloss": "tear down, demolish",
+          "example": "I am able to tear down the temple of God"
+        },
+        "oath": {
+          "color": "#5a5a9c",
+          "translit": "horkos · exorkizō",
+          "gloss": "oath; put someone under oath",
+          "example": "I put you on oath by the living God"
+        },
+        "living": {
+          "color": "#7f5482",
+          "translit": "zaō",
+          "gloss": "live, be alive",
+          "example": "the living God"
+        },
+        "right": {
+          "color": "#945042",
+          "translit": "dexios",
+          "gloss": "right, the right hand",
+          "example": "at the right hand of Power"
+        },
+        "swear": {
+          "color": "#a24860",
+          "translit": "omnyō",
+          "gloss": "swear an oath",
+          "example": "to call down curses and to swear"
+        }
+      },
+      "contract": "0.39.0",
+      "discourse": false,
+      "descriptor": "an arrest, a hearing and a courtyard"
     },
     {
       "n": 28,

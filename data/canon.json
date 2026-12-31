@@ -3752,6 +3752,214 @@
       "unit": 26,
       "note": "",
       "source": "echo"
+    },
+    {
+      "from": "Matt 26:47",
+      "to": "Matt 1:23",
+      "kind": "echo",
+      "unit": 27,
+      "note": "root with",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 26:47",
+      "to": "Matt 26:38",
+      "kind": "echo",
+      "unit": 27,
+      "note": "root with",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 26:47",
+      "to": "Matt 26:40",
+      "kind": "echo",
+      "unit": 27,
+      "note": "root with",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 26:47",
+      "to": "Matt 28:20",
+      "kind": "echo",
+      "unit": 27,
+      "note": "root with",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 26:49",
+      "to": "2 Sam 20:9–10",
+      "kind": "echo",
+      "unit": 27,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 26:49",
+      "to": "Gen 33:4",
+      "kind": "echo",
+      "unit": 27,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 26:50",
+      "to": "Gen 22:6–12",
+      "kind": "echo",
+      "unit": 27,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 26:50",
+      "to": "Matt 20:13",
+      "kind": "echo",
+      "unit": 27,
+      "note": "root friend",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 26:50",
+      "to": "Matt 22:12",
+      "kind": "echo",
+      "unit": 27,
+      "note": "root friend",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 26:53",
+      "to": "2 Kgs 6:13–22",
+      "kind": "echo",
+      "unit": 27,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 26:58",
+      "to": "Gen 21:16",
+      "kind": "echo",
+      "unit": 27,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 26:58",
+      "to": "Jonah 4:5",
+      "kind": "echo",
+      "unit": 27,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 26:58",
+      "to": "Matt 10:22",
+      "kind": "echo",
+      "unit": 27,
+      "note": "root end",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 26:58",
+      "to": "Matt 24:13",
+      "kind": "echo",
+      "unit": 27,
+      "note": "root end",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 26:61",
+      "to": "2 Sam 7:13",
+      "kind": "allusion",
+      "unit": 27,
+      "note": "",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 26:61",
+      "to": "Jer 26:7",
+      "kind": "echo",
+      "unit": 27,
+      "note": "",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 26:63",
+      "to": "Matt 4:3",
+      "kind": "echo",
+      "unit": 27,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 26:63",
+      "to": "Matt 4:6",
+      "kind": "echo",
+      "unit": 27,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 26:64",
+      "to": "Dan 7:13",
+      "kind": "quotation",
+      "unit": 27,
+      "note": "",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 26:64",
+      "to": "Ps 110:1",
+      "kind": "quotation",
+      "unit": 27,
+      "note": "",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 26:65",
+      "to": "Lev 21:10",
+      "kind": "echo",
+      "unit": 27,
+      "note": "",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 26:67",
+      "to": "Matt 5:39",
+      "kind": "echo",
+      "unit": 27,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 26:68",
+      "to": "1 Kgs 22:15–28",
+      "kind": "story",
+      "unit": 27,
+      "note": "Micaiah, put on oath",
+      "source": "story"
+    },
+    {
+      "from": "Matt 26:72",
+      "to": "Matt 5:34–37",
+      "kind": "echo",
+      "unit": 27,
+      "note": "",
+      "source": "echo"
+    },
+    {
+      "from": "Matt 26:75",
+      "to": "Isa 22:4",
+      "kind": "echo",
+      "unit": 27,
+      "note": "",
+      "source": "meta"
+    },
+    {
+      "from": "Matt 26:75",
+      "to": "Matt 16:13–24",
+      "kind": "reuse",
+      "unit": 27,
+      "note": "Peter’s confession at Caesarea Philippi",
+      "source": "story"
     }
   ],
   "typescenes": [

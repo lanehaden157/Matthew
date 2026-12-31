@@ -221,7 +221,8 @@
     },
     {"unit": "unit-09", "from": "as long as the bridegroom is with them, can they? But days will come when the bridegroom is torn away", "to": "as long as the <span class=\"r\" data-root=\"bridegroom\" data-w=\"01091519\">bridegroom</span> is with them, can they? But days will come when the <span class=\"r\" data-root=\"bridegroom\" data-w=\"01091528\">bridegroom</span> is torn away"},
     {"unit": "unit-05", "from": "one of the least of these <span class=\"r\" data-root=\"command\"", "to": "one of the <span class=\"r\" data-root=\"least\" data-w=\"01051910\">least</span> of these <span class=\"r\" data-root=\"command\""},
-    {"unit": "unit-05", "from": "data-w=\"01051917\">called</span> least in the", "to": "data-w=\"01051917\">called</span> <span class=\"r\" data-root=\"least\" data-w=\"01051916\">least</span> in the"}
+    {"unit": "unit-05", "from": "data-w=\"01051917\">called</span> least in the", "to": "data-w=\"01051917\">called</span> <span class=\"r\" data-root=\"least\" data-w=\"01051916\">least</span> in the"},
+    {"unit": "unit-10", "from": "and whoever disowns me before the people, I too will disown him before", "to": "and whoever <span class=\"r\" data-root=\"disown\" data-w=\"01103304\">disowns</span> me before the people, I too will <span class=\"r\" data-root=\"disown\" data-w=\"01103309\">disown</span> him before"}
   ],
   "add": [
     {"unit": "unit-05", "verse": 43, "root": "love", "text": "love", "w": "01054304", "why": "Agapēseis 5:43"},

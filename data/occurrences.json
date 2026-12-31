@@ -5994,6 +5994,27 @@
       ],
       "total": 1
     },
+    "disown": {
+      "count": 2,
+      "verses": [
+        33
+      ],
+      "hits": [
+        {
+          "v": 33,
+          "pre": "…and whoever ",
+          "hit": "disowns",
+          "post": " me before the people, I too will disown him before my…"
+        },
+        {
+          "v": 33,
+          "pre": "…and whoever ",
+          "hit": "disown",
+          "post": "s me before the people, I too will disown him before my…"
+        }
+      ],
+      "total": 2
+    },
     "enemy": {
       "count": 1,
       "verses": [
@@ -22631,6 +22652,762 @@
           "pre": "…ather, if this cannot pass unless I drink it, let your ",
           "hit": "will",
           "post": " come to be.”…"
+        }
+      ],
+      "total": 4
+    }
+  },
+  "unit-27": {
+    "acts-of-power": {
+      "count": 1,
+      "verses": [
+        64
+      ],
+      "hits": [
+        {
+          "v": 64,
+          "pre": "…l will see the Son of Man sitting at the right hand of ",
+          "hit": "Power",
+          "post": " and coming on the clouds of the sky.” (Ps 110:1) (Dan…"
+        }
+      ],
+      "total": 1
+    },
+    "anointed": {
+      "count": 2,
+      "verses": [
+        63,
+        68
+      ],
+      "hits": [
+        {
+          "v": 63,
+          "pre": "…ath by the living God, that you tell us if you are the ",
+          "hit": "Anointed One",
+          "post": ", the Son of God.”…"
+        },
+        {
+          "v": 68,
+          "pre": "…saying, “Prophesy to us, ",
+          "hit": "Anointed One",
+          "post": "! Who is it that hit you?”…"
+        }
+      ],
+      "total": 2
+    },
+    "bandit": {
+      "count": 1,
+      "verses": [
+        55
+      ],
+      "hits": [
+        {
+          "v": 55,
+          "pre": "…In that hour Jesus said to the crowds, “As against a ",
+          "hit": "bandit",
+          "post": " have y’all come out with swords and clubs to seize me?…"
+        }
+      ],
+      "total": 1
+    },
+    "build": {
+      "count": 1,
+      "verses": [
+        61
+      ],
+      "hits": [
+        {
+          "v": 61,
+          "pre": "…e to tear down the temple of God and within three days ",
+          "hit": "build",
+          "post": " it.’”…"
+        }
+      ],
+      "total": 1
+    },
+    "defame": {
+      "count": 2,
+      "verses": [
+        65
+      ],
+      "hits": [
+        {
+          "v": 65,
+          "pre": "…en the chief priest tore his garments, saying, “He has ",
+          "hit": "defamed",
+          "post": "! What further need do we have of witnesses? Look, now…"
+        },
+        {
+          "v": 65,
+          "pre": "…o we have of witnesses? Look, now y’all have heard the ",
+          "hit": "defaming",
+          "post": ".…"
+        }
+      ],
+      "total": 2
+    },
+    "disown": {
+      "count": 3,
+      "verses": [
+        70,
+        72,
+        75
+      ],
+      "hits": [
+        {
+          "v": 70,
+          "pre": "…But he ",
+          "hit": "disowned",
+          "post": " it before them all, saying, “I do not know what you ar…"
+        },
+        {
+          "v": 72,
+          "pre": "…And again he ",
+          "hit": "disowned",
+          "post": " it, with an oath: “I do not know the man.”…"
+        },
+        {
+          "v": 75,
+          "pre": "…Jesus, who had said, “Before a rooster crows, you will ",
+          "hit": "disown",
+          "post": " me three times.” And going outside he wept bitterly.…"
+        }
+      ],
+      "total": 3
+    },
+    "end": {
+      "count": 1,
+      "verses": [
+        58
+      ],
+      "hits": [
+        {
+          "v": 58,
+          "pre": "…, and going inside he sat with the officers to see the ",
+          "hit": "end",
+          "post": ".…"
+        }
+      ],
+      "total": 1
+    },
+    "father": {
+      "count": 1,
+      "verses": [
+        53
+      ],
+      "hits": [
+        {
+          "v": 53,
+          "pre": "…Or do you think that I cannot urge my ",
+          "hit": "Father",
+          "post": ", and he will right now set beside me more than twelve…"
+        }
+      ],
+      "total": 1
+    },
+    "follow": {
+      "count": 1,
+      "verses": [
+        58
+      ],
+      "hits": [
+        {
+          "v": 58,
+          "pre": "…But Peter was ",
+          "hit": "following",
+          "post": " him from far off, as far as the courtyard of the chief…"
+        }
+      ],
+      "total": 1
+    },
+    "friend": {
+      "count": 1,
+      "verses": [
+        50
+      ],
+      "hits": [
+        {
+          "v": 50,
+          "pre": "…But Jesus said to him, “",
+          "hit": "Friend",
+          "post": ", do what you came for.” Then coming up they threw thei…"
+        }
+      ],
+      "total": 1
+    },
+    "fulfill": {
+      "count": 2,
+      "verses": [
+        54,
+        56
+      ],
+      "hits": [
+        {
+          "v": 54,
+          "pre": "…How then would the Scriptures be ",
+          "hit": "fulfilled",
+          "post": ", that it must happen this way?”…"
+        },
+        {
+          "v": 56,
+          "pre": "…ppened so that the Scriptures of the prophets might be ",
+          "hit": "fulfilled",
+          "post": ".” Then all the learners, leaving him, fled.…"
+        }
+      ],
+      "total": 2
+    },
+    "gather": {
+      "count": 1,
+      "verses": [
+        57
+      ],
+      "hits": [
+        {
+          "v": 57,
+          "pre": "…the chief priest, where the scribes and the elders had ",
+          "hit": "gathered",
+          "post": ".…"
+        }
+      ],
+      "total": 1
+    },
+    "hand-over": {
+      "count": 1,
+      "verses": [
+        48
+      ],
+      "hits": [
+        {
+          "v": 48,
+          "pre": "…And the one ",
+          "hit": "handing him over",
+          "post": " had given them a sign, saying, “Whomever I kiss, that…"
+        }
+      ],
+      "total": 1
+    },
+    "joy": {
+      "count": 1,
+      "verses": [
+        49
+      ],
+      "hits": [
+        {
+          "v": 49,
+          "pre": "…And at once coming up to Jesus he said, “",
+          "hit": "Hail",
+          "post": ", Rabbi!” and kissed him.…"
+        }
+      ],
+      "total": 1
+    },
+    "kiss": {
+      "count": 2,
+      "verses": [
+        48,
+        49
+      ],
+      "hits": [
+        {
+          "v": 48,
+          "pre": "…ng him over had given them a sign, saying, “Whomever I ",
+          "hit": "kiss",
+          "post": ", that is him; take hold of him.”…"
+        },
+        {
+          "v": 49,
+          "pre": "…at once coming up to Jesus he said, “Hail, Rabbi!” and ",
+          "hit": "kissed",
+          "post": " him.…"
+        }
+      ],
+      "total": 2
+    },
+    "learn": {
+      "count": 1,
+      "verses": [
+        56
+      ],
+      "hits": [
+        {
+          "v": 56,
+          "pre": "…ures of the prophets might be fulfilled.” Then all the ",
+          "hit": "learners",
+          "post": ", leaving him, fled.…"
+        }
+      ],
+      "total": 1
+    },
+    "living": {
+      "count": 1,
+      "verses": [
+        63
+      ],
+      "hits": [
+        {
+          "v": 63,
+          "pre": "…he chief priest said to him, “I put you on oath by the ",
+          "hit": "living",
+          "post": " God, that you tell us if you are the Anointed One, the…"
+        }
+      ],
+      "total": 1
+    },
+    "lose": {
+      "count": 1,
+      "verses": [
+        52
+      ],
+      "hits": [
+        {
+          "v": 52,
+          "pre": "…sword to its place, for all who take the sword will be ",
+          "hit": "destroyed",
+          "post": " by the sword.…"
+        }
+      ],
+      "total": 1
+    },
+    "mikros": {
+      "count": 1,
+      "verses": [
+        73
+      ],
+      "hits": [
+        {
+          "v": 73,
+          "pre": "…After a ",
+          "hit": "little",
+          "post": " those standing there came up and said to Peter, “Truly…"
+        }
+      ],
+      "total": 1
+    },
+    "oath": {
+      "count": 2,
+      "verses": [
+        63,
+        72
+      ],
+      "hits": [
+        {
+          "v": 63,
+          "pre": "…ilent. And the chief priest said to him, “I put you on ",
+          "hit": "oath",
+          "post": " by the living God, that you tell us if you are the Ano…"
+        },
+        {
+          "v": 72,
+          "pre": "…And again he disowned it, with an ",
+          "hit": "oath",
+          "post": ": “I do not know the man.”…"
+        }
+      ],
+      "total": 2
+    },
+    "prophet": {
+      "count": 2,
+      "verses": [
+        56,
+        68
+      ],
+      "hits": [
+        {
+          "v": 56,
+          "pre": "…ut all this has happened so that the Scriptures of the ",
+          "hit": "prophets",
+          "post": " might be fulfilled.” Then all the learners, leaving hi…"
+        },
+        {
+          "v": 68,
+          "pre": "…saying, “",
+          "hit": "Prophesy",
+          "post": " to us, Anointed One! Who is it that hit you?”…"
+        }
+      ],
+      "total": 2
+    },
+    "release": {
+      "count": 1,
+      "verses": [
+        56
+      ],
+      "hits": [
+        {
+          "v": 56,
+          "pre": "…e prophets might be fulfilled.” Then all the learners, ",
+          "hit": "leaving",
+          "post": " him, fled.…"
+        }
+      ],
+      "total": 1
+    },
+    "right": {
+      "count": 1,
+      "verses": [
+        64
+      ],
+      "hits": [
+        {
+          "v": 64,
+          "pre": "…om now on y’all will see the Son of Man sitting at the ",
+          "hit": "right hand",
+          "post": " of Power and coming on the clouds of the sky.” (Ps 110…"
+        }
+      ],
+      "total": 1
+    },
+    "seek": {
+      "count": 1,
+      "verses": [
+        59
+      ],
+      "hits": [
+        {
+          "v": 59,
+          "pre": "…The chief priests and the whole council were ",
+          "hit": "seeking",
+          "post": " false witness against Jesus so that they might put him…"
+        }
+      ],
+      "total": 1
+    },
+    "sign": {
+      "count": 1,
+      "verses": [
+        48
+      ],
+      "hits": [
+        {
+          "v": 48,
+          "pre": "…And the one handing him over had given them a ",
+          "hit": "sign",
+          "post": ", saying, “Whomever I kiss, that is him; take hold of h…"
+        }
+      ],
+      "total": 1
+    },
+    "sit": {
+      "count": 3,
+      "verses": [
+        58,
+        64,
+        69
+      ],
+      "hits": [
+        {
+          "v": 58,
+          "pre": "…the courtyard of the chief priest, and going inside he ",
+          "hit": "sat",
+          "post": " with the officers to see the end.…"
+        },
+        {
+          "v": 64,
+          "pre": "…tell y’all: from now on y’all will see the Son of Man ",
+          "hit": "sitting",
+          "post": " at the right hand of Power and coming on the clouds of…"
+        },
+        {
+          "v": 69,
+          "pre": "…Now Peter was ",
+          "hit": "sitting",
+          "post": " outside in the courtyard. And one servant girl came up…"
+        }
+      ],
+      "total": 3
+    },
+    "son-of-man": {
+      "count": 1,
+      "verses": [
+        64
+      ],
+      "hits": [
+        {
+          "v": 64,
+          "pre": "…said it. But I tell y’all: from now on y’all will see ",
+          "hit": "the Son of Man",
+          "post": " sitting at the right hand of Power and coming on the c…"
+        }
+      ],
+      "total": 1
+    },
+    "strike": {
+      "count": 1,
+      "verses": [
+        51
+      ],
+      "hits": [
+        {
+          "v": 51,
+          "pre": "…th Jesus, stretching out his hand, drew his sword and, ",
+          "hit": "striking",
+          "post": " the slave of the chief priest, took off his ear.…"
+        }
+      ],
+      "total": 1
+    },
+    "swear": {
+      "count": 1,
+      "verses": [
+        74
+      ],
+      "hits": [
+        {
+          "v": 74,
+          "pre": "…Then he began to call down curses and to ",
+          "hit": "swear",
+          "post": ", “I do not know the man.” And at once a rooster crowed…"
+        }
+      ],
+      "total": 1
+    },
+    "sword": {
+      "count": 6,
+      "verses": [
+        47,
+        51,
+        52,
+        55
+      ],
+      "hits": [
+        {
+          "v": 47,
+          "pre": "…e of the twelve, came, and with him a large crowd with ",
+          "hit": "swords",
+          "post": " and clubs, from the chief priests and elders of the pe…"
+        },
+        {
+          "v": 51,
+          "pre": "…of those with Jesus, stretching out his hand, drew his ",
+          "hit": "sword",
+          "post": " and, striking the slave of the chief priest, took off…"
+        },
+        {
+          "v": 52,
+          "pre": "…Then Jesus says to him, “Return your ",
+          "hit": "sword",
+          "post": " to its place, for all who take the sword will be destr…"
+        },
+        {
+          "v": 52,
+          "pre": "…Then Jesus says to him, “Return your ",
+          "hit": "sword",
+          "post": " to its place, for all who take the sword will be destr…"
+        },
+        {
+          "v": 52,
+          "pre": "…Then Jesus says to him, “Return your ",
+          "hit": "sword",
+          "post": " to its place, for all who take the sword will be destr…"
+        },
+        {
+          "v": 55,
+          "pre": "…crowds, “As against a bandit have y’all come out with ",
+          "hit": "swords",
+          "post": " and clubs to seize me? Day by day I sat in the temple…"
+        }
+      ],
+      "total": 6
+    },
+    "take-hold": {
+      "count": 4,
+      "verses": [
+        48,
+        50,
+        55,
+        57
+      ],
+      "hits": [
+        {
+          "v": 48,
+          "pre": "…en them a sign, saying, “Whomever I kiss, that is him; ",
+          "hit": "take hold of",
+          "post": " him.”…"
+        },
+        {
+          "v": 50,
+          "pre": "…r.” Then coming up they threw their hands on Jesus and ",
+          "hit": "took hold of",
+          "post": " him.…"
+        },
+        {
+          "v": 55,
+          "pre": "…by day I sat in the temple teaching, and y’all did not ",
+          "hit": "take hold of",
+          "post": " me.…"
+        },
+        {
+          "v": 57,
+          "pre": "…Now those who had ",
+          "hit": "taken hold of",
+          "post": " Jesus led him away to Caiaphas the chief priest, where…"
+        }
+      ],
+      "total": 4
+    },
+    "temple": {
+      "count": 2,
+      "verses": [
+        55,
+        61
+      ],
+      "hits": [
+        {
+          "v": 55,
+          "pre": "…swords and clubs to seize me? Day by day I sat in the ",
+          "hit": "temple",
+          "post": " teaching, and y’all did not take hold of me.…"
+        },
+        {
+          "v": 61,
+          "pre": "…and said, “This man said, ‘I am able to tear down the ",
+          "hit": "temple",
+          "post": " of God and within three days build it.’”…"
+        }
+      ],
+      "total": 2
+    },
+    "throw": {
+      "count": 1,
+      "verses": [
+        50
+      ],
+      "hits": [
+        {
+          "v": 50,
+          "pre": "…m, “Friend, do what you came for.” Then coming up they ",
+          "hit": "threw",
+          "post": " their hands on Jesus and took hold of him.…"
+        }
+      ],
+      "total": 1
+    },
+    "torn-down": {
+      "count": 1,
+      "verses": [
+        61
+      ],
+      "hits": [
+        {
+          "v": 61,
+          "pre": "…and said, “This man said, ‘I am able to ",
+          "hit": "tear down",
+          "post": " the temple of God and within three days build it.’”…"
+        }
+      ],
+      "total": 1
+    },
+    "urge": {
+      "count": 1,
+      "verses": [
+        53
+      ],
+      "hits": [
+        {
+          "v": 53,
+          "pre": "…Or do you think that I cannot ",
+          "hit": "urge",
+          "post": " my Father, and he will right now set beside me more th…"
+        }
+      ],
+      "total": 1
+    },
+    "with": {
+      "count": 8,
+      "verses": [
+        47,
+        51,
+        55,
+        58,
+        69,
+        71,
+        72
+      ],
+      "hits": [
+        {
+          "v": 47,
+          "pre": "…ll speaking, look, Judas, one of the twelve, came, and ",
+          "hit": "with",
+          "post": " him a large crowd with swords and clubs, from the chie…"
+        },
+        {
+          "v": 47,
+          "pre": "…ll speaking, look, Judas, one of the twelve, came, and ",
+          "hit": "with",
+          "post": " him a large crowd with swords and clubs, from the chie…"
+        },
+        {
+          "v": 51,
+          "pre": "…And look, one of those ",
+          "hit": "with",
+          "post": " Jesus, stretching out his hand, drew his sword and, st…"
+        },
+        {
+          "v": 55,
+          "pre": "…o the crowds, “As against a bandit have y’all come out ",
+          "hit": "with",
+          "post": " swords and clubs to seize me? Day by day I sat in the…"
+        },
+        {
+          "v": 58,
+          "pre": "…courtyard of the chief priest, and going inside he sat ",
+          "hit": "with",
+          "post": " the officers to see the end.…"
+        },
+        {
+          "v": 69,
+          "pre": "…one servant girl came up to him, saying, “You too were ",
+          "hit": "with",
+          "post": " Jesus the Galilean.”…"
+        },
+        {
+          "v": 71,
+          "pre": "…r woman saw him and says to those there, “This man was ",
+          "hit": "with",
+          "post": " Jesus the Nazorean.”…"
+        },
+        {
+          "v": 72,
+          "pre": "…And again he disowned it, ",
+          "hit": "with",
+          "post": " an oath: “I do not know the man.”…"
+        }
+      ],
+      "total": 8
+    },
+    "witness": {
+      "count": 4,
+      "verses": [
+        59,
+        60,
+        62,
+        65
+      ],
+      "hits": [
+        {
+          "v": 59,
+          "pre": "…chief priests and the whole council were seeking false ",
+          "hit": "witness",
+          "post": " against Jesus so that they might put him to death,…"
+        },
+        {
+          "v": 60,
+          "pre": "…and they did not find it, though many false ",
+          "hit": "witnesses",
+          "post": " came forward. But at last two came forward…"
+        },
+        {
+          "v": 62,
+          "pre": "…him, “Do you answer nothing? What is it that these men ",
+          "hit": "witness",
+          "post": " against you?”…"
+        },
+        {
+          "v": 65,
+          "pre": "…ying, “He has defamed! What further need do we have of ",
+          "hit": "witnesses",
+          "post": "? Look, now y’all have heard the defaming.…"
         }
       ],
       "total": 4

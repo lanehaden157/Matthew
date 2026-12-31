@@ -31,6 +31,7 @@ Native script: `Matthew-words.tsv` and `MatthewSBLGNT.txt` carry Greek letters. 
 | counsel | symboulion | "took counsel" | |
 | cross | stauros | cross | |
 | defame | blasphēmeō · blasphēmia | **defame / defaming** (not "blaspheme", not "slander") | "slander" is reserved for diabolos |
+| disown | arneomai · aparneomai | **disown** (not "deny") | 10:33; 16:24; 26:34–35, 70–75; 26:70, 72 keep "disowned it" where the Greek has no object |
 | enemy | echthros | enemy | |
 | evil | ponēros | evil; the evil one; evildoer | |
 | eye | ophthalmos | eye | |
